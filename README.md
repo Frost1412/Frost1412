@@ -11,15 +11,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frost1412?tab=repositories">
-    <img src="https://img.shields.io/badge/CHRONICLES-14%20TOMES-7f1d1d?style=for-the-badge&labelColor=0b090a&color=b8860b" alt="Public Repositories" />
-  </a>
-  <img src="https://img.shields.io/badge/CITADEL-LECCE%20%C2%B7%20SALENTO-7f1d1d?style=for-the-badge&labelColor=0b090a&color=7f1d1d" alt="Citadel Lecce" />
-  <img src="https://img.shields.io/badge/ORIGIN-HANOI%20%C2%B7%20HANU-7f1d1d?style=for-the-badge&labelColor=0b090a&color=991b1b" alt="Origin Hanoi" />
-  <a href="https://github.com/Frost1412?tab=followers">
-    <img src="https://img.shields.io/github/followers/Frost1412?label=GUILD%20ALLIES&style=for-the-badge&labelColor=0b090a&color=d4af37" alt="Followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Frost1412&label=VIEWS&color=b8860b&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="images/btn-codex.svg" alt="Codex Regia" height="44" /></a>
+  &nbsp;
+  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/btn-research.svg" alt="Vox Animae" height="44" /></a>
+  &nbsp;
+  <a href="https://github.com/Frost1412?tab=repositories"><img src="images/btn-chronicles.svg" alt="14 Chronicles" height="44" /></a>
+  &nbsp;
+  <a href="https://github.com/Frost1412?tab=followers"><img src="images/btn-allies.svg" alt="Guild Allies" height="44" /></a>
+</p>
+
+<p align="center">
+  <img src="images/codex-centerpiece.svg" alt="Vitruvian Astrolabe of the Royal Studiolo" width="820" />
 </p>
 
 <p align="center">

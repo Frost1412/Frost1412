@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 46" width="210" height="46" role="img" aria-label="Research Tome: NCKH 2026">
+  <defs>
+    <linearGradient id="bgBtn2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c0a1c"/>
+      <stop offset="100%" stop-color="#14080f"/>
+    </linearGradient>
+    <linearGradient id="goldBtn2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a7420"/>
+      <stop offset="50%" stop-color="#fff3b0">
+        <animate attributeName="offset" values="0.9;0.1;0.9" dur="4.8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#9a7420"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="207" height="43" rx="21.5" fill="url(#bgBtn2)" stroke="url(#goldBtn2)" stroke-width="1.8"/>
+  <text x="105" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" letter-spacing="1.6" fill="#f5d061">⚔  VOX ANIMAE</text>
+</svg>
