@@ -1,62 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="100%" role="img" aria-label="Royal Streak Chronicle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" width="100%" role="img" aria-label="Royal Streak Chronicle">
   <defs>
     <linearGradient id="streakBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090608"/>
-      <stop offset="50%" stop-color="#1d0a10"/>
-      <stop offset="100%" stop-color="#090608"/>
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="50%" stop-color="#210a12"/>
+      <stop offset="100%" stop-color="#070507"/>
     </linearGradient>
     <linearGradient id="streakGold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="40%" stop-color="#fff3b0">
-        <animate attributeName="offset" values="0.1;0.9;0.1" dur="5.6s" repeatCount="indefinite"/>
+      <stop offset="40%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="70%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#8b6516"/>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
     </linearGradient>
     <linearGradient id="streakSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff3b0" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
     </linearGradient>
     <filter id="streakGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="streakClip"><rect width="1200" height="160" rx="12"/></clipPath>
+    <clipPath id="streakClip"><rect width="1000" height="180" rx="14"/></clipPath>
   </defs>
 
   <g clip-path="url(#streakClip)">
-    <rect width="1200" height="160" fill="url(#streakBg)"/>
+    <rect width="1000" height="180" fill="url(#streakBg)"/>
 
     <g transform="skewX(-24)">
-      <rect x="-240" y="-10" width="150" height="180" fill="url(#streakSheen)">
-        <animate attributeName="x" values="-240;1520;-240" dur="9.5s" begin="1.2s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      <rect x="-220" y="-10" width="150" height="200" fill="url(#streakSheen)">
+        <animate attributeName="x" values="-220;1280;-220" dur="9.6s" begin="1.2s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <rect x="10" y="10" width="1180" height="140" rx="8" fill="none" stroke="url(#streakGold)" stroke-width="2"/>
-    <rect x="16" y="16" width="1168" height="128" rx="6" fill="none" stroke="#881337" stroke-width="1.1"/>
+    <rect x="10" y="10" width="980" height="160" rx="10" fill="none" stroke="url(#streakGold)" stroke-width="2.2"/>
+    <rect x="18" y="18" width="964" height="144" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
 
-    <line x1="400" y1="28" x2="400" y2="132" stroke="#7f1d1d" stroke-width="1.2"/>
-    <line x1="800" y1="28" x2="800" y2="132" stroke="#7f1d1d" stroke-width="1.2"/>
+    <line x1="333" y1="34" x2="333" y2="146" stroke="#7f1d1d" stroke-width="1.3"/>
+    <line x1="667" y1="34" x2="667" y2="146" stroke="#7f1d1d" stroke-width="1.3"/>
 
-    <text x="200" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">47</text>
-    <text x="200" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">TOTAL CONTRIBUTIONS</text>
-    <text x="200" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Last 365 Days</text>
+    <text x="172" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">47</text>
+    <text x="172" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f4ecd8">TOTAL CONTRIBUTIONS</text>
+    <text x="172" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Last 365 Days</text>
 
-    <g transform="translate(600, 58)">
+    <g transform="translate(500, 68)">
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
-        <circle r="39" fill="none" stroke="#f5d061" stroke-width="1.2" stroke-dasharray="6 4"/>
+        <circle r="44" fill="none" stroke="#f5d061" stroke-width="1.4" stroke-dasharray="7 5"/>
       </g>
-      <circle r="32" fill="#2a0a10" stroke="#f5d061" stroke-width="2" filter="url(#streakGlow)"/>
-      <text x="0" y="9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#f5d061">2</text>
+      <circle r="36" fill="#2c0913" stroke="#f5d061" stroke-width="2.2" filter="url(#streakGlow)"/>
+      <text x="0" y="11" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#f5d061">2</text>
     </g>
-    <text x="600" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f5d061">CURRENT STREAK</text>
-    <text x="600" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Days Unbroken</text>
+    <text x="500" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f5d061">CURRENT STREAK</text>
+    <text x="500" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Days Unbroken</text>
 
-    <text x="1000" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">2</text>
-    <text x="1000" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">LONGEST STREAK</text>
-    <text x="1000" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Days Record</text>
+    <text x="828" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">2</text>
+    <text x="828" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f4ecd8">LONGEST STREAK</text>
+    <text x="828" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Days Record</text>
   </g>
 </svg>

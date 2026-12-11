@@ -1,130 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-label="Arsenalium Artis - Tech Stack">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%" role="img" aria-label="Arsenalium Artis - Equipped Loadout">
   <defs>
     <linearGradient id="stackBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090608"/>
-      <stop offset="50%" stop-color="#170a0f"/>
-      <stop offset="100%" stop-color="#090608"/>
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="50%" stop-color="#180a10"/>
+      <stop offset="100%" stop-color="#070507"/>
     </linearGradient>
     <linearGradient id="stackGold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="40%" stop-color="#fff3b0">
-        <animate attributeName="offset" values="0.1;0.9;0.1" dur="6s" repeatCount="indefinite"/>
+      <stop offset="40%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="70%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#8b6516"/>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
     </linearGradient>
     <linearGradient id="stackSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff3b0" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
     </linearGradient>
     <filter id="stackGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="stackClip"><rect width="1200" height="280" rx="12"/></clipPath>
+    <clipPath id="stackClip"><rect width="1000" height="300" rx="14"/></clipPath>
   </defs>
 
   <g clip-path="url(#stackClip)">
-    <rect width="1200" height="280" fill="url(#stackBg)"/>
+    <rect width="1000" height="300" fill="url(#stackBg)"/>
 
-    <!-- Diagonal Shimmer Sweep -->
     <g transform="skewX(-24)">
-      <rect x="-240" y="-10" width="160" height="300" fill="url(#stackSheen)">
-        <animate attributeName="x" values="-240;1520;-240" dur="10s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      <rect x="-220" y="-10" width="150" height="320" fill="url(#stackSheen)">
+        <animate attributeName="x" values="-220;1280;-220" dur="10.2s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <rect x="10" y="10" width="1180" height="260" rx="8" fill="none" stroke="url(#stackGold)" stroke-width="2"/>
-    <rect x="16" y="16" width="1168" height="248" rx="6" fill="none" stroke="#881337" stroke-width="1.1"/>
+    <rect x="10" y="10" width="980" height="280" rx="10" fill="none" stroke="url(#stackGold)" stroke-width="2.2"/>
+    <rect x="18" y="18" width="964" height="264" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
 
-    <!-- Column Dividers with Pulsing Diamonds -->
-    <line x1="400" y1="32" x2="400" y2="248" stroke="#7f1d1d" stroke-width="1.2"/>
-    <line x1="800" y1="32" x2="800" y2="248" stroke="#7f1d1d" stroke-width="1.2"/>
-    <polygon points="400,132 406,140 400,148 394,140" fill="#f5d061" filter="url(#stackGlow)">
+    <!-- Column Dividers with Glowing Diamond Nodes -->
+    <line x1="333" y1="36" x2="333" y2="264" stroke="#7f1d1d" stroke-width="1.3"/>
+    <line x1="667" y1="36" x2="667" y2="264" stroke="#7f1d1d" stroke-width="1.3"/>
+    <polygon points="333,141 340,150 333,159 326,150" fill="#f5d061" filter="url(#stackGlow)">
       <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
     </polygon>
-    <polygon points="800,132 806,140 800,148 794,140" fill="#f5d061" filter="url(#stackGlow)">
+    <polygon points="667,141 674,150 667,159 660,150" fill="#f5d061" filter="url(#stackGlow)">
       <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/>
     </polygon>
 
-    <!-- Column 1: Runes & Tongues -->
-    <text x="205" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#f5d061">
+    <!-- Column I: Runes & Tongues -->
+    <text x="172" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="2.8" fill="#f5d061">
       I. RUNES &amp; TONGUES
     </text>
-    <line x1="70" y1="66" x2="340" y2="66" stroke="url(#stackGold)" stroke-width="0.9"/>
+    <line x1="48" y1="74" x2="296" y2="74" stroke="url(#stackGold)" stroke-width="1"/>
 
-    <g transform="translate(50, 86)" font-family="Consolas, monospace" font-size="14">
-      <rect x="0" y="0" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="72" y="23" text-anchor="middle" fill="#f4ecd8">Python</text>
+    <g transform="translate(42, 96)" font-family="Consolas, monospace" font-size="15" font-weight="bold">
+      <rect x="0" y="0" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="61" y="25" text-anchor="middle" fill="#f4ecd8">Python</text>
 
-      <rect x="165" y="0" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="237" y="23" text-anchor="middle" fill="#f4ecd8">Java</text>
+      <rect x="138" y="0" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="199" y="25" text-anchor="middle" fill="#f4ecd8">Java</text>
 
-      <rect x="0" y="50" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="72" y="73" text-anchor="middle" fill="#f4ecd8">JavaScript</text>
+      <rect x="0" y="56" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="61" y="81" text-anchor="middle" fill="#f4ecd8">JavaScript</text>
 
-      <rect x="165" y="50" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="237" y="73" text-anchor="middle" fill="#f4ecd8">HTML5</text>
+      <rect x="138" y="56" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="199" y="81" text-anchor="middle" fill="#f4ecd8">HTML5</text>
 
-      <rect x="82" y="100" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="155" y="123" text-anchor="middle" fill="#f4ecd8">CSS3</text>
+      <rect x="69" y="112" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="130" y="137" text-anchor="middle" fill="#f4ecd8">CSS3</text>
     </g>
 
-    <!-- Column 2: Neural Alchemy -->
-    <text x="600" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#f5d061">
+    <!-- Column II: Neural Alchemy -->
+    <text x="500" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="2.8" fill="#f5d061">
       II. NEURAL ALCHEMY
     </text>
-    <line x1="465" y1="66" x2="735" y2="66" stroke="url(#stackGold)" stroke-width="0.9"/>
+    <line x1="376" y1="74" x2="624" y2="74" stroke="url(#stackGold)" stroke-width="1"/>
 
-    <g transform="translate(445, 86)" font-family="Consolas, monospace" font-size="14">
-      <rect x="0" y="0" width="145" height="36" rx="6" fill="#2e0a12" stroke="#f5d061" stroke-width="1.2" filter="url(#stackGlow)">
-        <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite"/>
+    <g transform="translate(364, 96)" font-family="Consolas, monospace" font-size="15" font-weight="bold">
+      <rect x="0" y="0" width="128" height="40" rx="6" fill="#320914" stroke="#f5d061" stroke-width="1.4" filter="url(#stackGlow)">
+        <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="3.2s" repeatCount="indefinite"/>
       </rect>
-      <text x="72" y="23" text-anchor="middle" fill="#f5d061">PyTorch</text>
+      <text x="64" y="25" text-anchor="middle" fill="#fff3b0">PyTorch</text>
 
-      <rect x="165" y="0" width="145" height="36" rx="6" fill="#2e0a12" stroke="#f5d061" stroke-width="1.2" filter="url(#stackGlow)">
-        <animate attributeName="stroke-opacity" values="1;0.6;1" dur="3.2s" repeatCount="indefinite"/>
+      <rect x="144" y="0" width="128" height="40" rx="6" fill="#320914" stroke="#f5d061" stroke-width="1.4" filter="url(#stackGlow)">
+        <animate attributeName="stroke-opacity" values="1;0.65;1" dur="3.2s" repeatCount="indefinite"/>
       </rect>
-      <text x="237" y="23" text-anchor="middle" fill="#f5d061">Hugging Face</text>
+      <text x="208" y="25" text-anchor="middle" fill="#fff3b0">HuggingFace</text>
 
-      <rect x="0" y="50" width="145" height="36" rx="6" fill="#2a0a10" stroke="#b8860b" stroke-width="1"/>
-      <text x="72" y="73" text-anchor="middle" fill="#f4ecd8">Scikit-learn</text>
+      <rect x="0" y="56" width="128" height="40" rx="6" fill="#2a0a10" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="64" y="81" text-anchor="middle" fill="#f4ecd8">Scikit-learn</text>
 
-      <rect x="165" y="50" width="145" height="36" rx="6" fill="#2a0a10" stroke="#b8860b" stroke-width="1"/>
-      <text x="237" y="73" text-anchor="middle" fill="#f4ecd8">Librosa</text>
+      <rect x="144" y="56" width="128" height="40" rx="6" fill="#2a0a10" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="208" y="81" text-anchor="middle" fill="#f4ecd8">Librosa</text>
 
-      <rect x="0" y="100" width="145" height="36" rx="6" fill="#2a0a10" stroke="#b8860b" stroke-width="1"/>
-      <text x="72" y="123" text-anchor="middle" fill="#f4ecd8">Pandas</text>
+      <rect x="0" y="112" width="128" height="40" rx="6" fill="#2a0a10" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="64" y="137" text-anchor="middle" fill="#f4ecd8">Pandas</text>
 
-      <rect x="165" y="100" width="145" height="36" rx="6" fill="#2a0a10" stroke="#b8860b" stroke-width="1"/>
-      <text x="237" y="123" text-anchor="middle" fill="#f4ecd8">NumPy</text>
+      <rect x="144" y="112" width="128" height="40" rx="6" fill="#2a0a10" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="208" y="137" text-anchor="middle" fill="#f4ecd8">NumPy</text>
     </g>
 
-    <!-- Column 3: Royal Forges -->
-    <text x="995" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#f5d061">
+    <!-- Column III: Royal Forges -->
+    <text x="828" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="2.8" fill="#f5d061">
       III. ROYAL FORGES
     </text>
-    <line x1="860" y1="66" x2="1130" y2="66" stroke="url(#stackGold)" stroke-width="0.9"/>
+    <line x1="704" y1="74" x2="952" y2="74" stroke="url(#stackGold)" stroke-width="1"/>
 
-    <g transform="translate(840, 86)" font-family="Consolas, monospace" font-size="14">
-      <rect x="0" y="0" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="72" y="23" text-anchor="middle" fill="#f4ecd8">Flask</text>
+    <g transform="translate(698, 96)" font-family="Consolas, monospace" font-size="15" font-weight="bold">
+      <rect x="0" y="0" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="61" y="25" text-anchor="middle" fill="#f4ecd8">Flask</text>
 
-      <rect x="165" y="0" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="237" y="23" text-anchor="middle" fill="#f4ecd8">Streamlit</text>
+      <rect x="138" y="0" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="199" y="25" text-anchor="middle" fill="#f4ecd8">Streamlit</text>
 
-      <rect x="0" y="50" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="72" y="73" text-anchor="middle" fill="#f4ecd8">MathJax / LaTeX</text>
+      <rect x="0" y="56" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="61" y="81" text-anchor="middle" fill="#f4ecd8">MathJax</text>
 
-      <rect x="165" y="50" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="237" y="73" text-anchor="middle" fill="#f4ecd8">Gemini API</text>
+      <rect x="138" y="56" width="122" height="40" rx="6" fill="#4c0810" stroke="#f5d061" stroke-width="1.2"/>
+      <text x="199" y="81" text-anchor="middle" fill="#fff3b0">Gemini API</text>
 
-      <rect x="0" y="100" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="72" y="123" text-anchor="middle" fill="#f4ecd8">Git</text>
+      <rect x="0" y="112" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="61" y="137" text-anchor="middle" fill="#f4ecd8">Git</text>
 
-      <rect x="165" y="100" width="145" height="36" rx="6" fill="#181012" stroke="#b8860b" stroke-width="1"/>
-      <text x="237" y="123" text-anchor="middle" fill="#f4ecd8">GitHub</text>
+      <rect x="138" y="112" width="122" height="40" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="199" y="137" text-anchor="middle" fill="#f4ecd8">GitHub</text>
     </g>
   </g>
 </svg>

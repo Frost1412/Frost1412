@@ -1,87 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" role="img" aria-label="Royal Ledger - GitHub Statistics">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="100%" role="img" aria-label="Royal Ledger - GitHub Statistics">
   <defs>
     <linearGradient id="ledgerBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090608"/>
-      <stop offset="50%" stop-color="#170a0f"/>
-      <stop offset="100%" stop-color="#090608"/>
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="50%" stop-color="#180a10"/>
+      <stop offset="100%" stop-color="#070507"/>
     </linearGradient>
     <linearGradient id="ledgerGold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="40%" stop-color="#fff3b0">
-        <animate attributeName="offset" values="0.1;0.9;0.1" dur="5.8s" repeatCount="indefinite"/>
+      <stop offset="40%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="70%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#8b6516"/>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
     </linearGradient>
     <linearGradient id="ledgerSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff3b0" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="ledgerClip"><rect width="1200" height="240" rx="12"/></clipPath>
+    <clipPath id="ledgerClip"><rect width="1000" height="250" rx="14"/></clipPath>
   </defs>
 
   <g clip-path="url(#ledgerClip)">
-    <rect width="1200" height="240" fill="url(#ledgerBg)"/>
+    <rect width="1000" height="250" fill="url(#ledgerBg)"/>
     <g transform="skewX(-24)">
-      <rect x="-240" y="-10" width="150" height="260" fill="url(#ledgerSheen)">
-        <animate attributeName="x" values="-240;1520;-240" dur="10.5s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      <rect x="-220" y="-10" width="150" height="270" fill="url(#ledgerSheen)">
+        <animate attributeName="x" values="-220;1280;-220" dur="10.5s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <rect x="10" y="10" width="1180" height="220" rx="8" fill="none" stroke="url(#ledgerGold)" stroke-width="2"/>
-    <rect x="16" y="16" width="1168" height="208" rx="6" fill="none" stroke="#881337" stroke-width="1.1"/>
+    <rect x="10" y="10" width="980" height="230" rx="10" fill="none" stroke="url(#ledgerGold)" stroke-width="2.2"/>
+    <rect x="18" y="18" width="964" height="214" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
 
-    <text x="48" y="52" font-family="Georgia, serif" font-size="15" letter-spacing="3" fill="#f5d061">
+    <text x="48" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
       ROYAL LEDGER · FROST1412
     </text>
-    <line x1="48" y1="64" x2="560" y2="64" stroke="url(#ledgerGold)" stroke-width="0.9"/>
+    <line x1="48" y1="68" x2="462" y2="68" stroke="url(#ledgerGold)" stroke-width="1"/>
 
-    <g transform="translate(48, 92)" font-family="Georgia, serif" font-size="16">
-      <text x="0" y="0" fill="#c5a059">Public Chronicles</text>
-      <text x="510" y="0" text-anchor="end" font-family="Consolas, monospace" font-weight="bold" fill="#f5d061">14</text>
+    <g transform="translate(48, 100)" font-family="Georgia, serif" font-size="17.5">
+      <text x="0" y="0" fill="#d8c398">Public Chronicles</text>
+      <text x="414" y="0" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">14</text>
 
-      <text x="0" y="34" fill="#c5a059">Total Stars Earned</text>
-      <text x="510" y="34" text-anchor="end" font-family="Consolas, monospace" font-weight="bold" fill="#f5d061">5</text>
+      <text x="0" y="36" fill="#d8c398">Total Stars Earned</text>
+      <text x="414" y="36" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">5</text>
 
-      <text x="0" y="68" fill="#c5a059">Contributions (Last Year)</text>
-      <text x="510" y="68" text-anchor="end" font-family="Consolas, monospace" font-weight="bold" fill="#f5d061">47</text>
+      <text x="0" y="72" fill="#d8c398">Contributions (Year)</text>
+      <text x="414" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">47</text>
 
-      <text x="0" y="102" fill="#c5a059">Allies (Followers)</text>
-      <text x="510" y="102" text-anchor="end" font-family="Consolas, monospace" font-weight="bold" fill="#f5d061">5</text>
+      <text x="0" y="108" fill="#d8c398">Guild Allies (Followers)</text>
+      <text x="414" y="108" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">5</text>
     </g>
 
-    <line x1="600" y1="34" x2="600" y2="206" stroke="#7f1d1d" stroke-width="1.4"/>
+    <line x1="500" y1="36" x2="500" y2="214" stroke="#7f1d1d" stroke-width="1.4"/>
 
-    <text x="640" y="52" font-family="Georgia, serif" font-size="15" letter-spacing="3" fill="#f5d061">
+    <text x="538" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
       DOMINANT TONGUES
     </text>
-    <line x1="640" y1="64" x2="1152" y2="64" stroke="url(#ledgerGold)" stroke-width="0.9"/>
+    <line x1="538" y1="68" x2="952" y2="68" stroke="url(#ledgerGold)" stroke-width="1"/>
 
-    <g transform="translate(640, 88)" font-family="Consolas, monospace" font-size="14">
+    <g transform="translate(538, 96)" font-family="Consolas, monospace" font-size="15.5" font-weight="bold">
       <text x="0" y="12" fill="#f4ecd8">HTML</text>
-      <text x="512" y="12" text-anchor="end" fill="#f5d061">25.8%</text>
-      <rect x="0" y="20" width="512" height="8" rx="4" fill="#1e1416"/>
-      <rect x="0" y="20" width="132" height="8" rx="4" fill="#f5d061">
-        <animate attributeName="width" from="0" to="132" dur="1.4s" fill="freeze"/>
+      <text x="414" y="12" text-anchor="end" fill="#f5d061">25.8%</text>
+      <rect x="0" y="20" width="414" height="9" rx="4.5" fill="#1e1416"/>
+      <rect x="0" y="20" width="106" height="9" rx="4.5" fill="#f5d061">
+        <animate attributeName="width" from="0" to="106" dur="1.4s" fill="freeze"/>
       </rect>
-      <text x="0" y="48" fill="#f4ecd8">CSS</text>
-      <text x="512" y="48" text-anchor="end" fill="#f5d061">19.6%</text>
-      <rect x="0" y="56" width="512" height="8" rx="4" fill="#1e1416"/>
-      <rect x="0" y="56" width="100" height="8" rx="4" fill="#dc2626">
-        <animate attributeName="width" from="0" to="100" dur="1.6s" fill="freeze"/>
+      <text x="0" y="50" fill="#f4ecd8">CSS</text>
+      <text x="414" y="50" text-anchor="end" fill="#f5d061">19.6%</text>
+      <rect x="0" y="58" width="414" height="9" rx="4.5" fill="#1e1416"/>
+      <rect x="0" y="58" width="81" height="9" rx="4.5" fill="#dc2626">
+        <animate attributeName="width" from="0" to="81" dur="1.6s" fill="freeze"/>
       </rect>
-      <text x="0" y="84" fill="#f4ecd8">Java</text>
-      <text x="512" y="84" text-anchor="end" fill="#f5d061">18.9%</text>
-      <rect x="0" y="92" width="512" height="8" rx="4" fill="#1e1416"/>
-      <rect x="0" y="92" width="96" height="8" rx="4" fill="#b8860b">
-        <animate attributeName="width" from="0" to="96" dur="1.8s" fill="freeze"/>
+      <text x="0" y="88" fill="#f4ecd8">Java</text>
+      <text x="414" y="88" text-anchor="end" fill="#f5d061">18.9%</text>
+      <rect x="0" y="96" width="414" height="9" rx="4.5" fill="#1e1416"/>
+      <rect x="0" y="96" width="78" height="9" rx="4.5" fill="#b8860b">
+        <animate attributeName="width" from="0" to="78" dur="1.8s" fill="freeze"/>
       </rect>
-      <text x="0" y="120" fill="#f4ecd8">Python</text>
-      <text x="512" y="120" text-anchor="end" fill="#f5d061">17.5%</text>
-      <rect x="0" y="128" width="512" height="8" rx="4" fill="#1e1416"/>
-      <rect x="0" y="128" width="89" height="8" rx="4" fill="#991b1b">
-        <animate attributeName="width" from="0" to="89" dur="2.0s" fill="freeze"/>
+      <text x="0" y="126" fill="#f4ecd8">Python</text>
+      <text x="414" y="126" text-anchor="end" fill="#f5d061">17.5%</text>
+      <rect x="0" y="134" width="414" height="9" rx="4.5" fill="#1e1416"/>
+      <rect x="0" y="134" width="72" height="9" rx="4.5" fill="#991b1b">
+        <animate attributeName="width" from="0" to="72" dur="2.0s" fill="freeze"/>
       </rect>
     </g>
   </g>
