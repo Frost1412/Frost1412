@@ -1,70 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%" role="img" aria-label="Tomus II: NCKH 2026 FITHANU - Speech Emotion Recognition">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="Tomus II: NCKH 2026 FITHANU - Speech Emotion Recognition">
   <defs>
     <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b090a"/>
-      <stop offset="65%" stop-color="#140c14"/>
-      <stop offset="100%" stop-color="#220c18"/>
+      <stop offset="0%" stop-color="#090608"/>
+      <stop offset="60%" stop-color="#170a14"/>
+      <stop offset="100%" stop-color="#2c0b1c"/>
     </linearGradient>
+    <radialGradient id="halo2" cx="88%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.28">
+        <animate attributeName="stop-opacity" values="0.16;0.34;0.16" dur="3.6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#090608" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="gold2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9a7420"/>
-      <stop offset="50%" stop-color="#f5d061"/>
-      <stop offset="100%" stop-color="#9a7420"/>
+      <stop offset="0%" stop-color="#8b6516"/>
+      <stop offset="40%" stop-color="#fff3b0">
+        <animate attributeName="offset" values="0.1;0.9;0.1" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="70%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#8b6516"/>
     </linearGradient>
+    <linearGradient id="sheen2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff3b0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip2"><rect width="1200" height="220" rx="12"/></clipPath>
   </defs>
 
-  <rect width="1200" height="210" rx="12" fill="url(#cardBg2)"/>
-  <rect x="8" y="8" width="1184" height="194" rx="8" fill="none" stroke="url(#gold2)" stroke-width="1.6"/>
-  <rect x="14" y="14" width="1172" height="182" rx="6" fill="none" stroke="#7f1d1d" stroke-width="1"/>
+  <g clip-path="url(#clip2)">
+    <rect width="1200" height="220" fill="url(#cardBg2)"/>
+    <rect width="1200" height="220" fill="url(#halo2)"/>
 
-  <!-- Left Medallion -->
-  <g transform="translate(105, 105)">
-    <circle r="62" fill="#12090c" stroke="url(#gold2)" stroke-width="2"/>
-    <circle r="52" fill="none" stroke="#7f1d1d" stroke-width="1" stroke-dasharray="4 3"/>
-    <text x="0" y="-10" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#d4af37">TOMVS</text>
-    <text x="0" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061">II</text>
-  </g>
+    <!-- Diagonal Shimmer Sweep -->
+    <g transform="skewX(-24)">
+      <rect x="-240" y="-10" width="140" height="240" fill="url(#sheen2)">
+        <animate attributeName="x" values="-240;1500;-240" dur="9.8s" begin="1.8s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
 
-  <!-- Right Acoustic Wave Ornament -->
-  <g transform="translate(1030, 105)" opacity="0.28" stroke="#f5d061" stroke-width="2" fill="none">
-    <line x1="0" y1="-20" x2="0" y2="20"/>
-    <line x1="14" y1="-38" x2="14" y2="38"/>
-    <line x1="28" y1="-55" x2="28" y2="55" stroke="#dc2626"/>
-    <line x1="42" y1="-30" x2="42" y2="30"/>
-    <line x1="56" y1="-48" x2="56" y2="48" stroke="#dc2626"/>
-    <line x1="70" y1="-22" x2="70" y2="22"/>
-    <line x1="84" y1="-36" x2="84" y2="36"/>
-    <line x1="98" y1="-15" x2="98" y2="15"/>
-  </g>
+    <!-- Live Animated Acoustic Waveform (Speech Emotion Recognition) -->
+    <g transform="translate(1002, 110)" stroke-width="4" stroke-linecap="round" filter="url(#glow2)">
+      <line x1="0" y1="-16" x2="0" y2="16" stroke="#f5d061">
+        <animate attributeName="y1" values="-16;-42;-16" dur="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="16;42;16" dur="1.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="16" y1="-34" x2="16" y2="34" stroke="#dc2626">
+        <animate attributeName="y1" values="-34;-14;-52;-34" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="34;14;52;34" dur="1.7s" repeatCount="indefinite"/>
+      </line>
+      <line x1="32" y1="-58" x2="32" y2="58" stroke="#f5d061">
+        <animate attributeName="y1" values="-58;-24;-64;-58" dur="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="58;24;64;58" dur="1.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="48" y1="-28" x2="48" y2="28" stroke="#b8860b">
+        <animate attributeName="y1" values="-28;-56;-20;-28" dur="1.9s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="28;56;20;28" dur="1.9s" repeatCount="indefinite"/>
+      </line>
+      <line x1="64" y1="-52" x2="64" y2="52" stroke="#dc2626">
+        <animate attributeName="y1" values="-52;-18;-60;-52" dur="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="52;18;60;52" dur="1.5s" repeatCount="indefinite"/>
+      </line>
+      <line x1="80" y1="-22" x2="80" y2="22" stroke="#f5d061">
+        <animate attributeName="y1" values="-22;-48;-16;-22" dur="1.3s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="22;48;16;22" dur="1.3s" repeatCount="indefinite"/>
+      </line>
+      <line x1="96" y1="-40" x2="96" y2="40" stroke="#dc2626">
+        <animate attributeName="y1" values="-40;-16;-48;-40" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="40;16;48;40" dur="1.8s" repeatCount="indefinite"/>
+      </line>
+      <line x1="112" y1="-18" x2="112" y2="18" stroke="#f5d061">
+        <animate attributeName="y1" values="-18;-38;-14;-18" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="18;38;14;18" dur="1.6s" repeatCount="indefinite"/>
+      </line>
+      <line x1="128" y1="-12" x2="128" y2="12" stroke="#b8860b">
+        <animate attributeName="y1" values="-12;-28;-12" dur="2.0s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="12;28;12" dur="2.0s" repeatCount="indefinite"/>
+      </line>
+    </g>
 
-  <!-- Content -->
-  <text x="200" y="54" font-family="Georgia, serif" font-size="12" letter-spacing="4" fill="#d4af37">
-    SCIENTIFIC RESEARCH  ·  FIT HANU (TEAM NO. 10)
-  </text>
-  <text x="200" y="92" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="2" fill="#f5d061">
-    NCKH 2026 · VOX ANIMAE (SER)
-  </text>
-  <text x="200" y="124" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
-    Speech Emotion Recognition model fine-tuned on Wav2Vec2 across 8 RAVDESS emotion classes:
-  </text>
-  <text x="200" y="148" font-family="Georgia, serif" font-size="15" fill="#c5a059">
-    Full training &amp; evaluation pipeline paired with an interactive Streamlit oracle for real-time audio inference.
-  </text>
+    <!-- Double Gilded Borders -->
+    <rect x="8" y="8" width="1184" height="204" rx="8" fill="none" stroke="url(#gold2)" stroke-width="2"/>
+    <rect x="15" y="15" width="1170" height="190" rx="6" fill="none" stroke="#881337" stroke-width="1.1"/>
 
-  <!-- Tech Runestones -->
-  <g transform="translate(200, 165)">
-    <rect x="0" y="0" width="90" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
-    <text x="45" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">PyTorch</text>
+    <!-- Left Rotating Medallion -->
+    <g transform="translate(106, 110)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="32s" repeatCount="indefinite"/>
+        <circle r="66" fill="none" stroke="url(#gold2)" stroke-width="1.5" stroke-dasharray="8 5"/>
+      </g>
+      <circle r="58" fill="#12090c" stroke="url(#gold2)" stroke-width="2" filter="url(#glow2)"/>
+      <circle r="48" fill="none" stroke="#7f1d1d" stroke-width="1" stroke-dasharray="4 3"/>
+      <text x="0" y="-10" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#d4af37">TOMVS</text>
+      <text x="0" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#f5d061">II</text>
+    </g>
 
-    <rect x="100" y="0" width="125" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
-    <text x="162" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Transformers</text>
+    <!-- Content -->
+    <text x="206" y="54" font-family="Georgia, serif" font-size="12" letter-spacing="4" fill="#d4af37">
+      ⚔  SCIENTIFIC RESEARCH  ·  FIT HANU (TEAM NO. 10)
+    </text>
+    <text x="206" y="94" font-family="Georgia, serif" font-size="33" font-weight="bold" letter-spacing="2" fill="url(#gold2)" filter="url(#glow2)">
+      NCKH 2026 · VOX ANIMAE (SER)
+    </text>
+    <text x="206" y="128" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
+      Speech Emotion Recognition model fine-tuned on Wav2Vec2 across 8 RAVDESS emotion classes:
+    </text>
+    <text x="206" y="152" font-family="Georgia, serif" font-size="15" fill="#c5a059">
+      Full training &amp; evaluation pipeline paired with an interactive Streamlit oracle for real-time audio inference.
+    </text>
 
-    <rect x="235" y="0" width="95" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
-    <text x="282" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Wav2Vec2</text>
+    <!-- Tech Runestones -->
+    <g transform="translate(206, 170)">
+      <rect x="0" y="0" width="90" height="25" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+      <text x="45" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">PyTorch</text>
 
-    <rect x="340" y="0" width="90" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
-    <text x="385" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Librosa</text>
+      <rect x="100" y="0" width="125" height="25" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+      <text x="162" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Transformers</text>
 
-    <rect x="440" y="0" width="110" height="24" rx="4" fill="#450a0a" stroke="#f5d061" stroke-width="1"/>
-    <text x="495" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Streamlit</text>
+      <rect x="235" y="0" width="95" height="25" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+      <text x="282" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Wav2Vec2</text>
+
+      <rect x="340" y="0" width="90" height="25" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+      <text x="385" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Librosa</text>
+
+      <rect x="440" y="0" width="110" height="25" rx="4" fill="#450a0a" stroke="#f5d061" stroke-width="1.2"/>
+      <text x="495" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Streamlit</text>
+    </g>
   </g>
 </svg>

@@ -1,104 +1,240 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Kaiser Kim - Codex Frost1412 Royal Studiolo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="100%" role="img" aria-label="Kaiser Kim - Codex Frost1412 Royal Proclamation">
   <defs>
+    <!-- Deep Velvet Obsidian & Royal Crimson Backdrop -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080608"/>
-      <stop offset="50%" stop-color="#14090d"/>
-      <stop offset="100%" stop-color="#0a0809"/>
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="50%" stop-color="#18080e"/>
+      <stop offset="100%" stop-color="#090608"/>
     </linearGradient>
-    <radialGradient id="crimsonGlow" cx="50%" cy="48%" r="55%">
-      <stop offset="0%" stop-color="#7f1d1d" stop-opacity="0.45"/>
-      <stop offset="55%" stop-color="#450a0a" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#080608" stop-opacity="0"/>
+
+    <radialGradient id="crimsonHalo" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.58">
+        <animate attributeName="stop-opacity" values="0.45;0.72;0.45" dur="5.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="45%" stop-color="#4c0810" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#070507" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+
+    <radialGradient id="goldCore" cx="50%" cy="48%" r="32%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.22">
+        <animate attributeName="stop-opacity" values="0.14;0.30;0.14" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Animated Shimmering Gold Foil Gradient -->
+    <linearGradient id="goldShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6516"/>
+      <stop offset="22%" stop-color="#f5d061"/>
+      <stop offset="35%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.1;0.9;0.1" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#d4af37"/>
+      <stop offset="78%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#8b6516"/>
+    </linearGradient>
+
+    <linearGradient id="goldFrame" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#9a7420"/>
-      <stop offset="30%" stop-color="#f5d061"/>
-      <stop offset="50%" stop-color="#fff1b8"/>
-      <stop offset="70%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#8b6516"/>
+      <stop offset="50%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#7c5611"/>
     </linearGradient>
-    <linearGradient id="goldVert" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#f5d061"/>
-      <stop offset="100%" stop-color="#8b6516"/>
+
+    <linearGradient id="sweepSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff3b0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d4af37" stroke-width="0.3" stroke-opacity="0.08"/>
-      <circle cx="0" cy="0" r="1" fill="#f5d061" fill-opacity="0.12"/>
+
+    <linearGradient id="rayGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="parchmentGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#d4af37" stroke-width="0.32" stroke-opacity="0.09"/>
+      <circle cx="0" cy="0" r="1" fill="#f5d061" fill-opacity="0.14"/>
     </pattern>
+
+    <filter id="goldGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect width="1200" height="350" rx="14"/>
+    </clipPath>
   </defs>
 
-  <!-- Base Obsidian Canvas -->
-  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#gridPattern)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#crimsonGlow)"/>
+  <g clip-path="url(#bannerClip)">
+    <!-- Canvas Layers -->
+    <rect width="1200" height="350" fill="url(#bgGrad)"/>
+    <rect width="1200" height="350" fill="url(#parchmentGrid)"/>
+    <rect width="1200" height="350" fill="url(#crimsonHalo)"/>
+    <rect width="1200" height="350" fill="url(#goldCore)"/>
 
-  <!-- Metaphor-inspired Astrolabe / Archetype Rings -->
-  <g transform="translate(600, 160)" opacity="0.22">
-    <circle r="138" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="6 4"/>
-    <circle r="118" fill="none" stroke="#dc2626" stroke-width="0.9"/>
-    <circle r="96" fill="none" stroke="url(#goldGrad)" stroke-width="0.8" stroke-dasharray="2 6"/>
-    <polygon points="0,-130 112,65 -112,65" fill="none" stroke="url(#goldGrad)" stroke-width="0.8"/>
-    <polygon points="0,130 112,-65 -112,-65" fill="none" stroke="#dc2626" stroke-width="0.8"/>
+    <!-- Rotating Sunburst / Imperial God-Rays -->
+    <g transform="translate(600, 175)" opacity="0.55">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite"/>
+        <polygon points="0,0 -26,-260 26,-260" fill="url(#rayGrad)"/>
+        <polygon points="0,0 -26,-260 26,-260" fill="url(#rayGrad)" transform="rotate(45)"/>
+        <polygon points="0,0 -26,-260 26,-260" fill="url(#rayGrad)" transform="rotate(90)"/>
+        <polygon points="0,0 -26,-260 26,-260" fill="url(#rayGrad)" transform="rotate(135)"/>
+        <polygon points="0,0 -26,-260 26,-260" fill="url(#rayGrad)" transform="rotate(180)"/>
+        <polygon points="0,0 -26,-260 26,-260" fill="url(#rayGrad)" transform="rotate(225)"/>
+        <polygon points="0,0 -26,-260 26,-260" fill="url(#rayGrad)" transform="rotate(270)"/>
+        <polygon points="0,0 -26,-260 26,-260" fill="url(#rayGrad)" transform="rotate(315)"/>
+      </g>
+    </g>
+
+    <!-- Counter-Rotating Metaphor Astrolabe Rings -->
+    <g transform="translate(600, 175)">
+      <!-- Outer Ring (Clockwise) -->
+      <g opacity="0.34">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+        <circle r="154" fill="none" stroke="url(#goldFrame)" stroke-width="1.2" stroke-dasharray="10 6"/>
+        <circle r="144" fill="none" stroke="#dc2626" stroke-width="0.9"/>
+        <polygon points="0,-148 128,74 -128,74" fill="none" stroke="url(#goldFrame)" stroke-width="1"/>
+        <circle cx="0" cy="-148" r="3.5" fill="#f5d061"/>
+        <circle cx="128" cy="74" r="3.5" fill="#f5d061"/>
+        <circle cx="-128" cy="74" r="3.5" fill="#f5d061"/>
+      </g>
+      <!-- Inner Ring (Counter-Clockwise) -->
+      <g opacity="0.30">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="36s" repeatCount="indefinite"/>
+        <circle r="118" fill="none" stroke="#f5d061" stroke-width="1" stroke-dasharray="3 7"/>
+        <polygon points="0,118 102,-59 -102,-59" fill="none" stroke="#dc2626" stroke-width="1"/>
+        <circle cx="0" cy="118" r="2.8" fill="#dc2626"/>
+        <circle cx="102" cy="-59" r="2.8" fill="#dc2626"/>
+        <circle cx="-102" cy="-59" r="2.8" fill="#dc2626"/>
+      </g>
+    </g>
+
+    <!-- Diagonal Golden Foil Light Sweep -->
+    <g transform="skewX(-24)">
+      <rect x="-260" y="-20" width="180" height="400" fill="url(#sweepSheen)">
+        <animate attributeName="x" values="-260;1550;-260" dur="8.5s" keyTimes="0;0.6;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Floating Golden Candlelight Embers -->
+    <g fill="#f5d061" filter="url(#softGlow)">
+      <circle cx="135" cy="310" r="2.1" opacity="0">
+        <animate attributeName="cy" values="330;30" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="250" cy="290" r="1.6" opacity="0">
+        <animate attributeName="cy" values="320;55" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="380" cy="300" r="2.3" opacity="0">
+        <animate attributeName="cy" values="335;40" dur="8s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.9;0" dur="8s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="815" cy="300" r="2.0" opacity="0">
+        <animate attributeName="cy" values="330;35" dur="7.6s" begin="2.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="7.6s" begin="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="955" cy="285" r="1.7" opacity="0">
+        <animate attributeName="cy" values="325;45" dur="8.8s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="8.8s" begin="0.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1075" cy="315" r="2.4" opacity="0">
+        <animate attributeName="cy" values="335;25" dur="6.8s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.9;0" dur="6.8s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="520" cy="295" r="1.5" opacity="0">
+        <animate attributeName="cy" values="320;60" dur="9.5s" begin="3.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.65;0" dur="9.5s" begin="3.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="690" cy="305" r="1.8" opacity="0">
+        <animate attributeName="cy" values="330;50" dur="8.2s" begin="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="8.2s" begin="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Ornate Double Proclamation Border -->
+    <rect x="14" y="14" width="1172" height="322" rx="10" fill="none" stroke="url(#goldShimmer)" stroke-width="2.4"/>
+    <rect x="24" y="24" width="1152" height="302" rx="7" fill="none" stroke="#881337" stroke-width="1.4"/>
+    <rect x="30" y="30" width="1140" height="290" rx="5" fill="none" stroke="#d4af37" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.65"/>
+
+    <!-- Ornate Corner Filigree -->
+    <g stroke="url(#goldFrame)" stroke-width="2" fill="none" filter="url(#softGlow)">
+      <path d="M 24 72 L 24 24 L 72 24"/>
+      <path d="M 34 58 L 34 34 L 58 34"/>
+      <circle cx="34" cy="34" r="3" fill="#f5d061"/>
+
+      <path d="M 1128 24 L 1176 24 L 1176 72"/>
+      <path d="M 1142 34 L 1166 34 L 1166 58"/>
+      <circle cx="1166" cy="34" r="3" fill="#f5d061"/>
+
+      <path d="M 24 278 L 24 326 L 72 326"/>
+      <path d="M 34 292 L 34 316 L 58 316"/>
+      <circle cx="34" cy="316" r="3" fill="#f5d061"/>
+
+      <path d="M 1128 326 L 1176 326 L 1176 278"/>
+      <path d="M 1142 316 L 1166 316 L 1166 292"/>
+      <circle cx="1166" cy="316" r="3" fill="#f5d061"/>
+    </g>
+
+    <!-- Top Imperial Proclamation Header -->
+    <text x="600" y="64" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="6" fill="#d4af37">
+      ✦  DECRETUM REGIVM  ·  ANNO DOMINI MMXXVI  ·  LECCE &amp; HANOI  ✦
+    </text>
+
+    <!-- Glowing Crescent Moon Sigil (ムーン) -->
+    <g transform="translate(600, 108)" filter="url(#goldGlow)">
+      <path d="M -9 -17 A 18 18 0 1 0 14 12 A 14 14 0 1 1 -9 -17 Z" fill="url(#goldShimmer)"/>
+      <circle cx="11" cy="-7" r="2.5" fill="#fff3b0">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Grand Gilded Title -->
+    <text x="600" y="182" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="bold" letter-spacing="10" fill="url(#goldShimmer)" filter="url(#goldGlow)">
+      KAISER KIM
+    </text>
+
+    <!-- Pulsing Heraldic Divider -->
+    <line x1="290" y1="205" x2="560" y2="205" stroke="url(#goldShimmer)" stroke-width="1.4"/>
+    <g transform="translate(600, 205)" filter="url(#softGlow)">
+      <polygon points="0,-9 9,0 0,9 -9,0" fill="#991b1b" stroke="#f5d061" stroke-width="1.4">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.8s" repeatCount="indefinite"/>
+      </polygon>
+      <circle r="2.5" fill="#fff3b0"/>
+    </g>
+    <line x1="640" y1="205" x2="910" y2="205" stroke="url(#goldShimmer)" stroke-width="1.4"/>
+
+    <!-- Subtitle -->
+    <text x="600" y="238" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" letter-spacing="4" fill="#f4ecd8">
+      ROYAL STUDIOLO OF FROST1412  ·  ムーン
+    </text>
+
+    <!-- Scholar Inscription -->
+    <text x="600" y="268" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic" letter-spacing="2" fill="#d4af37">
+      Master's Scholar at University of Salento  ·  AI &amp; Software Architect  ·  FIT HANU Alumni
+    </text>
+
+    <!-- Glowing Crimson Wax-Seal Pill -->
+    <g filter="url(#softGlow)">
+      <rect x="465" y="286" width="270" height="26" rx="13" fill="#450a0a" stroke="url(#goldShimmer)" stroke-width="1.3">
+        <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="600" y="303" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" letter-spacing="3.5" fill="#f5d061">
+        SCIENTIA POTENTIA EST
+      </text>
+    </g>
   </g>
-
-  <!-- Outer & Inner Gilded Manuscript Frames -->
-  <rect x="14" y="14" width="1172" height="292" rx="10" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
-  <rect x="22" y="22" width="1156" height="276" rx="7" fill="none" stroke="#7f1d1d" stroke-width="1.2"/>
-
-  <!-- Ornate Corner Filigree -->
-  <g stroke="url(#goldGrad)" stroke-width="1.6" fill="none">
-    <!-- Top Left -->
-    <path d="M 22 62 L 22 22 L 62 22"/>
-    <path d="M 30 50 L 30 30 L 50 30"/>
-    <circle cx="30" cy="30" r="2.5" fill="#f5d061"/>
-    <!-- Top Right -->
-    <path d="M 1138 22 L 1178 22 L 1178 62"/>
-    <path d="M 1150 30 L 1170 30 L 1170 50"/>
-    <circle cx="1170" cy="30" r="2.5" fill="#f5d061"/>
-    <!-- Bottom Left -->
-    <path d="M 22 258 L 22 298 L 62 298"/>
-    <path d="M 30 270 L 30 290 L 50 290"/>
-    <circle cx="30" cy="290" r="2.5" fill="#f5d061"/>
-    <!-- Bottom Right -->
-    <path d="M 1138 298 L 1178 298 L 1178 258"/>
-    <path d="M 1150 290 L 1170 290 L 1170 270"/>
-    <circle cx="1170" cy="290" r="2.5" fill="#f5d061"/>
-  </g>
-
-  <!-- Top Inscription -->
-  <text x="600" y="58" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="6" fill="#d4af37">
-    ANNO DOMINI MMXXVI  ·  CODEX REGIA  ·  LECCE &amp; HANOI
-  </text>
-
-  <!-- Moon Crest (ムーン Sigil) -->
-  <g transform="translate(600, 96)">
-    <path d="M -8 -14 A 15 15 0 1 0 12 10 A 12 12 0 1 1 -8 -14 Z" fill="url(#goldVert)"/>
-    <circle cx="9" cy="-6" r="2" fill="#f5d061"/>
-  </g>
-
-  <!-- Main Title -->
-  <text x="600" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="bold" letter-spacing="8" fill="url(#goldGrad)">
-    KAISER KIM
-  </text>
-
-  <!-- Subtitle Divider -->
-  <line x1="330" y1="188" x2="555" y2="188" stroke="url(#goldGrad)" stroke-width="1"/>
-  <polygon points="600,181 607,188 600,195 593,188" fill="#dc2626" stroke="#f5d061" stroke-width="1"/>
-  <line x1="645" y1="188" x2="870" y2="188" stroke="url(#goldGrad)" stroke-width="1"/>
-
-  <!-- Subtitle -->
-  <text x="600" y="220" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3.5" fill="#f4ecd8">
-    ROYAL STUDIOLO OF FROST1412  ·  ムーン
-  </text>
-
-  <!-- Lower Motto -->
-  <text x="600" y="254" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" letter-spacing="2" fill="#c5a059">
-    Master's Scholar at University of Salento  ·  AI &amp; Software Architect  ·  FIT HANU Alumni
-  </text>
-
-  <!-- Bottom Seal Pill -->
-  <rect x="490" y="270" width="220" height="22" rx="11" fill="#450a0a" stroke="url(#goldGrad)" stroke-width="1"/>
-  <text x="600" y="285" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3" fill="#f5d061">
-    SCIENTIA POTENTIA EST
-  </text>
 </svg>

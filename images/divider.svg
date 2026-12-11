@@ -1,19 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="100%" role="img" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="100%" role="img" aria-hidden="true">
   <defs>
     <linearGradient id="divGold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0b090a" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#8b6516"/>
+      <stop offset="22%" stop-color="#8b6516"/>
       <stop offset="50%" stop-color="#f5d061"/>
-      <stop offset="80%" stop-color="#8b6516"/>
+      <stop offset="78%" stop-color="#8b6516"/>
       <stop offset="100%" stop-color="#0b090a" stop-opacity="0"/>
     </linearGradient>
+    <filter id="divGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <line x1="40" y1="18" x2="545" y2="18" stroke="url(#divGold)" stroke-width="1.5"/>
-  <line x1="655" y1="18" x2="1160" y2="18" stroke="url(#divGold)" stroke-width="1.5"/>
-  <g transform="translate(600, 18)">
-    <polygon points="0,-11 11,0 0,11 -11,0" fill="#7f1d1d" stroke="#f5d061" stroke-width="1.4"/>
-    <polygon points="0,-5 5,0 0,5 -5,0" fill="#f5d061"/>
-    <circle cx="-28" cy="0" r="3" fill="#d4af37"/>
-    <circle cx="28" cy="0" r="3" fill="#d4af37"/>
+
+  <line x1="40" y1="20" x2="540" y2="20" stroke="url(#divGold)" stroke-width="1.6"/>
+  <line x1="660" y1="20" x2="1160" y2="20" stroke="url(#divGold)" stroke-width="1.6"/>
+
+  <!-- Outward Traveling Gold Sparks -->
+  <circle cy="20" r="2.8" fill="#fff3b0" filter="url(#divGlow)">
+    <animate attributeName="cx" values="540;80" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.4;0" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="20" r="2.8" fill="#fff3b0" filter="url(#divGlow)">
+    <animate attributeName="cx" values="660;1120" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.4;0" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Central Crimson & Gold Diamond Crest -->
+  <g transform="translate(600, 20)" filter="url(#divGlow)">
+    <polygon points="0,-13 13,0 0,13 -13,0" fill="#7f1d1d" stroke="#f5d061" stroke-width="1.5">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="2.8s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-5.5 5.5,0 0,5.5 -5.5,0" fill="#fff3b0"/>
+    <circle cx="-30" cy="0" r="3" fill="#d4af37"/>
+    <circle cx="30" cy="0" r="3" fill="#d4af37"/>
   </g>
 </svg>

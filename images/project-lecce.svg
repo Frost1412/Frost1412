@@ -1,65 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%" role="img" aria-label="Tomus I: Legacy In Lecce - Codex Regia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="Tomus I: Legacy In Lecce - Codex Regia">
   <defs>
     <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b090a"/>
-      <stop offset="65%" stop-color="#1a0d11"/>
-      <stop offset="100%" stop-color="#2c0b12"/>
+      <stop offset="0%" stop-color="#090608"/>
+      <stop offset="60%" stop-color="#1b0a10"/>
+      <stop offset="100%" stop-color="#360a14"/>
     </linearGradient>
+    <radialGradient id="halo1" cx="10%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.22">
+        <animate attributeName="stop-opacity" values="0.14;0.28;0.14" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#090608" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9a7420"/>
-      <stop offset="50%" stop-color="#f5d061"/>
-      <stop offset="100%" stop-color="#9a7420"/>
+      <stop offset="0%" stop-color="#8b6516"/>
+      <stop offset="35%" stop-color="#fff3b0">
+        <animate attributeName="offset" values="0.1;0.9;0.1" dur="5.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="65%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#8b6516"/>
     </linearGradient>
+    <linearGradient id="sheen1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff3b0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow1" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip1"><rect width="1200" height="220" rx="12"/></clipPath>
   </defs>
 
-  <rect width="1200" height="210" rx="12" fill="url(#cardBg1)"/>
-  <rect x="8" y="8" width="1184" height="194" rx="8" fill="none" stroke="url(#gold1)" stroke-width="1.6"/>
-  <rect x="14" y="14" width="1172" height="182" rx="6" fill="none" stroke="#7f1d1d" stroke-width="1"/>
+  <g clip-path="url(#clip1)">
+    <rect width="1200" height="220" fill="url(#cardBg1)"/>
+    <rect width="1200" height="220" fill="url(#halo1)"/>
 
-  <!-- Left Medallion -->
-  <g transform="translate(105, 105)">
-    <circle r="62" fill="#12090c" stroke="url(#gold1)" stroke-width="2"/>
-    <circle r="52" fill="none" stroke="#7f1d1d" stroke-width="1" stroke-dasharray="4 3"/>
-    <text x="0" y="-10" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#d4af37">TOMVS</text>
-    <text x="0" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061">I</text>
-  </g>
+    <!-- Diagonal Shimmer Sweep -->
+    <g transform="skewX(-24)">
+      <rect x="-240" y="-10" width="140" height="240" fill="url(#sheen1)">
+        <animate attributeName="x" values="-240;1500;-240" dur="9s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
 
-  <!-- Right Decorative Seal -->
-  <g transform="translate(1110, 105)" opacity="0.2">
-    <circle r="66" fill="none" stroke="#f5d061" stroke-width="1.2"/>
-    <polygon points="0,-56 48,28 -48,28" fill="none" stroke="#f5d061" stroke-width="1"/>
-    <polygon points="0,56 48,-28 -48,-28" fill="none" stroke="#dc2626" stroke-width="1"/>
-  </g>
+    <!-- Rotating Sacred Star on Right -->
+    <g transform="translate(1090, 110)" opacity="0.28">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/>
+        <circle r="76" fill="none" stroke="#f5d061" stroke-width="1.2" stroke-dasharray="6 5"/>
+        <polygon points="0,-66 57,33 -57,33" fill="none" stroke="#f5d061" stroke-width="1"/>
+        <polygon points="0,66 57,-33 -57,-33" fill="none" stroke="#dc2626" stroke-width="1"/>
+      </g>
+      <circle r="10" fill="#7f1d1d" stroke="#f5d061" stroke-width="1.2"/>
+    </g>
 
-  <!-- Content -->
-  <text x="200" y="54" font-family="Georgia, serif" font-size="12" letter-spacing="4" fill="#d4af37">
-    ACTIVE QUEST  ·  UNIVERSITY OF SALENTO (LECCE)
-  </text>
-  <text x="200" y="92" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="2" fill="#f5d061">
-    LEGACY IN LECCE  —  CODEX REGIA
-  </text>
-  <text x="200" y="124" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
-    Local-first Royal Studiolo &amp; knowledge-mastery web app for Master's coursework:
-  </text>
-  <text x="200" y="148" font-family="Georgia, serif" font-size="15" fill="#c5a059">
-    Markdown + LaTeX/MathJax notes, Pomodoro rank rituals, and optional Gemini API study-guide alchemy.
-  </text>
+    <!-- Floating Golden Embers -->
+    <g fill="#f5d061" filter="url(#glow1)">
+      <circle cx="980" cy="195" r="1.8" opacity="0">
+        <animate attributeName="cy" values="210;20" dur="6.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="6.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1040" cy="180" r="1.5" opacity="0">
+        <animate attributeName="cy" values="200;30" dur="7.5s" begin="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="7.5s" begin="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1130" cy="190" r="2.0" opacity="0">
+        <animate attributeName="cy" values="210;25" dur="5.8s" begin="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.9;0" dur="5.8s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
 
-  <!-- Tech Runestones -->
-  <g transform="translate(200, 165)">
-    <rect x="0" y="0" width="90" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
-    <text x="45" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Python</text>
+    <!-- Double Gilded Borders -->
+    <rect x="8" y="8" width="1184" height="204" rx="8" fill="none" stroke="url(#gold1)" stroke-width="2"/>
+    <rect x="15" y="15" width="1170" height="190" rx="6" fill="none" stroke="#881337" stroke-width="1.1"/>
 
-    <rect x="100" y="0" width="80" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
-    <text x="140" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Flask</text>
+    <!-- Left Rotating Medallion -->
+    <g transform="translate(106, 110)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+        <circle r="66" fill="none" stroke="url(#gold1)" stroke-width="1.5" stroke-dasharray="8 5"/>
+      </g>
+      <circle r="58" fill="#12090c" stroke="url(#gold1)" stroke-width="2" filter="url(#glow1)"/>
+      <circle r="48" fill="none" stroke="#7f1d1d" stroke-width="1" stroke-dasharray="4 3"/>
+      <text x="0" y="-10" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#d4af37">TOMVS</text>
+      <text x="0" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#f5d061">I</text>
+    </g>
 
-    <rect x="190" y="0" width="110" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
-    <text x="245" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">JavaScript</text>
+    <!-- Content -->
+    <text x="206" y="54" font-family="Georgia, serif" font-size="12" letter-spacing="4" fill="#d4af37">
+      ✦  ACTIVE QUEST  ·  UNIVERSITY OF SALENTO (LECCE)
+    </text>
+    <text x="206" y="94" font-family="Georgia, serif" font-size="33" font-weight="bold" letter-spacing="2" fill="url(#gold1)" filter="url(#glow1)">
+      LEGACY IN LECCE  —  CODEX REGIA
+    </text>
+    <text x="206" y="128" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
+      Local-first Royal Studiolo &amp; knowledge-mastery web app for Master's coursework:
+    </text>
+    <text x="206" y="152" font-family="Georgia, serif" font-size="15" fill="#c5a059">
+      Markdown + LaTeX/MathJax notes, Pomodoro rank rituals, and optional Gemini API study-guide alchemy.
+    </text>
 
-    <rect x="310" y="0" width="130" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
-    <text x="375" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">MathJax/LaTeX</text>
+    <!-- Tech Runestones -->
+    <g transform="translate(206, 170)">
+      <rect x="0" y="0" width="90" height="25" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+      <text x="45" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Python</text>
 
-    <rect x="450" y="0" width="110" height="24" rx="4" fill="#450a0a" stroke="#f5d061" stroke-width="1"/>
-    <text x="505" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Gemini API</text>
+      <rect x="100" y="0" width="80" height="25" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+      <text x="140" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Flask</text>
+
+      <rect x="190" y="0" width="110" height="25" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+      <text x="245" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">JavaScript</text>
+
+      <rect x="310" y="0" width="130" height="25" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+      <text x="375" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">MathJax/LaTeX</text>
+
+      <rect x="450" y="0" width="110" height="25" rx="4" fill="#450a0a" stroke="#f5d061" stroke-width="1.2"/>
+      <text x="505" y="17" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Gemini API</text>
+    </g>
   </g>
 </svg>
