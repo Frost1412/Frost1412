@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%" role="img" aria-label="Tomus I: Legacy In Lecce - Codex Regia">
+  <defs>
+    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b090a"/>
+      <stop offset="65%" stop-color="#1a0d11"/>
+      <stop offset="100%" stop-color="#2c0b12"/>
+    </linearGradient>
+    <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a7420"/>
+      <stop offset="50%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#9a7420"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="210" rx="12" fill="url(#cardBg1)"/>
+  <rect x="8" y="8" width="1184" height="194" rx="8" fill="none" stroke="url(#gold1)" stroke-width="1.6"/>
+  <rect x="14" y="14" width="1172" height="182" rx="6" fill="none" stroke="#7f1d1d" stroke-width="1"/>
+
+  <!-- Left Medallion -->
+  <g transform="translate(105, 105)">
+    <circle r="62" fill="#12090c" stroke="url(#gold1)" stroke-width="2"/>
+    <circle r="52" fill="none" stroke="#7f1d1d" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="0" y="-10" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#d4af37">TOMVS</text>
+    <text x="0" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061">I</text>
+  </g>
+
+  <!-- Right Decorative Seal -->
+  <g transform="translate(1110, 105)" opacity="0.2">
+    <circle r="66" fill="none" stroke="#f5d061" stroke-width="1.2"/>
+    <polygon points="0,-56 48,28 -48,28" fill="none" stroke="#f5d061" stroke-width="1"/>
+    <polygon points="0,56 48,-28 -48,-28" fill="none" stroke="#dc2626" stroke-width="1"/>
+  </g>
+
+  <!-- Content -->
+  <text x="200" y="54" font-family="Georgia, serif" font-size="12" letter-spacing="4" fill="#d4af37">
+    ACTIVE QUEST  ·  UNIVERSITY OF SALENTO (LECCE)
+  </text>
+  <text x="200" y="92" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="2" fill="#f5d061">
+    LEGACY IN LECCE  —  CODEX REGIA
+  </text>
+  <text x="200" y="124" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
+    Local-first Royal Studiolo &amp; knowledge-mastery web app for Master's coursework:
+  </text>
+  <text x="200" y="148" font-family="Georgia, serif" font-size="15" fill="#c5a059">
+    Markdown + LaTeX/MathJax notes, Pomodoro rank rituals, and optional Gemini API study-guide alchemy.
+  </text>
+
+  <!-- Tech Runestones -->
+  <g transform="translate(200, 165)">
+    <rect x="0" y="0" width="90" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+    <text x="45" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Python</text>
+
+    <rect x="100" y="0" width="80" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+    <text x="140" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Flask</text>
+
+    <rect x="190" y="0" width="110" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+    <text x="245" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">JavaScript</text>
+
+    <rect x="310" y="0" width="130" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+    <text x="375" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">MathJax/LaTeX</text>
+
+    <rect x="450" y="0" width="110" height="24" rx="4" fill="#450a0a" stroke="#f5d061" stroke-width="1"/>
+    <text x="505" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Gemini API</text>
+  </g>
+</svg>

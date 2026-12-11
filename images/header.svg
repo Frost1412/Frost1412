@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Kaiser Kim - Codex Frost1412 Royal Studiolo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080608"/>
+      <stop offset="50%" stop-color="#14090d"/>
+      <stop offset="100%" stop-color="#0a0809"/>
+    </linearGradient>
+    <radialGradient id="crimsonGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#7f1d1d" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#450a0a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#080608" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a7420"/>
+      <stop offset="30%" stop-color="#f5d061"/>
+      <stop offset="50%" stop-color="#fff1b8"/>
+      <stop offset="70%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#8b6516"/>
+    </linearGradient>
+    <linearGradient id="goldVert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#8b6516"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d4af37" stroke-width="0.3" stroke-opacity="0.08"/>
+      <circle cx="0" cy="0" r="1" fill="#f5d061" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Obsidian Canvas -->
+  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#gridPattern)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#crimsonGlow)"/>
+
+  <!-- Metaphor-inspired Astrolabe / Archetype Rings -->
+  <g transform="translate(600, 160)" opacity="0.22">
+    <circle r="138" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="6 4"/>
+    <circle r="118" fill="none" stroke="#dc2626" stroke-width="0.9"/>
+    <circle r="96" fill="none" stroke="url(#goldGrad)" stroke-width="0.8" stroke-dasharray="2 6"/>
+    <polygon points="0,-130 112,65 -112,65" fill="none" stroke="url(#goldGrad)" stroke-width="0.8"/>
+    <polygon points="0,130 112,-65 -112,-65" fill="none" stroke="#dc2626" stroke-width="0.8"/>
+  </g>
+
+  <!-- Outer & Inner Gilded Manuscript Frames -->
+  <rect x="14" y="14" width="1172" height="292" rx="10" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+  <rect x="22" y="22" width="1156" height="276" rx="7" fill="none" stroke="#7f1d1d" stroke-width="1.2"/>
+
+  <!-- Ornate Corner Filigree -->
+  <g stroke="url(#goldGrad)" stroke-width="1.6" fill="none">
+    <!-- Top Left -->
+    <path d="M 22 62 L 22 22 L 62 22"/>
+    <path d="M 30 50 L 30 30 L 50 30"/>
+    <circle cx="30" cy="30" r="2.5" fill="#f5d061"/>
+    <!-- Top Right -->
+    <path d="M 1138 22 L 1178 22 L 1178 62"/>
+    <path d="M 1150 30 L 1170 30 L 1170 50"/>
+    <circle cx="1170" cy="30" r="2.5" fill="#f5d061"/>
+    <!-- Bottom Left -->
+    <path d="M 22 258 L 22 298 L 62 298"/>
+    <path d="M 30 270 L 30 290 L 50 290"/>
+    <circle cx="30" cy="290" r="2.5" fill="#f5d061"/>
+    <!-- Bottom Right -->
+    <path d="M 1138 298 L 1178 298 L 1178 258"/>
+    <path d="M 1150 290 L 1170 290 L 1170 270"/>
+    <circle cx="1170" cy="290" r="2.5" fill="#f5d061"/>
+  </g>
+
+  <!-- Top Inscription -->
+  <text x="600" y="58" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="6" fill="#d4af37">
+    ANNO DOMINI MMXXVI  ·  CODEX REGIA  ·  LECCE &amp; HANOI
+  </text>
+
+  <!-- Moon Crest (ムーン Sigil) -->
+  <g transform="translate(600, 96)">
+    <path d="M -8 -14 A 15 15 0 1 0 12 10 A 12 12 0 1 1 -8 -14 Z" fill="url(#goldVert)"/>
+    <circle cx="9" cy="-6" r="2" fill="#f5d061"/>
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="bold" letter-spacing="8" fill="url(#goldGrad)">
+    KAISER KIM
+  </text>
+
+  <!-- Subtitle Divider -->
+  <line x1="330" y1="188" x2="555" y2="188" stroke="url(#goldGrad)" stroke-width="1"/>
+  <polygon points="600,181 607,188 600,195 593,188" fill="#dc2626" stroke="#f5d061" stroke-width="1"/>
+  <line x1="645" y1="188" x2="870" y2="188" stroke="url(#goldGrad)" stroke-width="1"/>
+
+  <!-- Subtitle -->
+  <text x="600" y="220" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3.5" fill="#f4ecd8">
+    ROYAL STUDIOLO OF FROST1412  ·  ムーン
+  </text>
+
+  <!-- Lower Motto -->
+  <text x="600" y="254" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" letter-spacing="2" fill="#c5a059">
+    Master's Scholar at University of Salento  ·  AI &amp; Software Architect  ·  FIT HANU Alumni
+  </text>
+
+  <!-- Bottom Seal Pill -->
+  <rect x="490" y="270" width="220" height="22" rx="11" fill="#450a0a" stroke="url(#goldGrad)" stroke-width="1"/>
+  <text x="600" y="285" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3" fill="#f5d061">
+    SCIENTIA POTENTIA EST
+  </text>
+</svg>

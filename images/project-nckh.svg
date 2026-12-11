@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%" role="img" aria-label="Tomus II: NCKH 2026 FITHANU - Speech Emotion Recognition">
+  <defs>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b090a"/>
+      <stop offset="65%" stop-color="#140c14"/>
+      <stop offset="100%" stop-color="#220c18"/>
+    </linearGradient>
+    <linearGradient id="gold2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a7420"/>
+      <stop offset="50%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#9a7420"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="210" rx="12" fill="url(#cardBg2)"/>
+  <rect x="8" y="8" width="1184" height="194" rx="8" fill="none" stroke="url(#gold2)" stroke-width="1.6"/>
+  <rect x="14" y="14" width="1172" height="182" rx="6" fill="none" stroke="#7f1d1d" stroke-width="1"/>
+
+  <!-- Left Medallion -->
+  <g transform="translate(105, 105)">
+    <circle r="62" fill="#12090c" stroke="url(#gold2)" stroke-width="2"/>
+    <circle r="52" fill="none" stroke="#7f1d1d" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="0" y="-10" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#d4af37">TOMVS</text>
+    <text x="0" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061">II</text>
+  </g>
+
+  <!-- Right Acoustic Wave Ornament -->
+  <g transform="translate(1030, 105)" opacity="0.28" stroke="#f5d061" stroke-width="2" fill="none">
+    <line x1="0" y1="-20" x2="0" y2="20"/>
+    <line x1="14" y1="-38" x2="14" y2="38"/>
+    <line x1="28" y1="-55" x2="28" y2="55" stroke="#dc2626"/>
+    <line x1="42" y1="-30" x2="42" y2="30"/>
+    <line x1="56" y1="-48" x2="56" y2="48" stroke="#dc2626"/>
+    <line x1="70" y1="-22" x2="70" y2="22"/>
+    <line x1="84" y1="-36" x2="84" y2="36"/>
+    <line x1="98" y1="-15" x2="98" y2="15"/>
+  </g>
+
+  <!-- Content -->
+  <text x="200" y="54" font-family="Georgia, serif" font-size="12" letter-spacing="4" fill="#d4af37">
+    SCIENTIFIC RESEARCH  ·  FIT HANU (TEAM NO. 10)
+  </text>
+  <text x="200" y="92" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="2" fill="#f5d061">
+    NCKH 2026 · VOX ANIMAE (SER)
+  </text>
+  <text x="200" y="124" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
+    Speech Emotion Recognition model fine-tuned on Wav2Vec2 across 8 RAVDESS emotion classes:
+  </text>
+  <text x="200" y="148" font-family="Georgia, serif" font-size="15" fill="#c5a059">
+    Full training &amp; evaluation pipeline paired with an interactive Streamlit oracle for real-time audio inference.
+  </text>
+
+  <!-- Tech Runestones -->
+  <g transform="translate(200, 165)">
+    <rect x="0" y="0" width="90" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+    <text x="45" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">PyTorch</text>
+
+    <rect x="100" y="0" width="125" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+    <text x="162" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Transformers</text>
+
+    <rect x="235" y="0" width="95" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+    <text x="282" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Wav2Vec2</text>
+
+    <rect x="340" y="0" width="90" height="24" rx="4" fill="#1a1214" stroke="#b8860b" stroke-width="1"/>
+    <text x="385" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Librosa</text>
+
+    <rect x="440" y="0" width="110" height="24" rx="4" fill="#450a0a" stroke="#f5d061" stroke-width="1"/>
+    <text x="495" y="16" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#f5d061">Streamlit</text>
+  </g>
+</svg>
