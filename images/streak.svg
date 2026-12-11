@@ -34,47 +34,29 @@
       </rect>
     </g>
 
-<<<<<<< HEAD
     <rect x="10" y="10" width="1180" height="140" rx="8" fill="none" stroke="url(#streakGold)" stroke-width="2"/>
     <rect x="16" y="16" width="1168" height="128" rx="6" fill="none" stroke="#881337" stroke-width="1.1"/>
 
     <line x1="400" y1="28" x2="400" y2="132" stroke="#7f1d1d" stroke-width="1.2"/>
     <line x1="800" y1="28" x2="800" y2="132" stroke="#7f1d1d" stroke-width="1.2"/>
 
-    <!-- Left: Total Contributions -->
     <text x="200" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">47</text>
     <text x="200" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">TOTAL CONTRIBUTIONS</text>
     <text x="200" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Last 365 Days</text>
 
-    <!-- Center: Active Quest with Rotating Halo -->
     <g transform="translate(600, 58)">
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
         <circle r="39" fill="none" stroke="#f5d061" stroke-width="1.2" stroke-dasharray="6 4"/>
       </g>
       <circle r="32" fill="#2a0a10" stroke="#f5d061" stroke-width="2" filter="url(#streakGlow)"/>
-      <text x="0" y="9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#f5d061">28</text>
+      <text x="0" y="9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#f5d061">2</text>
     </g>
-    <text x="600" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f5d061">DECEMBER QUEST COMMITS</text>
-    <text x="600" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Legacy In Lecce</text>
+    <text x="600" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f5d061">CURRENT STREAK</text>
+    <text x="600" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Days Unbroken</text>
 
-    <!-- Right: Public Repositories -->
-    <text x="1000" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">14</text>
-    <text x="1000" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">PUBLIC REPOSITORIES</text>
-    <text x="1000" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Oct 2023 – Present</text>
+    <text x="1000" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">2</text>
+    <text x="1000" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">LONGEST STREAK</text>
+    <text x="1000" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Days Record</text>
   </g>
-=======
-  <text x="200" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#f5d061">45</text>
-  <text x="200" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">TOTAL CONTRIBUTIONS</text>
-  <text x="200" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Last 365 Days</text>
-
-  <circle cx="600" cy="56" r="32" fill="#2a0a10" stroke="#f5d061" stroke-width="2"/>
-  <text x="600" y="65" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#f5d061">2</text>
-  <text x="600" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f5d061">CURRENT STREAK</text>
-  <text x="600" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Days Unbroken</text>
-
-  <text x="1000" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#f5d061">2</text>
-  <text x="1000" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">LONGEST STREAK</text>
-  <text x="1000" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Days Record</text>
->>>>>>> 1096887f8dd9f49ddc7c50e49cfacb357b7b0390
 </svg>
