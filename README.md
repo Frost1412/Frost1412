@@ -27,6 +27,7 @@
 </p>
 
 ### `I.` Prologvs
+<sub><i>DE VITA ET ITINERE SCHOLARIS — The Scholar's Chronicle</i></sub>
 
 > *"Per aspera ad astra — From the halls of **Hanoi University** to the baroque stone of **Lecce**, forging knowledge in silicon, voice, and code."*
 
@@ -41,6 +42,7 @@ Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). C
 </p>
 
 ### `II.` Projects
+<sub><i>ARCHIVVM OPERVM — The Grand Tomes</i></sub>
 
 <p align="center">
   <a href="https://github.com/Frost1412/Legacy_In_Lecce">
@@ -79,6 +81,7 @@ Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). C
 </p>
 
 ### `III.` Stack
+<sub><i>ARSENALIVM ARTIS — Alchemy &amp; Craft</i></sub>
 
 <p align="center">
   <img src="images/stack.svg" alt="Arsenalium Artis - Tech Stack" width="100%" />
@@ -89,6 +92,7 @@ Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). C
 </p>
 
 ### `IV.` Stats
+<sub><i>ANNALES ET STATISTICAE — The Royal Ledger</i></sub>
 
 <p align="center">
   <img src="images/stats.svg" alt="Royal Ledger - GitHub Statistics" width="100%" />
@@ -99,5 +103,5 @@ Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). C
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b8860b,50:6b1019,100:0b090a&height=110&section=footer&text=FINIS%20CORONAT%20OPUS&fontSize=20&fontColor=f5d061&fontAlignY=72" width="100%" alt="Finis Coronat Opus Footer" />
+  <img src="images/footer.svg" alt="Finis Coronat Opus - Codex Frost1412 Colophon" width="100%" />
 </p>
