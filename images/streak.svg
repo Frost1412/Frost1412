@@ -34,6 +34,7 @@
       </rect>
     </g>
 
+<<<<<<< HEAD
     <rect x="10" y="10" width="1180" height="140" rx="8" fill="none" stroke="url(#streakGold)" stroke-width="2"/>
     <rect x="16" y="16" width="1168" height="128" rx="6" fill="none" stroke="#881337" stroke-width="1.1"/>
 
@@ -62,4 +63,18 @@
     <text x="1000" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">PUBLIC REPOSITORIES</text>
     <text x="1000" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Oct 2023 – Present</text>
   </g>
+=======
+  <text x="200" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#f5d061">45</text>
+  <text x="200" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">TOTAL CONTRIBUTIONS</text>
+  <text x="200" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Last 365 Days</text>
+
+  <circle cx="600" cy="56" r="32" fill="#2a0a10" stroke="#f5d061" stroke-width="2"/>
+  <text x="600" y="65" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#f5d061">2</text>
+  <text x="600" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f5d061">CURRENT STREAK</text>
+  <text x="600" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Days Unbroken</text>
+
+  <text x="1000" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#f5d061">2</text>
+  <text x="1000" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#f4ecd8">LONGEST STREAK</text>
+  <text x="1000" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c5a059">Days Record</text>
+>>>>>>> 1096887f8dd9f49ddc7c50e49cfacb357b7b0390
 </svg>
