@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="100%" role="img" aria-label="Royal Dispatches - Contact Kaiser Kim">
+  <defs>
+    <linearGradient id="ctBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="50%" stop-color="#1c0912"/>
+      <stop offset="100%" stop-color="#070507"/>
+    </linearGradient>
+    <linearGradient id="ctGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6516"/>
+      <stop offset="40%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
+    </linearGradient>
+    <linearGradient id="ctSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ctGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="ctClip"><rect width="1000" height="190" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#ctClip)">
+    <rect width="1000" height="190" fill="url(#ctBg)"/>
+
+    <g transform="skewX(-24)">
+      <rect x="-220" y="-10" width="150" height="210" fill="url(#ctSheen)">
+        <animate attributeName="x" values="-220;1280;-220" dur="10s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="10" y="10" width="980" height="170" rx="10" fill="none" stroke="url(#ctGold)" stroke-width="2.2"/>
+    <rect x="18" y="18" width="964" height="154" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+
+    <text x="500" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" letter-spacing="4" fill="url(#ctGold)" filter="url(#ctGlow)">
+      ✦  SEND A ROYAL DISPATCH  ✦
+    </text>
+    <line x1="160" y1="68" x2="840" y2="68" stroke="url(#ctGold)" stroke-width="0.9" opacity="0.8"/>
+
+    <!-- Vertical Dividers -->
+    <line x1="360" y1="86" x2="360" y2="152" stroke="#7f1d1d" stroke-width="1.2"/>
+    <line x1="680" y1="86" x2="680" y2="152" stroke="#7f1d1d" stroke-width="1.2"/>
+
+    <!-- Column 1: Email -->
+    <text x="195" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2.5" fill="#d4af37">
+      ELECTRONIC SCROLL
+    </text>
+    <text x="195" y="138" text-anchor="middle" font-family="Consolas, monospace" font-size="15.5" font-weight="bold" fill="#f4ecd8">
+      Nguyenkimdinh1412@gmail.com
+    </text>
+
+    <!-- Column 2: GitHub -->
+    <text x="520" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2.5" fill="#d4af37">
+      CITADEL HALL
+    </text>
+    <text x="520" y="138" text-anchor="middle" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#f5d061">
+      github.com/Frost1412
+    </text>
+
+    <!-- Column 3: Realm -->
+    <text x="830" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2.5" fill="#d4af37">
+      REALM &amp; TIMEZONE
+    </text>
+    <text x="830" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="15.5" font-weight="bold" fill="#f4ecd8">
+      Lecce, Italy · Hanoi, VN
+    </text>
+  </g>
+</svg>

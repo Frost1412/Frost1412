@@ -105,5 +105,28 @@ Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). A
 </p>
 
 <p align="center">
+  <img src="images/divider.svg" alt="divider" width="100%" />
+</p>
+
+### `V.` Contact
+<sub><i>CORRESPONDENTIA — Send a Royal Dispatch</i></sub>
+
+<p align="center">
+  <a href="mailto:Nguyenkimdinh1412@gmail.com">
+    <img src="images/contact.svg" alt="Royal Dispatches - Contact Kaiser Kim" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:Nguyenkimdinh1412@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Nguyenkimdinh1412%40gmail.com-7f1d1d?style=for-the-badge&labelColor=0b090a&color=b8860b" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Frost1412">
+    <img src="https://img.shields.io/badge/GITHUB-%40Frost1412-7f1d1d?style=for-the-badge&labelColor=0b090a&color=7f1d1d" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
   <img src="images/footer.svg" alt="Finis Coronat Opus - Codex Frost1412 Colophon" width="100%" />
 </p>
