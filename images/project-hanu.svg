@@ -1,120 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="100%" role="img" aria-label="Tomus III: FIT HANU Foundations - DSA2024, AIN2024, PR1, PR2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Tomus IV: FIT HANU Foundations - DSA2024, AIN2024, PR1, PR2">
   <defs>
-    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070507"/>
-      <stop offset="55%" stop-color="#150d09"/>
+    <linearGradient id="hnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090507"/>
+      <stop offset="55%" stop-color="#170e09"/>
       <stop offset="100%" stop-color="#2c190b"/>
     </linearGradient>
-    <radialGradient id="spot3" cx="14%" cy="50%" r="44%">
-      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#070507" stop-opacity="0"/>
+    <radialGradient id="hnHalo" cx="80%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.32">
+        <animate attributeName="stop-opacity" values="0.2;0.42;0.2" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#090507" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="gold3" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="hnLeftFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090507" stop-opacity="1"/>
+      <stop offset="44%" stop-color="#0c0708" stop-opacity="0.96"/>
+      <stop offset="68%" stop-color="#120b09" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090507" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hnGold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#9a7420"/>
-      <stop offset="36%" stop-color="#f5d061"/>
-      <stop offset="52%" stop-color="#fff8d6">
+      <stop offset="32%" stop-color="#f5d061"/>
+      <stop offset="50%" stop-color="#fff8d6">
         <animate attributeName="offset" values="0.12;0.88;0.12" dur="6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="76%" stop-color="#d4af37"/>
+      <stop offset="72%" stop-color="#d4af37"/>
       <stop offset="100%" stop-color="#7c5611"/>
     </linearGradient>
-    <linearGradient id="sheen3" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="hnSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.13"/>
       <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
     </linearGradient>
-    <filter id="glow3" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+    <filter id="hnGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="clip3"><rect width="1000" height="290" rx="14"/></clipPath>
+    <clipPath id="hnClip"><rect width="1000" height="310" rx="14"/></clipPath>
   </defs>
 
-  <g clip-path="url(#clip3)">
-    <rect width="1000" height="290" fill="url(#bg3)"/>
-    <rect width="1000" height="290" fill="url(#spot3)"/>
+  <g clip-path="url(#hnClip)">
+    <rect width="1000" height="310" fill="url(#hnBg)"/>
+    <rect width="1000" height="310" fill="url(#hnHalo)"/>
 
-    <!-- Diagonal Gold Foil Sweep -->
+    <!-- Large Rotating Astrolabe + Pulsing Algorithmic Constellation on the Right -->
+    <g transform="translate(790, 155)">
+      <g opacity="0.28">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="64s" repeatCount="indefinite"/>
+        <circle r="118" fill="none" stroke="#f5d061" stroke-width="1" stroke-dasharray="6 6"/>
+        <circle r="86" fill="none" stroke="#dc2626" stroke-width="0.9"/>
+      </g>
+      <g stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55">
+        <line x1="-110" y1="-60" x2="-22" y2="-88"/>
+        <line x1="-22" y1="-88" x2="72" y2="-40"/>
+        <line x1="72" y1="-40" x2="112" y2="38"/>
+        <line x1="-110" y1="-60" x2="-58" y2="48"/>
+        <line x1="-58" y1="48" x2="22" y2="86"/>
+        <line x1="22" y1="86" x2="112" y2="38"/>
+        <line x1="-22" y1="-88" x2="-8" y2="10"/>
+        <line x1="72" y1="-40" x2="-8" y2="10"/>
+        <line x1="-58" y1="48" x2="-8" y2="10"/>
+        <line x1="22" y1="86" x2="-8" y2="10"/>
+      </g>
+      <g fill="#f5d061" filter="url(#hnGlow)">
+        <circle cx="-110" cy="-60" r="5"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.1s" repeatCount="indefinite"/></circle>
+        <circle cx="-22" cy="-88" r="6"><animate attributeName="opacity" values="1;0.4;1" dur="3.5s" repeatCount="indefinite"/></circle>
+        <circle cx="72" cy="-40" r="5.5"><animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.8s" repeatCount="indefinite"/></circle>
+        <circle cx="112" cy="38" r="6" fill="#dc2626"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.2s" repeatCount="indefinite"/></circle>
+        <circle cx="-58" cy="48" r="5.5"><animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.8s" repeatCount="indefinite"/></circle>
+        <circle cx="22" cy="86" r="5"><animate attributeName="opacity" values="0.9;0.35;0.9" dur="2.9s" repeatCount="indefinite"/></circle>
+        <circle cx="-8" cy="10" r="7.5" fill="#fff3b0"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+
+    <!-- Seamless Horizontal Fade -->
+    <rect width="1000" height="310" fill="url(#hnLeftFade)"/>
+
+    <!-- Diagonal Golden Foil Sweep -->
     <g transform="skewX(-24)">
-      <rect x="-240" y="-10" width="160" height="310" fill="url(#sheen3)">
-        <animate attributeName="x" values="-240;1280;-240" dur="10.8s" begin="3s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      <rect x="-240" y="-10" width="150" height="330" fill="url(#hnSheen)">
+        <animate attributeName="x" values="-240;1280;-240" dur="10.8s" begin="3.2s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Prominent Pulsing Algorithmic Constellation (Right) -->
-    <g transform="translate(800, 62)" stroke="#d4af37" stroke-width="1.4" stroke-opacity="0.45">
-      <line x1="25" y1="25" x2="98" y2="62"/>
-      <line x1="98" y1="62" x2="152" y2="20"/>
-      <line x1="98" y1="62" x2="72" y2="132"/>
-      <line x1="72" y1="132" x2="148" y2="118"/>
-      <line x1="25" y1="25" x2="18" y2="110"/>
-      <line x1="18" y1="110" x2="72" y2="132"/>
-      <line x1="152" y1="20" x2="148" y2="118"/>
-      <g fill="#f5d061" filter="url(#glow3)">
-        <circle cx="25" cy="25" r="5.5"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></circle>
-        <circle cx="98" cy="62" r="7"><animate attributeName="opacity" values="1;0.4;1" dur="3.4s" repeatCount="indefinite"/></circle>
-        <circle cx="152" cy="20" r="5"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.6s" repeatCount="indefinite"/></circle>
-        <circle cx="72" cy="132" r="6"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.8s" repeatCount="indefinite"/></circle>
-        <circle cx="148" cy="118" r="5.5" fill="#dc2626"><animate attributeName="opacity" values="0.9;0.35;0.9" dur="2.9s" repeatCount="indefinite"/></circle>
-        <circle cx="18" cy="110" r="4.8"><animate attributeName="opacity" values="0.4;0.9;0.4" dur="3.2s" repeatCount="indefinite"/></circle>
-      </g>
+    <!-- Ornate Double Gilded Borders & Corner Filigree -->
+    <rect x="8" y="8" width="984" height="294" rx="10" fill="none" stroke="url(#hnGold)" stroke-width="2.4"/>
+    <rect x="15" y="15" width="970" height="280" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#hnGlow)">
+      <path d="M 15 54 L 15 15 L 54 15"/><circle cx="23" cy="23" r="2.6" fill="#f5d061"/>
+      <path d="M 946 15 L 985 15 L 985 54"/><circle cx="977" cy="23" r="2.6" fill="#f5d061"/>
+      <path d="M 15 256 L 15 295 L 54 295"/><circle cx="23" cy="287" r="2.6" fill="#f5d061"/>
+      <path d="M 946 295 L 985 295 L 985 256"/><circle cx="977" cy="287" r="2.6" fill="#f5d061"/>
     </g>
 
-    <!-- Ornate Double Gilded Borders & Corner Brackets -->
-    <rect x="10" y="10" width="980" height="270" rx="10" fill="none" stroke="url(#gold3)" stroke-width="2.4"/>
-    <rect x="18" y="18" width="964" height="254" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#glow3)">
-      <path d="M 18 58 L 18 18 L 58 18"/><circle cx="26" cy="26" r="2.8" fill="#f5d061"/>
-      <path d="M 942 18 L 982 18 L 982 58"/><circle cx="974" cy="26" r="2.8" fill="#f5d061"/>
-      <path d="M 18 232 L 18 272 L 58 272"/><circle cx="26" cy="264" r="2.8" fill="#f5d061"/>
-      <path d="M 942 272 L 982 272 L 982 232"/><circle cx="974" cy="264" r="2.8" fill="#f5d061"/>
-    </g>
-
-    <!-- Left Regal Tome Medallion -->
-    <g transform="translate(116, 145)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite"/>
-        <circle r="78" fill="none" stroke="url(#gold3)" stroke-width="1.6" stroke-dasharray="10 6"/>
-      </g>
-      <circle r="67" fill="#12080c" stroke="url(#gold3)" stroke-width="2.4" filter="url(#glow3)"/>
-      <circle r="56" fill="none" stroke="#991b1b" stroke-width="1.2" stroke-dasharray="4 3"/>
-      <text x="0" y="-15" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3.5" fill="#d4af37">TOMVS</text>
-      <text x="0" y="33" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#f5d061">IV</text>
-    </g>
-
-    <!-- Main Readable Content Block -->
-    <text x="232" y="62" font-family="Georgia, serif" font-size="14" letter-spacing="3.5" fill="#d4af37">
-      ◄  ORIGIN BOW  ·  HANOI UNIVERSITY
+    <!-- Top Chapter Tag -->
+    <text x="44" y="48" font-family="Georgia, serif" font-size="12.5" font-weight="bold" letter-spacing="3" fill="#f5d061">
+      TOMVS IV  ·  ◄ ORIGIN BOW
     </text>
 
-    <text x="232" y="112" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="1.5" fill="url(#gold3)" filter="url(#glow3)">
+    <!-- Main Project Title -->
+    <text x="44" y="96" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="1.6" fill="url(#hnGold)" filter="url(#hnGlow)">
       ARCANE FOUNDATIONS
     </text>
 
-    <text x="232" y="142" font-family="Georgia, serif" font-size="16" font-style="italic" letter-spacing="2.2" fill="#f5d061" opacity="0.9">
-      DSA2024 · AIN2024 · PR1 · PR2 · ASSIGMENT2
-    </text>
-
-    <text x="232" y="178" font-family="Georgia, serif" font-size="18.5" fill="#f4ecd8">
+    <!-- Subtitle / Description -->
+    <text x="44" y="126" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
       Data Structures &amp; Algorithms, Artificial Intelligence, and
     </text>
-    <text x="232" y="206" font-family="Georgia, serif" font-size="17.5" fill="#d8c398">
+    <text x="44" y="148" font-family="Georgia, serif" font-size="15.5" fill="#d8c398">
       Object-Oriented software craft forged at FIT HANU.
     </text>
 
-    <!-- Large Readable Tech Runestones -->
-    <g transform="translate(232, 228)" font-family="Consolas, monospace" font-size="14.5" font-weight="bold">
-      <rect x="0" y="0" width="88" height="34" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.2"/>
-      <text x="44" y="22" text-anchor="middle" fill="#f5d061">Java</text>
+    <!-- Repo Link Line -->
+    <text x="44" y="175" font-family="Consolas, monospace" font-size="13" fill="#c5a059">
+      ↗ github.com/Frost1412?tab=repositories
+    </text>
 
-      <rect x="100" y="0" width="98" height="34" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.2"/>
-      <text x="149" y="22" text-anchor="middle" fill="#f5d061">Python</text>
+    <!-- qxbao-Style 3 Metric Callouts -->
+    <g transform="translate(44, 214)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#f5d061">5</text>
+      <text x="0" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">core chronicles</text>
 
-      <rect x="210" y="0" width="136" height="34" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.2"/>
-      <text x="278" y="22" text-anchor="middle" fill="#f5d061">Algorithms</text>
+      <text x="132" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#fff3b0">Java</text>
+      <text x="132" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">&amp; Python core</text>
 
-      <rect x="358" y="0" width="86" height="34" rx="6" fill="#4c0810" stroke="#f5d061" stroke-width="1.4"/>
-      <text x="401" y="22" text-anchor="middle" fill="#fff3b0">OOP</text>
+      <text x="260" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#dc2626">DSA</text>
+      <text x="260" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">OOP &amp; AI basics</text>
+    </g>
+
+    <!-- Tech Runestones -->
+    <g transform="translate(44, 252)" font-family="Consolas, monospace" font-size="13" font-weight="bold">
+      <rect x="0" y="0" width="70" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="35" y="19.5" text-anchor="middle" fill="#f5d061">Java</text>
+
+      <rect x="80" y="0" width="82" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="121" y="19.5" text-anchor="middle" fill="#f5d061">Python</text>
+
+      <rect x="172" y="0" width="110" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
+      <text x="227" y="19.5" text-anchor="middle" fill="#f5d061">Algorithms</text>
+
+      <rect x="292" y="0" width="74" height="30" rx="15" fill="#4c0810" stroke="#f5d061" stroke-width="1.2"/>
+      <text x="329" y="19.5" text-anchor="middle" fill="#fff3b0">OOP</text>
     </g>
   </g>
 </svg>
