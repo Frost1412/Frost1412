@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="images/codex-centerpiece.svg" alt="Vitruvian Astrolabe of the Royal Studiolo" width="820" />
+  <img src="images/codex-centerpiece.svg" alt="Archetypvm Sagittarii - The Scholar Archer Monument" width="100%" />
 </p>
 
 <!-- I. PROLOGVS -->

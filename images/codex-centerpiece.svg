@@ -1,107 +1,237 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="100%" role="img" aria-label="Vitruvian Astrolabe of the Royal Studiolo - Frost1412">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="100%" role="img" aria-label="Archetypvm Sagittarii - The Scholar Archer Monument of Kaiser Kim">
   <defs>
-    <radialGradient id="astroVoid" cx="50%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#2b0913" stop-opacity="0.9"/>
-      <stop offset="52%" stop-color="#11060a" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#050406" stop-opacity="0"/>
+    <linearGradient id="sgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060406"/>
+      <stop offset="50%" stop-color="#1c0811"/>
+      <stop offset="100%" stop-color="#070507"/>
+    </linearGradient>
+    <radialGradient id="sgHalo" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.46">
+        <animate attributeName="stop-opacity" values="0.34;0.56;0.34" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#450a0a" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#060406" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="corePulse" cx="50%" cy="50%" r="24%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.42">
-        <animate attributeName="stop-opacity" values="0.24;0.55;0.24" dur="3.8s" repeatCount="indefinite"/>
+    <radialGradient id="sgCore" cx="50%" cy="50%" r="24%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.34">
+        <animate attributeName="stop-opacity" values="0.22;0.48;0.22" dur="3.8s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="sgGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6516"/>
+      <stop offset="35%" stop-color="#f5d061"/>
+      <stop offset="50%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
+    </linearGradient>
+    <linearGradient id="sgBrass" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#8b6516"/>
       <stop offset="45%" stop-color="#fff3b0"/>
       <stop offset="100%" stop-color="#7c5611"/>
     </linearGradient>
-    <filter id="astroGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+    <linearGradient id="sgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sgGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <filter id="sgJewel" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="3.4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sgClip"><rect width="1000" height="440" rx="14"/></clipPath>
   </defs>
 
-  <!-- Subtle Radial Sanctuary Glow -->
-  <ellipse cx="410" cy="165" rx="340" ry="155" fill="url(#astroVoid)"/>
-  <circle cx="410" cy="165" r="140" fill="url(#corePulse)"/>
+  <g clip-path="url(#sgClip)">
+    <!-- Background Layers -->
+    <rect width="1000" height="440" fill="url(#sgBg)"/>
+    <rect width="1000" height="440" fill="url(#sgHalo)"/>
+    <rect width="1000" height="440" fill="url(#sgCore)"/>
 
-  <!-- Vitruvian Horizontal & Vertical Drafting Axes -->
-  <g stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 6" opacity="0.42">
-    <line x1="80" y1="165" x2="740" y2="165"/>
-    <line x1="410" y1="18" x2="410" y2="312"/>
-  </g>
+    <!-- Diagonal Golden Foil Sweep -->
+    <g transform="skewX(-24)">
+      <rect x="-240" y="-10" width="170" height="460" fill="url(#sgSheen)">
+        <animate attributeName="x" values="-240;1320;-240" dur="9.8s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
 
-  <!-- Left & Right Classical Annotation Callouts -->
-  <g font-family="Georgia, serif" font-size="11.5" letter-spacing="2.2" fill="#d8c398" opacity="0.9">
-    <text x="64" y="96">ARCHETYPE</text>
-    <text x="64" y="114" font-size="13.5" font-weight="bold" fill="#f5d061">THE POLYMATH</text>
-    <line x1="196" y1="108" x2="262" y2="128" stroke="#b8860b" stroke-width="0.9" opacity="0.7"/>
-    <circle cx="262" cy="128" r="2.5" fill="#f5d061"/>
+    <!-- Vitruvian Drafting Crosshairs -->
+    <g stroke="#d4af37" stroke-width="0.65" stroke-dasharray="4 6" opacity="0.3">
+      <line x1="50" y1="218" x2="950" y2="218"/>
+      <line x1="500" y1="74" x2="500" y2="366"/>
+    </g>
 
-    <text x="64" y="222">CITADEL</text>
-    <text x="64" y="240" font-size="13.5" font-weight="bold" fill="#f5d061">LECCE · SALENTO</text>
-    <line x1="208" y1="230" x2="274" y2="206" stroke="#b8860b" stroke-width="0.9" opacity="0.7"/>
-    <circle cx="274" cy="206" r="2.5" fill="#f5d061"/>
+    <!-- Left Subtle Sagittarius Star-Map Constellation -->
+    <g opacity="0.42" stroke="#d4af37" stroke-width="0.8" stroke-dasharray="3 4">
+      <line x1="115" y1="185" x2="175" y2="150"/>
+      <line x1="175" y1="150" x2="225" y2="195"/>
+      <line x1="225" y1="195" x2="195" y2="255"/>
+      <line x1="195" y1="255" x2="132" y2="238"/>
+      <line x1="132" y1="238" x2="115" y2="185"/>
+    </g>
+    <g fill="#f5d061" filter="url(#sgGlow)">
+      <circle cx="115" cy="185" r="2.2"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="175" cy="150" r="2.8"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/></circle>
+      <circle cx="225" cy="195" r="2.0"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="195" cy="255" r="2.4"><animate attributeName="opacity" values="0.8;0.3;0.8" dur="3.7s" repeatCount="indefinite"/></circle>
+      <circle cx="132" cy="238" r="2.0"><animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.5s" repeatCount="indefinite"/></circle>
+    </g>
 
-    <text x="756" y="96" text-anchor="end">ORIGIN GUILD</text>
-    <text x="756" y="114" text-anchor="end" font-size="13.5" font-weight="bold" fill="#f5d061">FIT HANU</text>
-    <line x1="628" y1="108" x2="558" y2="128" stroke="#b8860b" stroke-width="0.9" opacity="0.7"/>
-    <circle cx="558" cy="128" r="2.5" fill="#f5d061"/>
+    <!-- Right Subtle Star-Map Echo -->
+    <g opacity="0.38" stroke="#d4af37" stroke-width="0.8" stroke-dasharray="3 4">
+      <line x1="795" y1="155" x2="862" y2="178"/>
+      <line x1="862" y1="178" x2="890" y2="232"/>
+      <line x1="862" y1="178" x2="825" y2="258"/>
+      <line x1="825" y1="258" x2="778" y2="215"/>
+    </g>
+    <g fill="#f5d061" filter="url(#sgGlow)">
+      <circle cx="795" cy="155" r="2.2"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="862" cy="178" r="2.9"><animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.0s" repeatCount="indefinite"/></circle>
+      <circle cx="890" cy="232" r="2.0"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="825" cy="258" r="2.5"><animate attributeName="opacity" values="0.85;0.3;0.85" dur="3.8s" repeatCount="indefinite"/></circle>
+    </g>
 
-    <text x="756" y="222" text-anchor="end">CURRENT STANCE</text>
-    <text x="756" y="240" text-anchor="end" font-size="13.5" font-weight="bold" fill="#f5d061">FOCUSING</text>
-    <line x1="612" y1="230" x2="546" y2="206" stroke="#b8860b" stroke-width="0.9" opacity="0.7"/>
-    <circle cx="546" cy="206" r="2.5" fill="#f5d061"/>
-  </g>
+    <!-- Double Gilded Baroque Borders & Corner Filigree -->
+    <rect x="10" y="10" width="980" height="420" rx="10" fill="none" stroke="url(#sgGold)" stroke-width="2.4"/>
+    <rect x="18" y="18" width="964" height="404" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#sgGlow)">
+      <path d="M 18 58 L 18 18 L 58 18"/><circle cx="26" cy="26" r="2.8" fill="#f5d061"/>
+      <path d="M 942 18 L 982 18 L 982 58"/><circle cx="974" cy="26" r="2.8" fill="#f5d061"/>
+      <path d="M 18 382 L 18 422 L 58 422"/><circle cx="26" cy="414" r="2.8" fill="#f5d061"/>
+      <path d="M 942 422 L 982 422 L 982 382"/><circle cx="974" cy="414" r="2.8" fill="#f5d061"/>
+    </g>
 
-  <!-- Central Vitruvian Celestial Astrolabe -->
-  <g transform="translate(410, 165)">
-    <!-- Outer Slow Dial (Roman Numerals / Compass Ticks) -->
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/>
-      <circle r="136" fill="none" stroke="url(#brassGrad)" stroke-width="1.5"/>
-      <circle r="126" fill="none" stroke="#881337" stroke-width="1" stroke-dasharray="3 5"/>
-      <g font-family="Georgia, serif" font-size="10.5" fill="#f5d061" text-anchor="middle">
-        <text x="0" y="-114">XII</text>
-        <text x="116" y="4">III</text>
-        <text x="0" y="121">VI</text>
-        <text x="-116" y="4">IX</text>
+    <!-- Top Imperial Cornice -->
+    <line x1="68" y1="48" x2="262" y2="48" stroke="url(#sgGold)" stroke-width="1" opacity="0.85"/>
+    <line x1="738" y1="48" x2="932" y2="48" stroke="url(#sgGold)" stroke-width="1" opacity="0.85"/>
+    <text x="500" y="53" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="bold" letter-spacing="4" fill="url(#sgGold)" filter="url(#sgGlow)">
+      ✦  ARCHETYPVM SAGITTARII  ✦
+    </text>
+    <text x="500" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-style="italic" letter-spacing="2.6" fill="#d8c398">
+      THE SCHOLAR ARCHER  ·  ムーン  ·  FIRE &amp; JUPITER
+    </text>
+
+    <!-- Central Vitruvian Celestial Astrolabe -->
+    <g transform="translate(500, 218)">
+      <!-- Outer Dial (Clockwise) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/>
+        <circle r="134" fill="none" stroke="url(#sgBrass)" stroke-width="1.6"/>
+        <circle r="124" fill="none" stroke="#881337" stroke-width="1" stroke-dasharray="3 5"/>
+        <g font-family="Georgia, serif" font-size="10.5" fill="#f5d061" text-anchor="middle">
+          <text x="0" y="-112">XII</text>
+          <text x="114" y="4">III</text>
+          <text x="0" y="119">VI</text>
+          <text x="-114" y="4">IX</text>
+        </g>
+        <circle cx="0" cy="-134" r="3.5" fill="#fff3b0" filter="url(#sgGlow)"/>
+        <circle cx="134" cy="0" r="3" fill="#dc2626"/>
+        <circle cx="0" cy="134" r="3.5" fill="#fff3b0" filter="url(#sgGlow)"/>
+        <circle cx="-134" cy="0" r="3" fill="#dc2626"/>
       </g>
-      <circle cx="0" cy="-136" r="3.5" fill="#fff3b0" filter="url(#astroGlow)"/>
-      <circle cx="136" cy="0" r="3" fill="#dc2626"/>
-      <circle cx="0" cy="136" r="3.5" fill="#fff3b0" filter="url(#astroGlow)"/>
-      <circle cx="-136" cy="0" r="3" fill="#dc2626"/>
+
+      <!-- Vitruvian Inscribed Square -->
+      <rect x="-74" y="-74" width="148" height="148" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.5"/>
+
+      <!-- Middle Counter-Rotating Sacred Geometry -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="42s" repeatCount="indefinite"/>
+        <circle r="100" fill="none" stroke="#f5d061" stroke-width="1.2" stroke-dasharray="10 6"/>
+        <polygon points="0,-100 86.6,50 -86.6,50" fill="none" stroke="url(#sgBrass)" stroke-width="1.2" opacity="0.82"/>
+        <polygon points="0,100 86.6,-50 -86.6,-50" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.8"/>
+      </g>
+
+      <!-- Inner Orbital Rings -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+        <ellipse rx="68" ry="26" fill="none" stroke="#f5d061" stroke-width="1" opacity="0.6" transform="rotate(28)"/>
+        <ellipse rx="68" ry="26" fill="none" stroke="#dc2626" stroke-width="1" opacity="0.6" transform="rotate(-28)"/>
+        <circle cx="62" cy="0" r="2.8" fill="#fff3b0" filter="url(#sgGlow)"/>
+      </g>
     </g>
 
-    <!-- Vitruvian Inscribed Square -->
-    <rect x="-74" y="-74" width="148" height="148" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.52"/>
-
-    <!-- Middle Counter-Rotating Sacred Geometry Ring -->
+    <!-- Golden Archer's Arrow Piercing Diagonally Toward Jupiter (Hanoi -> Lecce) -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="42s" repeatCount="indefinite"/>
-      <circle r="102" fill="none" stroke="#f5d061" stroke-width="1.2" stroke-dasharray="10 6"/>
-      <polygon points="0,-102 88,51 -88,51" fill="none" stroke="url(#brassGrad)" stroke-width="1.2" opacity="0.82"/>
-      <polygon points="0,102 88,-51 -88,-51" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.8"/>
-      <circle cx="0" cy="-102" r="3.2" fill="#f5d061" filter="url(#astroGlow)"/>
-      <circle cx="88" cy="51" r="2.8" fill="#f5d061"/>
-      <circle cx="-88" cy="51" r="2.8" fill="#f5d061"/>
-    </g>
-
-    <!-- Inner Rotating Orbital Ring -->
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
-      <ellipse rx="68" ry="26" fill="none" stroke="#f5d061" stroke-width="1" opacity="0.65" transform="rotate(28)"/>
-      <ellipse rx="68" ry="26" fill="none" stroke="#dc2626" stroke-width="1" opacity="0.65" transform="rotate(-28)"/>
-      <circle cx="62" cy="0" r="3" fill="#fff3b0" filter="url(#astroGlow)"/>
+      <!-- Arrow Shaft -->
+      <line x1="336" y1="316" x2="660" y2="122" stroke="url(#sgGold)" stroke-width="3.2" stroke-linecap="round" filter="url(#sgGlow)"/>
+      <!-- Sagittarius Crossbar (♐ signature) -->
+      <line x1="382" y1="258" x2="416" y2="306" stroke="#f5d061" stroke-width="3.2" stroke-linecap="round" filter="url(#sgGlow)"/>
+      <!-- Tail Fletching -->
+      <g stroke="#d4af37" stroke-width="2" fill="none" stroke-linecap="round">
+        <path d="M 336 316 L 318 310"/>
+        <path d="M 336 316 L 330 334"/>
+        <path d="M 352 306 L 334 300"/>
+        <path d="M 352 306 L 346 324"/>
+      </g>
+      <!-- Spearhead -->
+      <polygon points="670,116 644,119 656,138" fill="#fff3b0" stroke="#f5d061" stroke-width="1" filter="url(#sgJewel)"/>
+      <!-- Traveling Light Spark Along Arrow Shaft -->
+      <circle r="4" fill="#fff8d6" filter="url(#sgJewel)">
+        <animateMotion path="M 336 316 L 664 119" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.15;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Radiant Jupiter Star Target -->
+      <g transform="translate(686, 107)">
+        <circle r="14" fill="#dc2626" opacity="0.28">
+          <animate attributeName="r" values="10;20;10" dur="2.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <polygon points="0,-10 2.8,-2.8 10,0 2.8,2.8 0,10 -2.8,2.8 -10,0 -2.8,-2.8" fill="#fff8d6" stroke="#f5d061" stroke-width="0.9" filter="url(#sgJewel)"/>
+        <text x="0" y="-16" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="1.8" fill="#f5d061">JUPITER</text>
+      </g>
     </g>
 
     <!-- Core Wax-Seal Crescent Moon Crest (ムーン) -->
-    <circle r="38" fill="#2c0913" stroke="url(#brassGrad)" stroke-width="2.2" filter="url(#astroGlow)"/>
-    <circle r="31" fill="none" stroke="#f5d061" stroke-width="0.9" stroke-dasharray="2 3"/>
-    <path d="M -7 -16 A 17 17 0 1 0 14 11 A 13.5 13.5 0 1 1 -7 -16 Z" fill="url(#brassGrad)" filter="url(#astroGlow)"/>
-    <circle cx="11" cy="-6" r="2.5" fill="#fff8d6">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
+    <g transform="translate(500, 218)">
+      <circle r="39" fill="#2c0913" stroke="url(#sgBrass)" stroke-width="2.4" filter="url(#sgGlow)"/>
+      <circle r="32" fill="none" stroke="#f5d061" stroke-width="0.9" stroke-dasharray="2 3"/>
+      <path d="M -7 -16 A 17 17 0 1 0 14 11 A 13.5 13.5 0 1 1 -7 -16 Z" fill="url(#sgBrass)" filter="url(#sgGlow)"/>
+      <circle cx="11" cy="-6" r="2.6" fill="#fff8d6">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- 4 Da Vinci Drafting Annotation Callouts -->
+    <g font-family="Georgia, serif">
+      <!-- Top Left: Archetype -->
+      <text x="58" y="128" font-size="11.5" letter-spacing="2.4" fill="#d8c398">ARCHETYPE</text>
+      <text x="58" y="150" font-size="16" font-weight="bold" fill="#f5d061">THE POLYMATH</text>
+      <text x="58" y="168" font-size="12" font-style="italic" fill="#c5a059">Scholar Archer</text>
+      <line x1="210" y1="146" x2="348" y2="178" stroke="#b8860b" stroke-width="0.9" opacity="0.72"/>
+      <circle cx="348" cy="178" r="2.6" fill="#f5d061"/>
+
+      <!-- Bottom Left: Signvm -->
+      <text x="58" y="274" font-size="11.5" letter-spacing="2.4" fill="#d8c398">SIGNVM</text>
+      <text x="58" y="296" font-size="16" font-weight="bold" fill="#f5d061">♐ SAGITTARIUS</text>
+      <text x="58" y="314" font-size="12" font-style="italic" fill="#c5a059">Fire Sign · Jupiter</text>
+      <line x1="224" y1="292" x2="346" y2="262" stroke="#b8860b" stroke-width="0.9" opacity="0.72"/>
+      <circle cx="346" cy="262" r="2.6" fill="#f5d061"/>
+
+      <!-- Top Right: Origin Guild -->
+      <text x="942" y="128" text-anchor="end" font-size="11.5" letter-spacing="2.4" fill="#d8c398">ORIGIN GUILD</text>
+      <text x="942" y="150" text-anchor="end" font-size="16" font-weight="bold" fill="#f5d061">FIT HANU</text>
+      <text x="942" y="168" text-anchor="end" font-size="12" font-style="italic" fill="#c5a059">Hanoi, Vietnam</text>
+      <line x1="792" y1="146" x2="652" y2="178" stroke="#b8860b" stroke-width="0.9" opacity="0.72"/>
+      <circle cx="652" cy="178" r="2.6" fill="#f5d061"/>
+
+      <!-- Bottom Right: Citadel -->
+      <text x="942" y="274" text-anchor="end" font-size="11.5" letter-spacing="2.4" fill="#d8c398">CITADEL</text>
+      <text x="942" y="296" text-anchor="end" font-size="16" font-weight="bold" fill="#f5d061">LECCE · SALENTO</text>
+      <text x="942" y="314" text-anchor="end" font-size="12" font-style="italic" fill="#c5a059">Italy · Focusing</text>
+      <line x1="766" y1="292" x2="654" y2="262" stroke="#b8860b" stroke-width="0.9" opacity="0.72"/>
+      <circle cx="654" cy="262" r="2.6" fill="#f5d061"/>
+    </g>
+
+    <!-- Bottom Royal Decree Strip -->
+    <rect x="64" y="366" width="872" height="38" rx="19" fill="#2c0913" stroke="url(#sgGold)" stroke-width="1.3"/>
+    <text x="500" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="2.2" fill="#f5d061">
+      ♐  "PER ASPERA AD ASTRA — AIMING BEYOND THE HORIZON"  ·  HANOI ➔ LECCE  ♐
+    </text>
   </g>
 </svg>
