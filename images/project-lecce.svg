@@ -94,7 +94,7 @@
       <circle r="69" fill="#12080c" stroke="url(#gold1)" stroke-width="2.4" filter="url(#glow1)"/>
       <circle r="58" fill="none" stroke="#991b1b" stroke-width="1.2" stroke-dasharray="4 3"/>
       <text x="0" y="-15" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3.5" fill="#d4af37">TOMVS</text>
-      <text x="0" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#f5d061">I</text>
+      <text x="0" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="#f5d061">II</text>
     </g>
 
     <!-- Main Readable Content Block -->

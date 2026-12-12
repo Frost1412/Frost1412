@@ -67,13 +67,13 @@
       <text x="456" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#f4ecd8">NCKH 2026 · FITHANU</text>
       <text x="456" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-style="italic" fill="#d8c398">Vox Animae — Wav2Vec2 SER</text>
 
-      <!-- Card 3: Active Stance -->
+      <!-- Card 3: New Creation -->
       <rect x="622" y="0" width="290" height="78" rx="8" fill="#2c0913" stroke="#f5d061" stroke-width="1.4">
         <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite"/>
       </rect>
-      <text x="767" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" letter-spacing="2.2" fill="#f5d061">✦  ACTIVE STANCE</text>
-      <text x="767" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#fff3b0">Focusing</text>
-      <text x="767" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-style="italic" fill="#d8c398">Deep Learning · Audio AI · Web</text>
+      <text x="767" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" letter-spacing="2.2" fill="#f5d061">♐  NEW CREATION</text>
+      <text x="767" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#fff3b0">Re.Rinascita</text>
+      <text x="767" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-style="italic" fill="#d8c398">Pixel-Art God Simulator · Canvas</text>
     </g>
   </g>
 </svg>

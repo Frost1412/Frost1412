@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Tomus I: Re.Rinascita - Pixel-Art God Simulator">
+  <defs>
+    <linearGradient id="rrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060406"/>
+      <stop offset="52%" stop-color="#1e0912"/>
+      <stop offset="100%" stop-color="#3c0a18"/>
+    </linearGradient>
+    <radialGradient id="rrSpotL" cx="14%" cy="50%" r="46%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.3">
+        <animate attributeName="stop-opacity" values="0.2;0.38;0.2" dur="4.4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#060406" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rrSpotR" cx="87%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.32">
+        <animate attributeName="stop-opacity" values="0.18;0.38;0.18" dur="3.8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#060406" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rrGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a7420"/>
+      <stop offset="32%" stop-color="#f5d061"/>
+      <stop offset="48%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="4.8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
+    </linearGradient>
+    <linearGradient id="rrSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="rrGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="rrClip"><rect width="1000" height="310" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#rrClip)">
+    <rect width="1000" height="310" fill="url(#rrBg)"/>
+    <rect width="1000" height="310" fill="url(#rrSpotL)"/>
+    <rect width="1000" height="310" fill="url(#rrSpotR)"/>
+
+    <!-- Diagonal Gold Foil Sweep -->
+    <g transform="skewX(-24)">
+      <rect x="-240" y="-10" width="165" height="330" fill="url(#rrSheen)">
+        <animate attributeName="x" values="-240;1280;-240" dur="8.6s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Right Signature Visual: Animated Pixel-Art Renaissance World Orb + Orbiting Meteor -->
+    <g transform="translate(876, 155)">
+      <!-- Outer Astrolabe Ring -->
+      <g opacity="0.52">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+        <circle r="90" fill="none" stroke="url(#rrGold)" stroke-width="1.3" stroke-dasharray="8 6"/>
+        <circle cx="90" cy="0" r="3.5" fill="#fff3b0" filter="url(#rrGlow)"/>
+        <circle cx="-90" cy="0" r="3" fill="#dc2626"/>
+      </g>
+      <!-- World Orb Base (Deep Ocean) -->
+      <circle r="66" fill="#102542" stroke="url(#rrGold)" stroke-width="2.2" filter="url(#rrGlow)"/>
+      <!-- Pixel-Art Continents inside Orb -->
+      <g>
+        <!-- Emerald Island Left -->
+        <rect x="-42" y="-16" width="18" height="10" fill="#2d6a4f"/>
+        <rect x="-48" y="-6" width="32" height="14" fill="#40916c"/>
+        <rect x="-38" y="8" width="22" height="10" fill="#2d6a4f"/>
+        <!-- Golden Peak / Citadel -->
+        <rect x="-36" y="-12" width="10" height="8" fill="#d4af37"/>
+        <rect x="-34" y="-18" width="6" height="6" fill="#fff3b0"/>
+        <!-- Emerald Island Right -->
+        <rect x="8" y="-28" width="26" height="12" fill="#40916c"/>
+        <rect x="12" y="-16" width="30" height="14" fill="#52b788"/>
+        <rect x="20" y="-2" width="18" height="10" fill="#2d6a4f"/>
+        <!-- Volcanic Crater / Fire -->
+        <rect x="22" y="-18" width="10" height="8" fill="#dc2626"/>
+        <rect x="24" y="-22" width="6" height="5" fill="#f5d061">
+          <animate attributeName="opacity" values="0.5;1;0.5" dur="1.4s" repeatCount="indefinite"/>
+        </rect>
+        <!-- Southern Sand / Archipelago -->
+        <rect x="-12" y="24" width="24" height="8" fill="#c5971f"/>
+        <rect x="14" y="30" width="14" height="6" fill="#d4af37"/>
+      </g>
+      <!-- Orbiting Diagonal Meteor Spark -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+        <ellipse rx="78" ry="26" fill="none" stroke="#f5d061" stroke-width="0.9" opacity="0.45" transform="rotate(-22)"/>
+        <circle cx="72" cy="-29" r="4" fill="#fff8d6" filter="url(#rrGlow)"/>
+      </g>
+    </g>
+
+    <!-- Ornate Double Gilded Borders & Corner Filigree -->
+    <rect x="10" y="10" width="980" height="290" rx="10" fill="none" stroke="url(#rrGold)" stroke-width="2.5"/>
+    <rect x="18" y="18" width="964" height="274" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#rrGlow)">
+      <path d="M 18 58 L 18 18 L 58 18"/><circle cx="26" cy="26" r="2.8" fill="#f5d061"/>
+      <path d="M 942 18 L 982 18 L 982 58"/><circle cx="974" cy="26" r="2.8" fill="#f5d061"/>
+      <path d="M 18 252 L 18 292 L 58 292"/><circle cx="26" cy="284" r="2.8" fill="#f5d061"/>
+      <path d="M 942 292 L 982 292 L 982 252"/><circle cx="974" cy="284" r="2.8" fill="#f5d061"/>
+    </g>
+
+    <!-- Left Regal Tome Medallion -->
+    <g transform="translate(116, 155)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+        <circle r="80" fill="none" stroke="url(#rrGold)" stroke-width="1.7" stroke-dasharray="10 6"/>
+      </g>
+      <circle r="69" fill="#12080c" stroke="url(#rrGold)" stroke-width="2.4" filter="url(#rrGlow)"/>
+      <circle r="58" fill="none" stroke="#991b1b" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <text x="0" y="-15" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3.5" fill="#d4af37">TOMVS</text>
+      <text x="0" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#f5d061">I</text>
+    </g>
+
+    <!-- Main Readable Content Block -->
+    <text x="232" y="64" font-family="Georgia, serif" font-size="14" letter-spacing="3.2" fill="#f5d061">
+      ♐  NEW FLAGSHIP  ·  LIVE ON GITHUB PAGES
+    </text>
+
+    <text x="232" y="116" font-family="Georgia, serif" font-size="42" font-weight="bold" letter-spacing="2" fill="url(#rrGold)" filter="url(#rrGlow)">
+      RE.RINASCITA
+    </text>
+
+    <text x="232" y="148" font-family="Georgia, serif" font-size="16" font-style="italic" letter-spacing="2.4" fill="#f5d061" opacity="0.92">
+      PIXEL-ART GOD SIMULATOR  —  RENAISSANCE SANDBOX
+    </text>
+
+    <text x="232" y="186" font-family="Georgia, serif" font-size="18.5" fill="#f4ecd8">
+      Zero-dependency HTML5 Canvas world engine: sculpt fbm2D realms,
+    </text>
+    <text x="232" y="214" font-family="Georgia, serif" font-size="17.5" fill="#d8c398">
+      guide 4 civilizations &amp; diplomacy, or unleash Meteor &amp; Lightning.
+    </text>
+
+    <!-- Large Readable Tech Runestones -->
+    <g transform="translate(232, 238)" font-family="Consolas, monospace" font-size="14" font-weight="bold">
+      <rect x="0" y="0" width="114" height="34" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.2"/>
+      <text x="57" y="22" text-anchor="middle" fill="#f5d061">JavaScript</text>
+
+      <rect x="124" y="0" width="132" height="34" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.2"/>
+      <text x="190" y="22" text-anchor="middle" fill="#f5d061">HTML5 Canvas</text>
+
+      <rect x="266" y="0" width="128" height="34" rx="6" fill="#1a1114" stroke="#d4af37" stroke-width="1.2"/>
+      <text x="330" y="22" text-anchor="middle" fill="#f5d061">World AI</text>
+
+      <rect x="404" y="0" width="136" height="34" rx="6" fill="#4c0810" stroke="#f5d061" stroke-width="1.4" filter="url(#rrGlow)">
+        <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="472" y="22" text-anchor="middle" fill="#fff3b0">GitHub Pages</text>
+    </g>
+  </g>
+</svg>

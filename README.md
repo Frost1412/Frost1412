@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/Frost1412">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=21&duration=3400&pause=1100&color=F5D061&center=true&vCenter=true&width=820&lines=%E2%9C%A6+%E3%83%A0%E3%83%BC%E3%83%B3+%E2%9C%A6+MASTER'S+SCHOLAR+AT+UNIVERSITY+OF+SALENTO%2C+LECCE;I.+MAIN+QUEST%3A+CODEX+REGIA+%E2%80%94+LEGACY+IN+LECCE;II.+RESEARCH+TOME%3A+WAV2VEC2+SPEECH+EMOTION+AI;III.+ORIGIN+GUILD%3A+FIT+HANU+%E2%80%A2+PYTHON+%2F+JAVA+%2F+JS" alt="Royal Proclamation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=21&duration=3400&pause=1100&color=F5D061&center=true&vCenter=true&width=820&lines=%E2%99%90+%E3%83%A0%E3%83%BC%E3%83%B3+%E2%99%90+MASTER'S+SCHOLAR+AT+UNIVERSITY+OF+SALENTO%2C+LECCE;I.+RE.RINASCITA+%E2%80%94+PIXEL-ART+GOD+SIMULATOR;II.+CODEX+REGIA+%E2%80%94+LEGACY+IN+LECCE;III.+VOX+ANIMAE+%E2%80%94+WAV2VEC2+SPEECH+EMOTION+AI" alt="Royal Proclamation" />
   </a>
 </p>
 
@@ -36,20 +36,26 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Frost1412/Re.Rinascita">
+    <img src="images/project-rinascita.svg" alt="Tomus I: Re.Rinascita - Pixel-Art God Simulator" width="100%" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Frost1412/Legacy_In_Lecce">
-    <img src="images/project-lecce.svg" alt="Tomus I: Legacy In Lecce - Codex Regia" width="100%" />
+    <img src="images/project-lecce.svg" alt="Tomus II: Legacy In Lecce - Codex Regia" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Frost1412/NCKH_2026_FITHANU">
-    <img src="images/project-nckh.svg" alt="Tomus II: NCKH 2026 FITHANU - Speech Emotion Recognition" width="100%" />
+    <img src="images/project-nckh.svg" alt="Tomus III: NCKH 2026 FITHANU - Speech Emotion Recognition" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Frost1412?tab=repositories">
-    <img src="images/project-hanu.svg" alt="Tomus III: FIT HANU Foundations" width="100%" />
+    <img src="images/project-hanu.svg" alt="Tomus IV: FIT HANU Foundations" width="100%" />
   </a>
 </p>
 
