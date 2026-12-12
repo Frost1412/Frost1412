@@ -37,8 +37,6 @@
 
 <p align="center">
   <a href="https://github.com/Frost1412/Re.Rinascita">
-    <img src="https://raw.githubusercontent.com/Frost1412/Re.Rinascita/main/assets/banner.jpg" alt="Re.Rinascita Official Banner" width="100%" />
-    <br/>
     <img src="images/project-rinascita.svg" alt="Tomus I: Re.Rinascita - Pixel-Art God Simulator" width="100%" />
   </a>
 </p>
