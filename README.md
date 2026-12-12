@@ -11,7 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="images/btn-email.svg" alt="Email" width="184" height="50" /></a>&nbsp;&nbsp;<a href="https://github.com/Frost1412"><img src="images/btn-github.svg" alt="GitHub" width="184" height="50" /></a>&nbsp;&nbsp;<a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="images/btn-instagram.svg" alt="Instagram" width="184" height="50" /></a>&nbsp;&nbsp;<a href="https://www.facebook.com/CallmeKimDinh"><img src="images/btn-facebook.svg" alt="Facebook" width="184" height="50" /></a>
+  <a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="images/btn-email.svg" alt="Email" width="23%" /></a>
+  <a href="https://github.com/Frost1412"><img src="images/btn-github.svg" alt="GitHub" width="23%" /></a>
+  <a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="images/btn-instagram.svg" alt="Instagram" width="23%" /></a>
+  <a href="https://www.facebook.com/CallmeKimDinh"><img src="images/btn-facebook.svg" alt="Facebook" width="23%" /></a>
 </p>
 
 <p align="center">
