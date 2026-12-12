@@ -160,6 +160,12 @@ def render_stats_svg(
 
     <rect x="10" y="10" width="980" height="230" rx="10" fill="none" stroke="url(#ledgerGold)" stroke-width="2.2"/>
     <rect x="18" y="18" width="964" height="214" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <g stroke="#f5d061" stroke-width="2" fill="none">
+      <path d="M 18 48 L 18 18 L 48 18"/><circle cx="25" cy="25" r="2.4" fill="#f5d061"/>
+      <path d="M 952 18 L 982 18 L 982 48"/><circle cx="975" cy="25" r="2.4" fill="#f5d061"/>
+      <path d="M 18 202 L 18 232 L 48 232"/><circle cx="25" cy="225" r="2.4" fill="#f5d061"/>
+      <path d="M 952 232 L 982 232 L 982 202"/><circle cx="975" cy="225" r="2.4" fill="#f5d061"/>
+    </g>
 
     <text x="48" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
       ROYAL LEDGER · {USERNAME.upper()}
@@ -235,6 +241,12 @@ def render_streak_svg(contributions: int, current_streak: int, longest_streak: i
 
     <rect x="10" y="10" width="980" height="160" rx="10" fill="none" stroke="url(#streakGold)" stroke-width="2.2"/>
     <rect x="18" y="18" width="964" height="144" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#streakGlow)">
+      <path d="M 18 46 L 18 18 L 46 18"/><circle cx="25" cy="25" r="2.4" fill="#f5d061"/>
+      <path d="M 954 18 L 982 18 L 982 46"/><circle cx="975" cy="25" r="2.4" fill="#f5d061"/>
+      <path d="M 18 134 L 18 162 L 46 162"/><circle cx="25" cy="155" r="2.4" fill="#f5d061"/>
+      <path d="M 954 162 L 982 162 L 982 134"/><circle cx="975" cy="155" r="2.4" fill="#f5d061"/>
+    </g>
 
     <line x1="333" y1="34" x2="333" y2="146" stroke="#7f1d1d" stroke-width="1.3"/>
     <line x1="667" y1="34" x2="667" y2="146" stroke="#7f1d1d" stroke-width="1.3"/>
@@ -331,6 +343,21 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
         )
     grid_block = "\n".join(grid_lines)
 
+    # Traveling Golden Comet + Constellation Echo linking active peaks
+    active_pts = [(x, y) for val, (x, y) in zip(values, pts) if val > 0]
+    constellation_d = ""
+    if len(active_pts) >= 2:
+        c_parts = [f"M {active_pts[0][0]:.1f} {active_pts[0][1]:.1f}"]
+        for cx_p, cy_p in active_pts[1:]:
+            c_parts.append(f"L {cx_p:.1f} {cy_p:.1f}")
+        constellation_d = " ".join(c_parts)
+
+    constellation_block = (
+        f'      <path d="{constellation_d}" fill="none" stroke="#fff3b0" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.48"/>\n'
+        if constellation_d
+        else ""
+    )
+
     # Vertical ticks, month labels, and radiant star nodes
     peak_m_idx = values.index(max(values))
     v_guides = []
@@ -352,11 +379,19 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
             if i == peak_m_idx:
                 nodes.append(
                     f'      <g transform="translate({x:.1f}, {y:.1f})">\n'
+                    f'        <g opacity="0.52">\n'
+                    f'          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>\n'
+                    f'          <line x1="0" y1="-26" x2="0" y2="26" stroke="#f5d061" stroke-width="0.9"/>\n'
+                    f'          <line x1="-26" y1="0" x2="26" y2="0" stroke="#f5d061" stroke-width="0.9"/>\n'
+                    f'          <line x1="-18" y1="-18" x2="18" y2="18" stroke="#dc2626" stroke-width="0.8"/>\n'
+                    f'          <line x1="18" y1="-18" x2="-18" y2="18" stroke="#dc2626" stroke-width="0.8"/>\n'
+                    f'        </g>\n'
                     f'        <circle r="15" fill="#dc2626" opacity="0.28">\n'
-                    f'          <animate attributeName="r" values="12;22;12" dur="2.8s" repeatCount="indefinite"/>\n'
-                    f'          <animate attributeName="opacity" values="0.38;0.1;0.38" dur="2.8s" repeatCount="indefinite"/>\n'
+                    f'          <animate attributeName="r" values="12;24;12" dur="2.8s" repeatCount="indefinite"/>\n'
+                    f'          <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.8s" repeatCount="indefinite"/>\n'
                     f'        </circle>\n'
-                    f'        <polygon points="0,-10 3,-3 10,0 3,3 0,10 -3,3 -10,0 -3,-3" fill="#fff8d6" stroke="#f5d061" stroke-width="1" filter="url(#cgJewel)"/>\n'
+                    f'        <polygon points="0,-11 3.2,-3.2 11,0 3.2,3.2 0,11 -3.2,3.2 -11,0 -3.2,-3.2" fill="#fff8d6" stroke="#f5d061" stroke-width="1" filter="url(#cgJewel)"/>\n'
+                    f'        <text x="0" y="-31" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="2" fill="#f5d061">✦ ZENITH</text>\n'
                     f'        <text x="0" y="-17" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#fff3b0">{val}</text>\n'
                     f'      </g>'
                 )
@@ -485,9 +520,13 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
       <line x1="{plot_left}" y1="{plot_bottom}" x2="{plot_right}" y2="{plot_bottom}" stroke="#d4af37" stroke-width="1.2" opacity="0.85"/>
     </g>
 
-    <!-- Velvet Crimson to Imperial Gold Area Fill + Golden Spline -->
+    <!-- Velvet Crimson to Imperial Gold Area Fill + Constellation + Golden Spline + Comet Spark -->
     <path d="{area_d}" fill="url(#cgArea)"/>
-    <path d="{line_d}" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
+{constellation_block}    <path d="{line_d}" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
+    <circle r="4.8" fill="#fff8d6" filter="url(#cgJewel)">
+      <animateMotion path="{line_d}" dur="5.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.1;0.9;1" dur="5.8s" repeatCount="indefinite"/>
+    </circle>
 
     <!-- Month Labels & Star Nodes -->
     <g>

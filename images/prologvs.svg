@@ -31,6 +31,12 @@
 
     <rect x="10" y="10" width="980" height="268" rx="10" fill="none" stroke="url(#prGold)" stroke-width="2.2"/>
     <rect x="18" y="18" width="964" height="252" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <g stroke="#f5d061" stroke-width="2" fill="none">
+      <path d="M 18 50 L 18 18 L 50 18"/><circle cx="25" cy="25" r="2.6" fill="#f5d061"/>
+      <path d="M 950 18 L 982 18 L 982 50"/><circle cx="975" cy="25" r="2.6" fill="#f5d061"/>
+      <path d="M 18 238 L 18 270 L 50 270"/><circle cx="25" cy="263" r="2.6" fill="#f5d061"/>
+      <path d="M 950 270 L 982 270 L 982 238"/><circle cx="975" cy="263" r="2.6" fill="#f5d061"/>
+    </g>
 
     <!-- Epigraph Quote Strip -->
     <rect x="44" y="34" width="912" height="50" rx="6" fill="#1e0b12" stroke="#9a7420" stroke-width="0.9"/>
@@ -62,7 +68,9 @@
       <text x="456" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-style="italic" fill="#d8c398">Vox Animae — Wav2Vec2 SER</text>
 
       <!-- Card 3: Active Stance -->
-      <rect x="622" y="0" width="290" height="78" rx="8" fill="#2c0913" stroke="#f5d061" stroke-width="1.3"/>
+      <rect x="622" y="0" width="290" height="78" rx="8" fill="#2c0913" stroke="#f5d061" stroke-width="1.4">
+        <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
       <text x="767" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" letter-spacing="2.2" fill="#f5d061">✦  ACTIVE STANCE</text>
       <text x="767" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#fff3b0">Focusing</text>
       <text x="767" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-style="italic" fill="#d8c398">Deep Learning · Audio AI · Web</text>
