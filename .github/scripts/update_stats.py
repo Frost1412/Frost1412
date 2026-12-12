@@ -111,8 +111,8 @@ def render_stats_svg(
     bar_colors = ["#f5d061", "#dc2626", "#b8860b", "#991b1b"]
     lang_rows = []
     for idx, (lang, pct) in enumerate(top_langs[:4]):
-        y_text = 12 + idx * 38
-        y_bar = 20 + idx * 38
+        y_text = 12 + idx * 35
+        y_bar = 20 + idx * 35
         width = max(14, int(414 * (pct / 100.0)))
         dur = 1.4 + idx * 0.2
         color = bar_colors[idx % len(bar_colors)]
@@ -127,7 +127,7 @@ def render_stats_svg(
         )
     langs_block = "\n".join(lang_rows)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="100%" role="img" aria-label="Royal Ledger - GitHub Statistics">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="100%" role="img" aria-label="Royal Ledger - GitHub Statistics">
   <defs>
     <linearGradient id="ledgerBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070507"/>
@@ -147,24 +147,24 @@ def render_stats_svg(
       <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="ledgerClip"><rect width="1000" height="250" rx="14"/></clipPath>
+    <clipPath id="ledgerClip"><rect width="1000" height="268" rx="14"/></clipPath>
   </defs>
 
   <g clip-path="url(#ledgerClip)">
-    <rect width="1000" height="250" fill="url(#ledgerBg)"/>
+    <rect width="1000" height="268" fill="url(#ledgerBg)"/>
     <g transform="skewX(-24)">
-      <rect x="-220" y="-10" width="150" height="270" fill="url(#ledgerSheen)">
+      <rect x="-220" y="-10" width="150" height="290" fill="url(#ledgerSheen)">
         <animate attributeName="x" values="-220;1280;-220" dur="10.5s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <rect x="10" y="10" width="980" height="230" rx="10" fill="none" stroke="url(#ledgerGold)" stroke-width="2.2"/>
-    <rect x="18" y="18" width="964" height="214" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <rect x="10" y="10" width="980" height="248" rx="10" fill="none" stroke="url(#ledgerGold)" stroke-width="2.2"/>
+    <rect x="18" y="18" width="964" height="232" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
     <g stroke="#f5d061" stroke-width="2" fill="none">
       <path d="M 18 48 L 18 18 L 48 18"/><circle cx="25" cy="25" r="2.4" fill="#f5d061"/>
       <path d="M 952 18 L 982 18 L 982 48"/><circle cx="975" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 18 202 L 18 232 L 48 232"/><circle cx="25" cy="225" r="2.4" fill="#f5d061"/>
-      <path d="M 952 232 L 982 232 L 982 202"/><circle cx="975" cy="225" r="2.4" fill="#f5d061"/>
+      <path d="M 18 220 L 18 250 L 48 250"/><circle cx="25" cy="243" r="2.4" fill="#f5d061"/>
+      <path d="M 952 250 L 982 250 L 982 220"/><circle cx="975" cy="243" r="2.4" fill="#f5d061"/>
     </g>
 
     <text x="48" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
@@ -172,7 +172,7 @@ def render_stats_svg(
     </text>
     <line x1="48" y1="68" x2="462" y2="68" stroke="url(#ledgerGold)" stroke-width="1"/>
 
-    <g transform="translate(48, 100)" font-family="Georgia, serif" font-size="17.5">
+    <g transform="translate(48, 102)" font-family="Georgia, serif" font-size="17.5">
       <text x="0" y="0" fill="#d8c398">Public Chronicles</text>
       <text x="414" y="0" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">{repos_count}</text>
 
@@ -186,7 +186,7 @@ def render_stats_svg(
       <text x="414" y="108" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">{followers}</text>
     </g>
 
-    <line x1="500" y1="36" x2="500" y2="214" stroke="#7f1d1d" stroke-width="1.4"/>
+    <line x1="500" y1="36" x2="500" y2="232" stroke="#7f1d1d" stroke-width="1.4"/>
 
     <text x="538" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
       DOMINANT TONGUES
