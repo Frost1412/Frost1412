@@ -122,9 +122,14 @@
       <line x1="104" y1="206" x2="896" y2="206" stroke="#d4af37" stroke-width="1.2" opacity="0.85"/>
     </g>
 
-    <!-- Velvet Crimson to Imperial Gold Area Fill + Golden Spline -->
-    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 194.6, 392.0 194.6 C 428.0 194.6, 428.0 194.6, 464.0 194.6 C 500.0 194.6, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 105.3, 896.0 105.3 L 896.0 206.0 L 104.0 206.0 Z" fill="url(#cgArea)"/>
-    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 194.6, 392.0 194.6 C 428.0 194.6, 428.0 194.6, 464.0 194.6 C 500.0 194.6, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 105.3, 896.0 105.3" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
+    <!-- Velvet Crimson to Imperial Gold Area Fill + Constellation + Golden Spline + Comet Spark -->
+    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 194.6, 392.0 194.6 C 428.0 194.6, 428.0 194.6, 464.0 194.6 C 500.0 194.6, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 101.5, 896.0 101.5 L 896.0 206.0 L 104.0 206.0 Z" fill="url(#cgArea)"/>
+      <path d="M 392.0 194.6 L 464.0 194.6 L 896.0 101.5" fill="none" stroke="#fff3b0" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.48"/>
+    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 194.6, 392.0 194.6 C 428.0 194.6, 428.0 194.6, 464.0 194.6 C 500.0 194.6, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 101.5, 896.0 101.5" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
+    <circle r="4.8" fill="#fff8d6" filter="url(#cgJewel)">
+      <animateMotion path="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 194.6, 392.0 194.6 C 428.0 194.6, 428.0 194.6, 464.0 194.6 C 500.0 194.6, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 101.5, 896.0 101.5" dur="5.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.1;0.9;1" dur="5.8s" repeatCount="indefinite"/>
+    </circle>
 
     <!-- Month Labels & Star Nodes -->
     <g>
@@ -157,13 +162,21 @@
       <circle cx="680.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
       <circle cx="752.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
       <circle cx="824.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <g transform="translate(896.0, 105.3)">
+      <g transform="translate(896.0, 101.5)">
+        <g opacity="0.52">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+          <line x1="0" y1="-26" x2="0" y2="26" stroke="#f5d061" stroke-width="0.9"/>
+          <line x1="-26" y1="0" x2="26" y2="0" stroke="#f5d061" stroke-width="0.9"/>
+          <line x1="-18" y1="-18" x2="18" y2="18" stroke="#dc2626" stroke-width="0.8"/>
+          <line x1="18" y1="-18" x2="-18" y2="18" stroke="#dc2626" stroke-width="0.8"/>
+        </g>
         <circle r="15" fill="#dc2626" opacity="0.28">
-          <animate attributeName="r" values="12;22;12" dur="2.8s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.38;0.1;0.38" dur="2.8s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="12;24;12" dur="2.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.8s" repeatCount="indefinite"/>
         </circle>
-        <polygon points="0,-10 3,-3 10,0 3,3 0,10 -3,3 -10,0 -3,-3" fill="#fff8d6" stroke="#f5d061" stroke-width="1" filter="url(#cgJewel)"/>
-        <text x="0" y="-17" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#fff3b0">53</text>
+        <polygon points="0,-11 3.2,-3.2 11,0 3.2,3.2 0,11 -3.2,3.2 -11,0 -3.2,-3.2" fill="#fff8d6" stroke="#f5d061" stroke-width="1" filter="url(#cgJewel)"/>
+        <text x="0" y="-31" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="2" fill="#f5d061">✦ ZENITH</text>
+        <text x="0" y="-17" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#fff3b0">55</text>
       </g>
     </g>
 
@@ -174,13 +187,13 @@
     <line x1="712" y1="251" x2="712" y2="273" stroke="#7f1d1d" stroke-width="1"/>
 
     <text x="179" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      <tspan font-weight="bold" fill="#f5d061">65</tspan> Total Contributions
+      <tspan font-weight="bold" fill="#f5d061">67</tspan> Total Contributions
     </text>
     <text x="398" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
       <tspan font-weight="bold" fill="#f5d061">7</tspan> Active Days
     </text>
     <text x="608" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      Peak Month: <tspan font-weight="bold" fill="#fff3b0">DEC</tspan> (53)
+      Peak Month: <tspan font-weight="bold" fill="#fff3b0">DEC</tspan> (55)
     </text>
     <text x="822" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
       Peak Day: <tspan font-weight="bold" fill="#fff3b0">26</tspan> <tspan font-size="11.5" fill="#d8c398">(2026-12-11)</tspan>

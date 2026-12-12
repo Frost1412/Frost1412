@@ -31,6 +31,12 @@
 
     <rect x="10" y="10" width="980" height="230" rx="10" fill="none" stroke="url(#ledgerGold)" stroke-width="2.2"/>
     <rect x="18" y="18" width="964" height="214" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <g stroke="#f5d061" stroke-width="2" fill="none">
+      <path d="M 18 48 L 18 18 L 48 18"/><circle cx="25" cy="25" r="2.4" fill="#f5d061"/>
+      <path d="M 952 18 L 982 18 L 982 48"/><circle cx="975" cy="25" r="2.4" fill="#f5d061"/>
+      <path d="M 18 202 L 18 232 L 48 232"/><circle cx="25" cy="225" r="2.4" fill="#f5d061"/>
+      <path d="M 952 232 L 982 232 L 982 202"/><circle cx="975" cy="225" r="2.4" fill="#f5d061"/>
+    </g>
 
     <text x="48" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
       ROYAL LEDGER · FROST1412
@@ -45,7 +51,7 @@
       <text x="414" y="36" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">5</text>
 
       <text x="0" y="72" fill="#d8c398">Contributions (Year)</text>
-      <text x="414" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">65</text>
+      <text x="414" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">67</text>
 
       <text x="0" y="108" fill="#d8c398">Guild Allies (Followers)</text>
       <text x="414" y="108" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">5</text>
