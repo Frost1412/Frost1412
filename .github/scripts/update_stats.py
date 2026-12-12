@@ -263,219 +263,256 @@ def render_streak_svg(contributions: int, current_streak: int, longest_streak: i
 
 
 def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
-    """Render images/heatmap.svg as an opulent Renaissance x Metaphor stained-glass diamond mosaic."""
-    recent_weeks = weeks[-53:]
-    step = 16
-    origin_x = (1000 - (len(recent_weeks) * step)) // 2 + 8
-    origin_y = 104
-
+    """Render images/heatmap.svg as an opulent Da Vinci Celestial Area Graph."""
     month_names = ["", "JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
-    month_labels = []
-    last_month = ""
+    days = [day for week in weeks for day in week["contributionDays"]]
+    days.sort(key=lambda d: d["date"])
+
+    monthly: dict[str, int] = {}
     active_days = 0
-    peak_count = 0
-    peak_date = "—"
+    peak_day_count = 0
+    peak_day_date = "—"
 
-    def jewel_polygon(cx: float, cy: float, r: float) -> str:
-        return f"{cx:.1f},{cy - r:.1f} {cx + r:.1f},{cy:.1f} {cx:.1f},{cy + r:.1f} {cx - r:.1f},{cy:.1f}"
+    for day in days:
+        count = day["contributionCount"]
+        ym = day["date"][:7]
+        monthly[ym] = monthly.get(ym, 0) + count
+        if count > 0:
+            active_days += 1
+        if count > peak_day_count:
+            peak_day_count = count
+            peak_day_date = day["date"]
 
-    tiles = []
-    for w_idx, week in enumerate(recent_weeks):
-        cx = origin_x + w_idx * step
-        days = week["contributionDays"]
-        if days:
-            first_date = days[0]["date"]
-            month_num = int(first_date[5:7])
-            m_label = month_names[month_num]
-            if m_label != last_month and w_idx < len(recent_weeks) - 2:
-                month_labels.append(
-                    f'      <text x="{cx}" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" letter-spacing="1.2" fill="#d8c398">{m_label}</text>'
-                )
-                last_month = m_label
+    # Keep the most recent 12 months
+    keys = sorted(monthly.keys())[-12:]
+    if not keys:
+        keys = ["2026-01"]
+        monthly["2026-01"] = 0
 
-        for d_idx, day in enumerate(days):
-            cy = origin_y + d_idx * step
-            count = day["contributionCount"]
-            if count > 0:
-                active_days += 1
-            if count > peak_count:
-                peak_count = count
-                peak_date = day["date"]
+    values = [monthly[k] for k in keys]
+    max_val = max(max(values), 1)
+    # Nice rounded ceiling for clean drafting grid
+    y_ceil = ((max_val + 9) // 10) * 10
 
-            title = f"{day['date']}: {count} contribution{'s' if count != 1 else ''}"
-            if count <= 0:
-                pts = jewel_polygon(cx, cy, 5.8)
-                tiles.append(
-                    f'      <polygon points="{pts}" fill="#140b0f" stroke="#2f1c23" stroke-width="0.7"><title>{title}</title></polygon>'
-                )
-            elif count <= 2:
-                pts = jewel_polygon(cx, cy, 6.2)
-                tiles.append(
-                    f'      <polygon points="{pts}" fill="#6e4714" stroke="#b8860b" stroke-width="0.8"><title>{title}</title></polygon>'
-                )
-            elif count <= 5:
-                pts = jewel_polygon(cx, cy, 6.6)
-                tiles.append(
-                    f'      <polygon points="{pts}" fill="#c5971f" stroke="#f5d061" stroke-width="0.9"><title>{title}</title></polygon>'
-                )
-            elif count <= 9:
-                pts = jewel_polygon(cx, cy, 7.0)
-                tiles.append(
-                    f'      <polygon points="{pts}" fill="#b91c1c" stroke="#f5d061" stroke-width="1.0" filter="url(#hmGlow)"><title>{title}</title></polygon>'
+    plot_left = 104
+    plot_right = 896
+    plot_top = 92
+    plot_bottom = 206
+    plot_w = plot_right - plot_left
+    plot_h = plot_bottom - plot_top
+
+    n = len(keys)
+    pts: list[tuple[float, float]] = []
+    for i, val in enumerate(values):
+        x = plot_left + (plot_w * i / max(n - 1, 1))
+        y = plot_bottom - (val / y_ceil) * plot_h
+        pts.append((x, y))
+
+    # Build smooth horizontal cubic Bezier spline
+    line_parts = [f"M {pts[0][0]:.1f} {pts[0][1]:.1f}"]
+    for i in range(1, len(pts)):
+        x0, y0 = pts[i - 1]
+        x1, y1 = pts[i]
+        cx = (x0 + x1) / 2.0
+        line_parts.append(f"C {cx:.1f} {y0:.1f}, {cx:.1f} {y1:.1f}, {x1:.1f} {y1:.1f}")
+    line_d = " ".join(line_parts)
+    area_d = f"{line_d} L {pts[-1][0]:.1f} {plot_bottom:.1f} L {pts[0][0]:.1f} {plot_bottom:.1f} Z"
+
+    # Y-axis horizontal Da Vinci drafting grid
+    y_ticks = [0, y_ceil // 2, y_ceil]
+    grid_lines = []
+    for tv in y_ticks:
+        ty = plot_bottom - (tv / y_ceil) * plot_h
+        grid_lines.append(
+            f'      <line x1="{plot_left}" y1="{ty:.1f}" x2="{plot_right}" y2="{ty:.1f}" '
+            f'stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.32"/>\n'
+            f'      <text x="{plot_left - 14}" y="{ty + 4:.1f}" text-anchor="end" '
+            f'font-family="Consolas, monospace" font-size="11" fill="#c5a059">{tv}</text>'
+        )
+    grid_block = "\n".join(grid_lines)
+
+    # Vertical ticks, month labels, and radiant star nodes
+    peak_m_idx = values.index(max(values))
+    v_guides = []
+    m_labels = []
+    nodes = []
+    for i, (k, val, (x, y)) in enumerate(zip(keys, values, pts)):
+        m_num = int(k[5:7])
+        label = month_names[m_num]
+        v_guides.append(
+            f'      <line x1="{x:.1f}" y1="{plot_top}" x2="{x:.1f}" y2="{plot_bottom}" '
+            f'stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>'
+        )
+        m_labels.append(
+            f'      <text x="{x:.1f}" y="{plot_bottom + 20}" text-anchor="middle" '
+            f'font-family="Georgia, serif" font-size="11" letter-spacing="1.2" '
+            f'fill="{"#f5d061" if val > 0 else "#a58d63"}" font-weight="{"bold" if i == peak_m_idx else "normal"}">{label}</text>'
+        )
+        if val > 0:
+            if i == peak_m_idx:
+                nodes.append(
+                    f'      <g transform="translate({x:.1f}, {y:.1f})">\n'
+                    f'        <circle r="15" fill="#dc2626" opacity="0.28">\n'
+                    f'          <animate attributeName="r" values="12;22;12" dur="2.8s" repeatCount="indefinite"/>\n'
+                    f'          <animate attributeName="opacity" values="0.38;0.1;0.38" dur="2.8s" repeatCount="indefinite"/>\n'
+                    f'        </circle>\n'
+                    f'        <polygon points="0,-10 3,-3 10,0 3,3 0,10 -3,3 -10,0 -3,-3" fill="#fff8d6" stroke="#f5d061" stroke-width="1" filter="url(#cgJewel)"/>\n'
+                    f'        <text x="0" y="-17" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#fff3b0">{val}</text>\n'
+                    f'      </g>'
                 )
             else:
-                pts = jewel_polygon(cx, cy, 7.4)
-                dur = 2.2 + (w_idx + d_idx) % 4 * 0.45
-                tiles.append(
-                    f'      <polygon points="{pts}" fill="#fff3b0" stroke="#f5d061" stroke-width="1.2" filter="url(#hmJewel)">'
-                    f'<animate attributeName="opacity" values="0.78;1;0.78" dur="{dur:.2f}s" repeatCount="indefinite"/>'
-                    f"<title>{title}</title></polygon>"
+                nodes.append(
+                    f'      <g transform="translate({x:.1f}, {y:.1f})">\n'
+                    f'        <polygon points="0,-6.5 6.5,0 0,6.5 -6.5,0" fill="#dc2626" stroke="#f5d061" stroke-width="1.2" filter="url(#cgGlow)"/>\n'
+                    f'        <text x="0" y="-12" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#f5d061">{val}</text>\n'
+                    f'      </g>'
                 )
+        else:
+            nodes.append(
+                f'      <circle cx="{x:.1f}" cy="{y:.1f}" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>'
+            )
 
-    months_block = "\n".join(month_labels)
-    tiles_block = "\n".join(tiles)
+    v_guides_block = "\n".join(v_guides)
+    m_labels_block = "\n".join(m_labels)
+    nodes_block = "\n".join(nodes)
+    peak_month_name = month_names[int(keys[peak_m_idx][5:7])]
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 302" width="100%" role="img" aria-label="Celestial Stained-Glass Contribution Mosaic - {USERNAME}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Charta Contributionvm - Da Vinci Celestial Activity Graph">
   <defs>
-    <linearGradient id="hmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="cgBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060406"/>
-      <stop offset="50%" stop-color="#1c0811"/>
+      <stop offset="50%" stop-color="#1d0811"/>
       <stop offset="100%" stop-color="#070507"/>
     </linearGradient>
-    <radialGradient id="hmRoseHalo" cx="50%" cy="50%" r="48%">
+    <radialGradient id="cgHalo" cx="55%" cy="46%" r="50%">
       <stop offset="0%" stop-color="#991b1b" stop-opacity="0.34">
         <animate attributeName="stop-opacity" values="0.24;0.42;0.24" dur="5.2s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="60%" stop-color="#450a0a" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#060406" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="hmGold" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="cgGold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#8b6516"/>
       <stop offset="35%" stop-color="#f5d061"/>
       <stop offset="50%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.6s" repeatCount="indefinite"/>
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.4s" repeatCount="indefinite"/>
       </stop>
       <stop offset="72%" stop-color="#d4af37"/>
       <stop offset="100%" stop-color="#7c5611"/>
     </linearGradient>
-    <linearGradient id="hmPillar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="cgArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#b91c1c" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1a080f" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="cgPillar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#150a0d"/>
       <stop offset="45%" stop-color="#462b14"/>
       <stop offset="55%" stop-color="#d4af37" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#0f070a"/>
     </linearGradient>
-    <linearGradient id="hmSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="cgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
     </linearGradient>
-    <filter id="hmGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.0" result="blur"/>
+    <filter id="cgGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="hmJewel" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="3.0" result="blur"/>
+    <filter id="cgJewel" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="hmClip"><rect width="1000" height="302" rx="14"/></clipPath>
+    <clipPath id="cgClip"><rect width="1000" height="310" rx="14"/></clipPath>
   </defs>
 
-  <g clip-path="url(#hmClip)">
-    <rect width="1000" height="302" fill="url(#hmBg)"/>
-    <rect width="1000" height="302" fill="url(#hmRoseHalo)"/>
+  <g clip-path="url(#cgClip)">
+    <rect width="1000" height="310" fill="url(#cgBg)"/>
+    <rect width="1000" height="310" fill="url(#cgHalo)"/>
 
-    <!-- Subtle Rotating Metaphor Astrolabe Behind Stained Glass -->
-    <g transform="translate(500, 152)" opacity="0.16">
+    <!-- Rotating Metaphor Astrolabe Watermark -->
+    <g transform="translate(500, 152)" opacity="0.15">
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite"/>
-        <circle r="136" fill="none" stroke="#f5d061" stroke-width="1" stroke-dasharray="6 6"/>
-        <circle r="102" fill="none" stroke="#dc2626" stroke-width="0.9"/>
-        <polygon points="0,-130 112,65 -112,65" fill="none" stroke="#f5d061" stroke-width="0.8"/>
-        <polygon points="0,130 112,-65 -112,-65" fill="none" stroke="#dc2626" stroke-width="0.8"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="96s" repeatCount="indefinite"/>
+        <circle r="134" fill="none" stroke="#f5d061" stroke-width="1" stroke-dasharray="6 6"/>
+        <circle r="98" fill="none" stroke="#dc2626" stroke-width="0.9"/>
+        <polygon points="0,-128 110,64 -110,64" fill="none" stroke="#f5d061" stroke-width="0.8"/>
       </g>
     </g>
 
     <!-- Diagonal Golden Foil Sweep -->
     <g transform="skewX(-24)">
-      <rect x="-220" y="-10" width="160" height="325" fill="url(#hmSheen)">
-        <animate attributeName="x" values="-220;1280;-220" dur="9.6s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      <rect x="-220" y="-10" width="160" height="330" fill="url(#cgSheen)">
+        <animate attributeName="x" values="-220;1280;-220" dur="9.8s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
     <!-- Side Baroque Cathedral Pilasters -->
     <g opacity="0.72">
-      <rect x="24" y="48" width="22" height="206" fill="url(#hmPillar)" stroke="#9a7420" stroke-width="0.8"/>
+      <rect x="24" y="48" width="22" height="214" fill="url(#cgPillar)" stroke="#9a7420" stroke-width="0.8"/>
       <rect x="19" y="40" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
-      <rect x="19" y="253" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
+      <rect x="19" y="261" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
 
-      <rect x="954" y="48" width="22" height="206" fill="url(#hmPillar)" stroke="#9a7420" stroke-width="0.8"/>
+      <rect x="954" y="48" width="22" height="214" fill="url(#cgPillar)" stroke="#9a7420" stroke-width="0.8"/>
       <rect x="949" y="40" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
-      <rect x="949" y="253" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
+      <rect x="949" y="261" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
     </g>
 
-    <!-- Ornate Double Gilded Borders & Corner Filigree -->
-    <rect x="10" y="10" width="980" height="282" rx="10" fill="none" stroke="url(#hmGold)" stroke-width="2.4"/>
-    <rect x="17" y="17" width="966" height="268" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#hmGlow)">
+    <!-- Double Gilded Frame & Corner Filigree -->
+    <rect x="10" y="10" width="980" height="290" rx="10" fill="none" stroke="url(#cgGold)" stroke-width="2.4"/>
+    <rect x="17" y="17" width="966" height="276" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#cgGlow)">
       <path d="M 17 50 L 17 17 L 50 17"/><circle cx="24" cy="24" r="2.6" fill="#f5d061"/>
       <path d="M 950 17 L 983 17 L 983 50"/><circle cx="976" cy="24" r="2.6" fill="#f5d061"/>
-      <path d="M 17 252 L 17 285 L 50 285"/><circle cx="24" cy="278" r="2.6" fill="#f5d061"/>
-      <path d="M 950 285 L 983 285 L 983 252"/><circle cx="976" cy="278" r="2.6" fill="#f5d061"/>
+      <path d="M 17 260 L 17 293 L 50 293"/><circle cx="24" cy="286" r="2.6" fill="#f5d061"/>
+      <path d="M 950 293 L 983 293 L 983 260"/><circle cx="976" cy="286" r="2.6" fill="#f5d061"/>
     </g>
 
-    <!-- Top Imperial Cornice & Moon Crest -->
-    <line x1="70" y1="46" x2="292" y2="46" stroke="url(#hmGold)" stroke-width="1" opacity="0.8"/>
-    <line x1="708" y1="46" x2="930" y2="46" stroke="url(#hmGold)" stroke-width="1" opacity="0.8"/>
-    <text x="500" y="51" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3.5" fill="url(#hmGold)" filter="url(#hmGlow)">
-      ✦  VITRAVM CONTRIBVTIONVM  ✦
+    <!-- Header Cornice -->
+    <line x1="70" y1="45" x2="292" y2="45" stroke="url(#cgGold)" stroke-width="1" opacity="0.8"/>
+    <line x1="708" y1="45" x2="930" y2="45" stroke="url(#cgGold)" stroke-width="1" opacity="0.8"/>
+    <text x="500" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3.5" fill="url(#cgGold)" filter="url(#cgGlow)">
+      ✦  CHARTA CONTRIBVTIONVM  ✦
     </text>
     <text x="500" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-style="italic" letter-spacing="2.2" fill="#d8c398">
-      STAINED-GLASS MOSAIC OF THE ROYAL YEAR  ·  {USERNAME.upper()}
+      DA VINCI CELESTIAL ACTIVITY GRAPH  ·  {USERNAME.upper()}
     </text>
 
-    <!-- Month Labels -->
+    <!-- Da Vinci Folio Grid -->
     <g>
-{months_block}
+{grid_block}
+{v_guides_block}
+      <line x1="{plot_left}" y1="{plot_bottom}" x2="{plot_right}" y2="{plot_bottom}" stroke="#d4af37" stroke-width="1.2" opacity="0.85"/>
     </g>
 
-    <!-- Day-of-Week Markers -->
-    <g font-family="Georgia, serif" font-size="9.5" fill="#c5a059" text-anchor="end">
-      <text x="{origin_x - 13}" y="{origin_y + step + 3.5}">M</text>
-      <text x="{origin_x - 13}" y="{origin_y + step * 3 + 3.5}">W</text>
-      <text x="{origin_x - 13}" y="{origin_y + step * 5 + 3.5}">F</text>
-    </g>
+    <!-- Velvet Crimson to Imperial Gold Area Fill + Golden Spline -->
+    <path d="{area_d}" fill="url(#cgArea)"/>
+    <path d="{line_d}" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
 
-    <!-- Stained-Glass Diamond Jewels Grid (53x7) -->
+    <!-- Month Labels & Star Nodes -->
     <g>
-{tiles_block}
+{m_labels_block}
+{nodes_block}
     </g>
 
-    <!-- Bottom Imperial Plaque: Summary Metrics + Diamond Legend -->
-    <rect x="66" y="232" width="868" height="44" rx="8" fill="#180a10" stroke="#9a7420" stroke-width="1"/>
-    <line x1="265" y1="242" x2="265" y2="266" stroke="#7f1d1d" stroke-width="1"/>
-    <line x1="455" y1="242" x2="455" y2="266" stroke="#7f1d1d" stroke-width="1"/>
-    <line x1="695" y1="242" x2="695" y2="266" stroke="#7f1d1d" stroke-width="1"/>
+    <!-- Bottom Imperial Summary Plaque -->
+    <rect x="66" y="242" width="868" height="40" rx="8" fill="#180a10" stroke="#9a7420" stroke-width="1"/>
+    <line x1="292" y1="251" x2="292" y2="273" stroke="#7f1d1d" stroke-width="1"/>
+    <line x1="504" y1="251" x2="504" y2="273" stroke="#7f1d1d" stroke-width="1"/>
+    <line x1="712" y1="251" x2="712" y2="273" stroke="#7f1d1d" stroke-width="1"/>
 
-    <text x="165" y="259" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      <tspan font-weight="bold" fill="#f5d061">{total_contributions}</tspan> Contributions
+    <text x="179" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
+      <tspan font-weight="bold" fill="#f5d061">{total_contributions}</tspan> Total Contributions
     </text>
-    <text x="360" y="259" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
+    <text x="398" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
       <tspan font-weight="bold" fill="#f5d061">{active_days}</tspan> Active Days
     </text>
-    <text x="575" y="259" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      Peak: <tspan font-weight="bold" fill="#fff3b0">{peak_count}</tspan> <tspan font-size="11.5" fill="#d8c398">({peak_date})</tspan>
+    <text x="608" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
+      Peak Month: <tspan font-weight="bold" fill="#fff3b0">{peak_month_name}</tspan> ({max(values)})
     </text>
-
-    <!-- 5-Jewel Legend -->
-    <g transform="translate(756, 254)" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">
-      <text x="-10" y="4" text-anchor="end">Less</text>
-      <polygon points="8,-5 13,0 8,5 3,0" fill="#140b0f" stroke="#2f1c23" stroke-width="0.7"/>
-      <polygon points="28,-5.5 33.5,0 28,5.5 22.5,0" fill="#6e4714" stroke="#b8860b" stroke-width="0.8"/>
-      <polygon points="48,-6 54,0 48,6 42,0" fill="#c5971f" stroke="#f5d061" stroke-width="0.9"/>
-      <polygon points="68,-6.5 74.5,0 68,6.5 61.5,0" fill="#b91c1c" stroke="#f5d061" stroke-width="1"/>
-      <polygon points="88,-7 95,0 88,7 81,0" fill="#fff3b0" stroke="#f5d061" stroke-width="1.1" filter="url(#hmJewel)"/>
-      <text x="106" y="4">More</text>
-    </g>
+    <text x="822" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
+      Peak Day: <tspan font-weight="bold" fill="#fff3b0">{peak_day_count}</tspan> <tspan font-size="11.5" fill="#d8c398">({peak_day_date})</tspan>
+    </text>
   </g>
 </svg>
 """
