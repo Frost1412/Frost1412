@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 52" width="190" height="52" role="img" aria-label="Facebook - CallmeKimDinh">
+  <defs>
+    <linearGradient id="b4" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="190" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#b8860b"/>
+      <stop offset=".33" stop-color="#f5d061"/>
+      <stop offset=".66" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#fff3b0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;380 0" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="s4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff3b0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff3b0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#fff3b0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c4"><rect x="1" y="1" width="188" height="50" rx="25"/></clipPath>
+  </defs>
+  <g>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.15;1" dur=".55s" fill="freeze"/>
+    <rect x="1" y="1" width="188" height="50" rx="25" fill="#12080c" stroke="url(#b4)" stroke-width="1.8"/>
+    <g clip-path="url(#c4)">
+      <g transform="skewX(-20)">
+        <rect x="-80" y="0" width="60" height="52" fill="url(#s4)">
+          <animate attributeName="x" values="-80;230;230" keyTimes="0;.28;1" dur="5.5s" begin="2.2s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+    <g transform="translate(26 15) scale(.92)" fill="#f5d061">
+      <path d="M12 2a10 10 0 0 0-1.56 19.88v-7h-2.54v-2.9h2.54V9.77c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7A10 10 0 0 0 12 2Z"/>
+    </g>
+    <text x="60" y="31.5" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="bold" letter-spacing=".8" fill="#f4ecd8">Facebook</text>
+  </g>
+</svg>

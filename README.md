@@ -13,8 +13,8 @@
 <p align="center">
   <a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="images/btn-email.svg" alt="Email" height="48" /></a>
   <a href="https://github.com/Frost1412"><img src="images/btn-github.svg" alt="GitHub" height="48" /></a>
-  <a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="images/btn-codex.svg" alt="Codex Regia" height="48" /></a>
-  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/btn-research.svg" alt="Vox Animae" height="48" /></a>
+  <a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="images/btn-instagram.svg" alt="Instagram" height="48" /></a>
+  <a href="https://www.facebook.com/CallmeKimDinh"><img src="images/btn-facebook.svg" alt="Facebook" height="48" /></a>
 </p>
 
 <p align="center">
