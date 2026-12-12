@@ -84,7 +84,7 @@
 
     <!-- Main Readable Content Block -->
     <text x="232" y="62" font-family="Georgia, serif" font-size="14" letter-spacing="3.5" fill="#d4af37">
-      ✦  CORE COMPUTER SCIENCE  ·  HANOI UNIVERSITY
+      ◄  ORIGIN BOW  ·  HANOI UNIVERSITY
     </text>
 
     <text x="232" y="112" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="1.5" fill="url(#gold3)" filter="url(#glow3)">

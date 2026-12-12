@@ -43,15 +43,20 @@
       <path d="M 948 282 L 982 282 L 982 248"/><circle cx="975" cy="275" r="2.6" fill="#f5d061"/>
     </g>
 
-    <!-- Column Dividers with Glowing Diamond Nodes -->
-    <line x1="333" y1="36" x2="333" y2="264" stroke="#7f1d1d" stroke-width="1.3"/>
-    <line x1="667" y1="36" x2="667" y2="264" stroke="#7f1d1d" stroke-width="1.3"/>
-    <polygon points="333,141 340,150 333,159 326,150" fill="#f5d061" filter="url(#stackGlow)">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
-    </polygon>
-    <polygon points="667,141 674,150 667,159 660,150" fill="#f5d061" filter="url(#stackGlow)">
-      <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/>
-    </polygon>
+    <!-- Column Dividers as Rising Golden Archer Arrows -->
+    <g filter="url(#stackGlow)">
+      <line x1="333" y1="42" x2="333" y2="262" stroke="url(#stackGold)" stroke-width="1.4"/>
+      <polygon points="333,30 326,44 333,40 340,44" fill="#f5d061"/>
+      <polygon points="333,141 340,150 333,159 326,150" fill="#f5d061">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+      </polygon>
+
+      <line x1="667" y1="42" x2="667" y2="262" stroke="url(#stackGold)" stroke-width="1.4"/>
+      <polygon points="667,30 660,44 667,40 674,44" fill="#f5d061"/>
+      <polygon points="667,141 674,150 667,159 660,150" fill="#f5d061">
+        <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
 
     <!-- Column I: Runes & Tongues -->
     <text x="172" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="2.8" fill="#f5d061">

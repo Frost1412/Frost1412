@@ -48,8 +48,8 @@
     <text x="500" y="60" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" letter-spacing="6" fill="url(#footGold)" filter="url(#footGlow)">
       FINIS CORONAT OPUS
     </text>
-    <text x="500" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="4" fill="#d8c398">
-      ✦  CODEX FROST1412  ·  LECCE, SALENTO  ·  MMXXVI  ✦
+    <text x="500" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="3.6" fill="#d8c398">
+      ✦  CODEX FROST1412  ·  SAGITTARIUS  ·  LECCE, SALENTO  ·  MMXXVI  ✦
     </text>
   </g>
 </svg>
