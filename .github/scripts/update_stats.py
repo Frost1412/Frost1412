@@ -262,6 +262,106 @@ def render_streak_svg(contributions: int, current_streak: int, longest_streak: i
 """
 
 
+def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
+    """Render images/heatmap.svg as an animated Renaissance stained-glass mosaic."""
+    # Grid geometry inside 1000x225 canvas
+    cell = 13
+    gap = 4
+    step = cell + gap  # 17px per week
+    recent_weeks = weeks[-53:]
+    grid_width = len(recent_weeks) * step - gap
+    origin_x = (1000 - grid_width) // 2
+    origin_y = 76
+
+    def tile_style(count: int) -> tuple[str, str]:
+        if count <= 0:
+            return "#160e12", ' stroke="#331e25" stroke-width="0.6"'
+        if count <= 2:
+            return "#6b4a16", ' stroke="#9a7420" stroke-width="0.6"'
+        if count <= 5:
+            return "#b8860b", ' stroke="#d4af37" stroke-width="0.6"'
+        if count <= 9:
+            return "#dc2626", ' stroke="#f5d061" stroke-width="0.7"'
+        return "#f5d061", ' stroke="#fff8d6" stroke-width="0.8" filter="url(#hmGlow)"'
+
+    tiles = []
+    for w_idx, week in enumerate(recent_weeks):
+        x = origin_x + w_idx * step
+        for d_idx, day in enumerate(week["contributionDays"]):
+            y = origin_y + d_idx * step
+            count = day["contributionCount"]
+            fill, extra = tile_style(count)
+            title = f"{day['date']}: {count} contribution{'s' if count != 1 else ''}"
+            tiles.append(
+                f'      <rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.6" fill="{fill}"{extra}>'
+                f"<title>{title}</title></rect>"
+            )
+    tiles_block = "\n".join(tiles)
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="100%" role="img" aria-label="Celestial Contribution Mosaic - {USERNAME}">
+  <defs>
+    <linearGradient id="hmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="50%" stop-color="#190910"/>
+      <stop offset="100%" stop-color="#070507"/>
+    </linearGradient>
+    <linearGradient id="hmGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6516"/>
+      <stop offset="40%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
+    </linearGradient>
+    <linearGradient id="hmSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="hmGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.0" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="hmClip"><rect width="1000" height="236" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#hmClip)">
+    <rect width="1000" height="236" fill="url(#hmBg)"/>
+    <g transform="skewX(-24)">
+      <rect x="-220" y="-10" width="150" height="260" fill="url(#hmSheen)">
+        <animate attributeName="x" values="-220;1280;-220" dur="10.5s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="10" y="10" width="980" height="216" rx="10" fill="none" stroke="url(#hmGold)" stroke-width="2.2"/>
+    <rect x="18" y="18" width="964" height="200" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+
+    <text x="48" y="50" font-family="Georgia, serif" font-size="15.5" font-weight="bold" letter-spacing="3" fill="#f5d061">
+      ✦  CELESTIAL CONTRIBUTION MOSAIC
+    </text>
+    <text x="952" y="50" text-anchor="end" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#f4ecd8">
+      {total_contributions} contributions in the last year
+    </text>
+    <line x1="48" y1="62" x2="952" y2="62" stroke="url(#hmGold)" stroke-width="0.9" opacity="0.8"/>
+
+    <g>
+{tiles_block}
+    </g>
+
+    <g transform="translate(838, 200)" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">
+      <text x="-8" y="11" text-anchor="end">Less</text>
+      <rect x="0" y="1" width="12" height="12" rx="2.5" fill="#160e12" stroke="#331e25" stroke-width="0.7"/>
+      <rect x="18" y="1" width="12" height="12" rx="2.5" fill="#6b4a16"/>
+      <rect x="36" y="1" width="12" height="12" rx="2.5" fill="#b8860b"/>
+      <rect x="54" y="1" width="12" height="12" rx="2.5" fill="#dc2626"/>
+      <rect x="72" y="1" width="12" height="12" rx="2.5" fill="#f5d061" filter="url(#hmGlow)"/>
+      <text x="92" y="11">More</text>
+    </g>
+  </g>
+</svg>
+"""
+
+
 def main() -> None:
     user = fetch_github_stats()
     repos = user["repositories"]
@@ -292,6 +392,10 @@ def main() -> None:
     )
     (IMAGES_DIR / "streak.svg").write_text(
         render_streak_svg(contributions, current_streak, longest_streak),
+        encoding="utf-8",
+    )
+    (IMAGES_DIR / "heatmap.svg").write_text(
+        render_heatmap_svg(calendar["weeks"], contributions),
         encoding="utf-8",
     )
 

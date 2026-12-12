@@ -89,6 +89,10 @@
   <img src="images/streak.svg" alt="Royal Streak Chronicle" width="100%" />
 </p>
 
+<p align="center">
+  <img src="images/heatmap.svg" alt="Celestial Contribution Mosaic" width="100%" />
+</p>
+
 <!-- COLOPHON FOOTER -->
 <p align="center">
   <img src="images/footer.svg" alt="Finis Coronat Opus - Codex Frost1412 Colophon" width="100%" />

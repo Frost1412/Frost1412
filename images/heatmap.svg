@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 225" width="100%" role="img" aria-label="Celestial Contribution Mosaic - Frost1412">
+  <defs>
+    <linearGradient id="hmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="50%" stop-color="#190910"/>
+      <stop offset="100%" stop-color="#070507"/>
+    </linearGradient>
+    <linearGradient id="hmGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6516"/>
+      <stop offset="40%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
+    </linearGradient>
+    <linearGradient id="hmSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="hmGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="hmClip"><rect width="1000" height="225" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#hmClip)">
+    <rect width="1000" height="225" fill="url(#hmBg)"/>
+    <g transform="skewX(-24)">
+      <rect x="-220" y="-10" width="150" height="245" fill="url(#hmSheen)">
+        <animate attributeName="x" values="-220;1280;-220" dur="10.5s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="10" y="10" width="980" height="205" rx="10" fill="none" stroke="url(#hmGold)" stroke-width="2.2"/>
+    <rect x="18" y="18" width="964" height="189" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+
+    <text x="46" y="50" font-family="Georgia, serif" font-size="15.5" font-weight="bold" letter-spacing="3" fill="#f5d061">
+      ✦  CELESTIAL CONTRIBUTION MOSAIC
+    </text>
+    <text x="954" y="50" text-anchor="end" font-family="Georgia, serif" font-size="13.5" font-style="italic" fill="#d8c398">
+      Run Actions workflow to sync live 365-day mosaic
+    </text>
+    <line x1="46" y1="62" x2="954" y2="62" stroke="url(#hmGold)" stroke-width="0.9" opacity="0.8"/>
+
+    <!-- Initial Decorative Frame (replaced with live 53x7 tiles by update_stats.py) -->
+    <rect x="46" y="76" width="908" height="102" rx="8" fill="#12080d" stroke="#5b3d16" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="500" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" letter-spacing="2" fill="#f5d061" filter="url(#hmGlow)">
+      47 CONTRIBUTIONS RECORDED IN THE LAST YEAR
+    </text>
+    <text x="500" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">
+      Click Actions → Update Royal Ledger Stats → Run workflow to illuminate every tile live
+    </text>
+
+    <!-- Stained-Glass Legend -->
+    <g transform="translate(756, 189)" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">
+      <text x="-8" y="11" text-anchor="end">Less</text>
+      <rect x="0" y="1" width="12" height="12" rx="2.5" fill="#160e12" stroke="#3b232a" stroke-width="0.7"/>
+      <rect x="18" y="1" width="12" height="12" rx="2.5" fill="#6b4a16"/>
+      <rect x="36" y="1" width="12" height="12" rx="2.5" fill="#b8860b"/>
+      <rect x="54" y="1" width="12" height="12" rx="2.5" fill="#dc2626"/>
+      <rect x="72" y="1" width="12" height="12" rx="2.5" fill="#f5d061" filter="url(#hmGlow)"/>
+      <text x="92" y="11">More</text>
+    </g>
+  </g>
+</svg>
