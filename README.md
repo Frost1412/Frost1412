@@ -11,13 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="images/btn-codex.svg" alt="Codex Regia" height="44" /></a>
-  &nbsp;
-  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/btn-research.svg" alt="Vox Animae" height="44" /></a>
-  &nbsp;
-  <a href="https://github.com/Frost1412?tab=repositories"><img src="images/btn-chronicles.svg" alt="14 Chronicles" height="44" /></a>
-  &nbsp;
-  <a href="https://github.com/Frost1412?tab=followers"><img src="images/btn-allies.svg" alt="Guild Allies" height="44" /></a>
+  <a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="images/btn-email.svg" alt="Email" height="48" /></a>
+  <a href="https://github.com/Frost1412"><img src="images/btn-github.svg" alt="GitHub" height="48" /></a>
+  <a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="images/btn-codex.svg" alt="Codex Regia" height="48" /></a>
+  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/btn-research.svg" alt="Vox Animae" height="48" /></a>
 </p>
 
 <p align="center">
@@ -102,29 +99,6 @@ Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). A
 
 <p align="center">
   <img src="images/streak.svg" alt="Royal Streak Chronicle" width="100%" />
-</p>
-
-<p align="center">
-  <img src="images/divider.svg" alt="divider" width="100%" />
-</p>
-
-### `V.` Contact
-<sub><i>CORRESPONDENTIA — Send a Royal Dispatch</i></sub>
-
-<p align="center">
-  <a href="mailto:Nguyenkimdinh1412@gmail.com">
-    <img src="images/contact.svg" alt="Royal Dispatches - Contact Kaiser Kim" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="mailto:Nguyenkimdinh1412@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Nguyenkimdinh1412%40gmail.com-7f1d1d?style=for-the-badge&labelColor=0b090a&color=b8860b" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Frost1412">
-    <img src="https://img.shields.io/badge/GITHUB-%40Frost1412-7f1d1d?style=for-the-badge&labelColor=0b090a&color=7f1d1d" alt="GitHub" />
-  </a>
 </p>
 
 <p align="center">
