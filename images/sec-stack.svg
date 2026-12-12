@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" width="100%" role="img" aria-label="III. Stack - Equipped Loadout">
+  <defs>
+    <linearGradient id="sh3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070507" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#9a7420"/>
+      <stop offset="50%" stop-color="#fff3b0">
+        <animate attributeName="offset" values="0.25;0.75;0.25" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="82%" stop-color="#9a7420"/>
+      <stop offset="100%" stop-color="#070507" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <line x1="20" y1="36" x2="255" y2="36" stroke="url(#sh3)" stroke-width="1.2"/>
+  <line x1="745" y1="36" x2="980" y2="36" stroke="url(#sh3)" stroke-width="1.2"/>
+  <g transform="translate(288, 36)">
+    <polygon points="0,-20 20,0 0,20 -20,0" fill="#3c0916" stroke="#f5d061" stroke-width="1.6" filter="url(#g3)"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#f5d061">III</text>
+  </g>
+  <text x="515" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="bold" letter-spacing="5" fill="#f5d061" filter="url(#g3)">ARSENALIVM ARTIS</text>
+  <text x="515" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-style="italic" letter-spacing="2.5" fill="#d8c398">STACK  ·  EQUIPPED LOADOUT</text>
+</svg>

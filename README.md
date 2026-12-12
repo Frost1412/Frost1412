@@ -21,27 +21,19 @@
   <img src="images/codex-centerpiece.svg" alt="Vitruvian Astrolabe of the Royal Studiolo" width="820" />
 </p>
 
+<!-- I. PROLOGVS -->
 <p align="center">
-  <img src="images/divider.svg" alt="divider" width="100%" />
+  <img src="images/sec-prologvs.svg" alt="I. Prologvs" width="100%" />
 </p>
 
-### `I.` Prologvs
-<sub><i>DE VITA ET ITINERE SCHOLARIS — The Scholar's Chronicle</i></sub>
-
-> *"Per aspera ad astra — From the halls of **Hanoi University** to the baroque stone of **Lecce**, forging knowledge in silicon, voice, and code."*
-
-Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). Advancing through the **Master's campaign at the University of Salento (Lecce, Italy)** after forging my core craft at **FIT HANU (Hanoi University)**, I build deep learning models and bespoke knowledge-mastery systems.
-
-- **⚜ Main Quest:** [`Legacy_In_Lecce`](https://github.com/Frost1412/Legacy_In_Lecce) — *Codex Regia*, a local-first Royal Studiolo built to conquer Master's coursework
-- **⚔ Research Chronicle:** [`NCKH_2026_FITHANU`](https://github.com/Frost1412/NCKH_2026_FITHANU) — *Vox Animae*, Speech Emotion Recognition fine-tuned on **Wav2Vec2**
-- **✦ Active Stance:** Focusing on Deep Learning, Audio AI &amp; Full-Stack Craft
-
 <p align="center">
-  <img src="images/divider.svg" alt="divider" width="100%" />
+  <img src="images/prologvs.svg" alt="Prologvs - The Scholar's Chronicle of Kaiser Kim" width="100%" />
 </p>
 
-### `II.` Projects
-<sub><i>ARCHIVVM OPERVM — The Grand Tomes</i></sub>
+<!-- II. ARCHIVVM OPERVM (PROJECTS) -->
+<p align="center">
+  <img src="images/sec-projects.svg" alt="II. Archivvm Opervm - Projects" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://github.com/Frost1412/Legacy_In_Lecce">
@@ -75,23 +67,19 @@ Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). A
 
 </details>
 
+<!-- III. ARSENALIVM ARTIS (STACK) -->
 <p align="center">
-  <img src="images/divider.svg" alt="divider" width="100%" />
+  <img src="images/sec-stack.svg" alt="III. Arsenalivm Artis - Stack" width="100%" />
 </p>
-
-### `III.` Stack
-<sub><i>ARSENALIVM ARTIS — Equipped Loadout</i></sub>
 
 <p align="center">
   <img src="images/stack.svg" alt="Arsenalium Artis - Equipped Loadout" width="100%" />
 </p>
 
+<!-- IV. ANNALES ET STATISTICAE (STATS) -->
 <p align="center">
-  <img src="images/divider.svg" alt="divider" width="100%" />
+  <img src="images/sec-stats.svg" alt="IV. Annales et Statisticae - Stats" width="100%" />
 </p>
-
-### `IV.` Stats
-<sub><i>ANNALES ET STATISTICAE — The Royal Ledger</i></sub>
 
 <p align="center">
   <img src="images/stats.svg" alt="Royal Ledger - GitHub Statistics" width="100%" />
@@ -101,6 +89,7 @@ Welcome to the **Royal Studiolo of Kaiser Kim** (`@Frost1412` · `ムーン`). A
   <img src="images/streak.svg" alt="Royal Streak Chronicle" width="100%" />
 </p>
 
+<!-- COLOPHON FOOTER -->
 <p align="center">
   <img src="images/footer.svg" alt="Finis Coronat Opus - Codex Frost1412 Colophon" width="100%" />
 </p>

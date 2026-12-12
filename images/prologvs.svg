@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 288" width="100%" role="img" aria-label="Prologvs - The Scholar's Chronicle of Kaiser Kim">
+  <defs>
+    <linearGradient id="prBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070507"/>
+      <stop offset="50%" stop-color="#180a10"/>
+      <stop offset="100%" stop-color="#090608"/>
+    </linearGradient>
+    <linearGradient id="prGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6516"/>
+      <stop offset="40%" stop-color="#fff8d6">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="72%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7c5611"/>
+    </linearGradient>
+    <linearGradient id="prSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="prClip"><rect width="1000" height="288" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#prClip)">
+    <rect width="1000" height="288" fill="url(#prBg)"/>
+    <g transform="skewX(-24)">
+      <rect x="-220" y="-10" width="150" height="310" fill="url(#prSheen)">
+        <animate attributeName="x" values="-220;1280;-220" dur="11s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="10" y="10" width="980" height="268" rx="10" fill="none" stroke="url(#prGold)" stroke-width="2.2"/>
+    <rect x="18" y="18" width="964" height="252" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
+
+    <!-- Epigraph Quote Strip -->
+    <rect x="44" y="34" width="912" height="50" rx="6" fill="#1e0b12" stroke="#9a7420" stroke-width="0.9"/>
+    <rect x="44" y="34" width="4" height="50" rx="2" fill="#f5d061"/>
+    <text x="500" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="15.5" font-style="italic" fill="#f5d061">
+      "Per aspera ad astra — From Hanoi University to the baroque stone of Lecce, forging wisdom in silicon, voice, and code."
+    </text>
+
+    <!-- Main Parchment Intro -->
+    <text x="500" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#f4ecd8">
+      Welcome to the <tspan font-weight="bold" fill="#f5d061">Royal Studiolo of Kaiser Kim</tspan> (@Frost1412 · ムーン).
+    </text>
+    <text x="500" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="16.5" fill="#d8c398">
+      Advancing through my Master's campaign at the <tspan fill="#f4ecd8">University of Salento (Lecce, Italy)</tspan> after forging core craft at <tspan fill="#f4ecd8">FIT HANU</tspan>.
+    </text>
+
+    <!-- 3 Horizontal Quest Pills -->
+    <g transform="translate(44, 174)">
+      <!-- Card 1: Main Quest -->
+      <rect x="0" y="0" width="290" height="78" rx="8" fill="#1c0a10" stroke="#d4af37" stroke-width="1.2"/>
+      <text x="145" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" letter-spacing="2.2" fill="#f5d061">⚜  MAIN QUEST</text>
+      <text x="145" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#f4ecd8">Legacy In Lecce</text>
+      <text x="145" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-style="italic" fill="#d8c398">Codex Regia — Royal Studiolo</text>
+
+      <!-- Card 2: Research Chronicle -->
+      <rect x="311" y="0" width="290" height="78" rx="8" fill="#1c0a14" stroke="#d4af37" stroke-width="1.2"/>
+      <text x="456" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" letter-spacing="2.2" fill="#f5d061">⚔  RESEARCH CHRONICLE</text>
+      <text x="456" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#f4ecd8">NCKH 2026 · FITHANU</text>
+      <text x="456" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-style="italic" fill="#d8c398">Vox Animae — Wav2Vec2 SER</text>
+
+      <!-- Card 3: Active Stance -->
+      <rect x="622" y="0" width="290" height="78" rx="8" fill="#2c0913" stroke="#f5d061" stroke-width="1.3"/>
+      <text x="767" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" letter-spacing="2.2" fill="#f5d061">✦  ACTIVE STANCE</text>
+      <text x="767" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#fff3b0">Focusing</text>
+      <text x="767" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-style="italic" fill="#d8c398">Deep Learning · Audio AI · Web</text>
+    </g>
+  </g>
+</svg>
