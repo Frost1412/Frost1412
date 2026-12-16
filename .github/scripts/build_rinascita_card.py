@@ -9,7 +9,7 @@ from pathlib import Path
 
 from PIL import Image
 
-BANNER_URL = "https://raw.githubusercontent.com/Frost1412/Re.Rinascita/main/assets/banner.jpg"
+BANNER_URL = "https://raw.githubusercontent.com/Frost1412/Re.Rinascita/main/assets/readme/banner.jpg"
 OUTPUT_PATH = Path(__file__).resolve().parents[2] / "images" / "project-rinascita.svg"
 
 
