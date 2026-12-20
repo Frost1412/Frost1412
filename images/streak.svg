@@ -1,68 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" width="100%" role="img" aria-label="Royal Streak Chronicle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="100%" role="img" aria-label="Royal Streak Chronicle">
   <defs>
-    <linearGradient id="streakBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#070507"/>
-      <stop offset="50%" stop-color="#210a12"/>
-      <stop offset="100%" stop-color="#070507"/>
+    <linearGradient id="skBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B090C"/>
+      <stop offset="50%" stop-color="#1E1018"/>
+      <stop offset="100%" stop-color="#0B090C"/>
     </linearGradient>
-    <linearGradient id="streakGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="40%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.6s" repeatCount="indefinite"/>
+    <linearGradient id="skGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="50%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.2s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="100%" stop-color="#9A6E14"/>
     </linearGradient>
-    <linearGradient id="streakSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="streakGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="skGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="streakClip"><rect width="1000" height="180" rx="14"/></clipPath>
+    <clipPath id="skClip"><polygon points="16,0 1000,0 984,184 0,184"/></clipPath>
   </defs>
 
-  <g clip-path="url(#streakClip)">
-    <rect width="1000" height="180" fill="url(#streakBg)"/>
+  <g clip-path="url(#skClip)">
+    <rect width="1000" height="184" fill="url(#skBg)"/>
 
-    <g transform="skewX(-24)">
-      <rect x="-220" y="-10" width="150" height="200" fill="url(#streakSheen)">
-        <animate attributeName="x" values="-220;1280;-220" dur="9.6s" begin="1.2s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
-      </rect>
-    </g>
+    <!-- Slanted Column Dividers -->
+    <polygon points="340,0 350,0 322,184 312,184" fill="#C41E3A" opacity="0.85"/>
+    <polygon points="676,0 686,0 658,184 648,184" fill="#2AA8A4" opacity="0.85"/>
 
-    <rect x="10" y="10" width="980" height="160" rx="10" fill="none" stroke="url(#streakGold)" stroke-width="2.2"/>
-    <rect x="18" y="18" width="964" height="144" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#streakGlow)">
-      <path d="M 18 46 L 18 18 L 46 18"/><circle cx="25" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 954 18 L 982 18 L 982 46"/><circle cx="975" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 18 134 L 18 162 L 46 162"/><circle cx="25" cy="155" r="2.4" fill="#f5d061"/>
-      <path d="M 954 162 L 982 162 L 982 134"/><circle cx="975" cy="155" r="2.4" fill="#f5d061"/>
-    </g>
+    <!-- Left Stat -->
+    <text x="172" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#F2C14E" filter="url(#skGlow)">163</text>
+    <polygon points="56,98 288,98 280,124 48,124" fill="#F2E8D5"/>
+    <text x="168" y="116" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">TOTAL CONTRIBUTIONS</text>
+    <text x="168" y="148" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#DFCFAF">LAST 365 DAYS</text>
 
-    <line x1="333" y1="34" x2="333" y2="146" stroke="#7f1d1d" stroke-width="1.3"/>
-    <line x1="667" y1="34" x2="667" y2="146" stroke="#7f1d1d" stroke-width="1.3"/>
-
-    <text x="172" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">163</text>
-    <text x="172" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f4ecd8">TOTAL CONTRIBUTIONS</text>
-    <text x="172" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Last 365 Days</text>
-
-    <g transform="translate(500, 68)">
+    <!-- Center Rotating Archetype Seal for Current Streak -->
+    <g transform="translate(500, 72)">
+      <circle r="38" fill="none" stroke="#F2C14E" stroke-width="1.6">
+        <animate attributeName="r" values="38;64" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.72;0" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
-        <circle r="44" fill="none" stroke="#f5d061" stroke-width="1.4" stroke-dasharray="7 5"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+        <circle r="48" fill="none" stroke="#F2C14E" stroke-width="1.8" stroke-dasharray="14 6"/>
       </g>
-      <circle r="36" fill="#2c0913" stroke="#f5d061" stroke-width="2.2" filter="url(#streakGlow)"/>
-      <text x="0" y="11" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#f5d061">5</text>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+        <circle r="42" fill="none" stroke="#2AA8A4" stroke-width="1.2" stroke-dasharray="6 8"/>
+      </g>
+      <circle r="37" fill="#8B1228" stroke="#FFF4C4" stroke-width="2.2" filter="url(#skGlow)"/>
+      <text x="0" y="11" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#FFF4C4">5</text>
     </g>
-    <text x="500" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f5d061">CURRENT STREAK</text>
-    <text x="500" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Days Unbroken</text>
+    <text x="500" y="140" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="13" font-weight="bold" letter-spacing="2.4" fill="#F2C14E">CURRENT STREAK</text>
+    <text x="500" y="159" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#2AA8A4">DAYS UNBROKEN</text>
 
-    <text x="828" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">5</text>
-    <text x="828" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f4ecd8">LONGEST STREAK</text>
-    <text x="828" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Days Record</text>
+    <!-- Right Stat -->
+    <text x="828" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#2AA8A4" filter="url(#skGlow)">5</text>
+    <polygon points="716,98 940,98 932,124 708,124" fill="#F2E8D5"/>
+    <text x="824" y="116" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">LONGEST STREAK</text>
+    <text x="824" y="148" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#DFCFAF">DAYS RECORD</text>
+
+    <polygon points="22,6 992,6 978,178 8,178" fill="none" stroke="url(#skGold)" stroke-width="1.8" opacity="0.58"/>
+    <polygon points="22,6 992,6 978,178 8,178" fill="none" stroke="#2AA8A4" stroke-width="2.6" stroke-dasharray="130 2200">
+      <animate attributeName="stroke-dashoffset" from="0" to="2330" dur="4.2s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>

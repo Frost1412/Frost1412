@@ -41,120 +41,93 @@ def fetch_and_encode_banner() -> str:
 
 
 def render_card(b64_jpeg: str) -> str:
-    """Render seamless qxbao-style Renaissance x Metaphor Tomus I card for Re.Rinascita."""
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Tomus I: Re.Rinascita - Pixel-Art God Simulator">
+    """Render Metaphor: ReFantazio Bounty I card for Re.Rinascita."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Bounty I: Re.Rinascita - Pixel-Art God Simulator">
   <defs>
-    <linearGradient id="rrLeftFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090507" stop-opacity="1"/>
-      <stop offset="40%" stop-color="#0c0609" stop-opacity="0.98"/>
-      <stop offset="56%" stop-color="#12080d" stop-opacity="0.80"/>
-      <stop offset="76%" stop-color="#12080d" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#090507" stop-opacity="0.14"/>
-    </linearGradient>
-    <linearGradient id="rrVig" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#090507" stop-opacity="0.38"/>
-      <stop offset="18%" stop-color="#090507" stop-opacity="0"/>
-      <stop offset="82%" stop-color="#090507" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#090507" stop-opacity="0.48"/>
+    <linearGradient id="rrFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B090C" stop-opacity="1"/>
+      <stop offset="46%" stop-color="#0D0A0E" stop-opacity="0.96"/>
+      <stop offset="64%" stop-color="#0D0A0E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0B090C" stop-opacity="0.12"/>
     </linearGradient>
     <linearGradient id="rrGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9a7420"/>
-      <stop offset="32%" stop-color="#f5d061"/>
-      <stop offset="50%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.2s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="50%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="4.8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="100%" stop-color="#9A6E14"/>
     </linearGradient>
     <linearGradient id="rrSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
     </linearGradient>
     <filter id="rrGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.6" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="rrClip"><rect width="1000" height="310" rx="14"/></clipPath>
+    <clipPath id="rrClip"><polygon points="16,0 1000,0 984,310 0,310"/></clipPath>
+    <clipPath id="rrLeftClip"><polygon points="0,0 592,0 508,310 0,310"/></clipPath>
   </defs>
 
   <g clip-path="url(#rrClip)">
-    <!-- Solid Dark Obsidian Base -->
-    <rect width="1000" height="310" fill="#090507"/>
-
-    <!-- Official Re.Rinascita Pixel-Art Banner Blended on the Right -->
+    <rect width="1000" height="310" fill="#0B090C"/>
+    <!-- Official Re.Rinascita Pixel-Art Banner on the Right -->
     <image href="data:image/jpeg;base64,{b64_jpeg}" x="360" y="0" width="640" height="310" preserveAspectRatio="xMidYMid slice"/>
+    <rect width="1000" height="310" fill="url(#rrFade)"/>
 
-    <!-- Seamless qxbao-Style Horizontal Fade + Soft Top/Bottom Vignette -->
-    <rect width="1000" height="310" fill="url(#rrLeftFade)"/>
-    <rect width="1000" height="310" fill="url(#rrVig)"/>
+    <!-- Left Slanted Dark Panel + Crimson/Gold Slash Divider -->
+    <polygon points="0,0 592,0 508,310 0,310" fill="#0D0A0E" opacity="0.96"/>
+    <polygon points="588,0 604,0 520,310 504,310" fill="#C41E3A"/>
+    <polygon points="610,0 616,0 532,310 526,310" fill="#F2C14E"/>
 
-    <!-- Diagonal Golden Foil Sweep -->
+    <!-- Diagonal Sheen Sweep -->
     <g transform="skewX(-24)">
-      <rect x="-240" y="-10" width="150" height="330" fill="url(#rrSheen)">
-        <animate attributeName="x" values="-240;1280;-240" dur="9.4s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      <rect x="-240" y="-10" width="130" height="330" fill="url(#rrSheen)">
+        <animate attributeName="x" values="-240;1280;-240" dur="8.8s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Ornate Double Gilded Borders & Corner Filigree -->
-    <rect x="8" y="8" width="984" height="294" rx="10" fill="none" stroke="url(#rrGold)" stroke-width="2.4"/>
-    <rect x="15" y="15" width="970" height="280" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#rrGlow)">
-      <path d="M 15 54 L 15 15 L 54 15"/><circle cx="23" cy="23" r="2.6" fill="#f5d061"/>
-      <path d="M 946 15 L 985 15 L 985 54"/><circle cx="977" cy="23" r="2.6" fill="#f5d061"/>
-      <path d="M 15 256 L 15 295 L 54 295"/><circle cx="23" cy="287" r="2.6" fill="#f5d061"/>
-      <path d="M 946 295 L 985 295 L 985 256"/><circle cx="977" cy="287" r="2.6" fill="#f5d061"/>
+    <!-- Top Bounty Ribbon -->
+    <g transform="translate(36, 22)">
+      <polygon points="8,0 288,0 278,28 -2,28" fill="#F2E8D5"/>
+      <text x="138" y="18.5" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11" font-weight="bold" letter-spacing="2.4" fill="#0D0A0E">BOUNTY I · NEW FLAGSHIP ♐</text>
     </g>
 
-    <!-- Top Chapter Tag -->
-    <text x="44" y="48" font-family="Georgia, serif" font-size="12.5" font-weight="bold" letter-spacing="3" fill="#f5d061">
-      TOMVS I  ·  ♐ NEW FLAGSHIP
-    </text>
-
-    <!-- Main Project Title -->
-    <text x="44" y="96" font-family="Georgia, serif" font-size="42" font-weight="bold" letter-spacing="1.8" fill="url(#rrGold)" filter="url(#rrGlow)">
-      RE.RINASCITA
-    </text>
-
-    <!-- Subtitle / Description -->
-    <text x="44" y="126" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
-      Pixel-art god sandbox on the web — sculpt fbm2D worlds,
-    </text>
-    <text x="44" y="148" font-family="Georgia, serif" font-size="15.5" fill="#d8c398">
-      guide civilizations &amp; diplomacy, or unleash Meteor &amp; Lightning.
-    </text>
-
-    <!-- Repo Link Line -->
-    <text x="44" y="175" font-family="Consolas, monospace" font-size="13" fill="#c5a059">
-      ↗ github.com/Frost1412/Re.Rinascita
-    </text>
-
-    <!-- qxbao-Style 3 Metric Callouts -->
-    <g transform="translate(44, 214)">
-      <text x="0" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#f5d061">4</text>
-      <text x="0" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">civilizations</text>
-
-      <text x="128" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#fff3b0">fbm2D</text>
-      <text x="128" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">world engine</text>
-
-      <text x="276" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#dc2626">LIVE</text>
-      <text x="276" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">GitHub Pages</text>
+    <!-- Wax Seal Top-Right -->
+    <g transform="translate(932, 52)">
+      <circle r="26" fill="#8B1228" stroke="#F2C14E" stroke-width="2.2"/>
+      <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#FFF4C4">I</text>
     </g>
 
-    <!-- Tech Runestones -->
-    <g transform="translate(44, 252)" font-family="Consolas, monospace" font-size="13" font-weight="bold">
-      <rect x="0" y="0" width="98" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
-      <text x="49" y="19.5" text-anchor="middle" fill="#f5d061">JavaScript</text>
+    <!-- Title & Copy -->
+    <text x="38" y="96" font-family="Georgia, serif" font-size="40" font-weight="bold" letter-spacing="1.6" fill="url(#rrGold)" filter="url(#rrGlow)">RE.RINASCITA</text>
+    <text x="38" y="128" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="bold" fill="#F2E8D5">Pixel-art god sandbox on the web — sculpt fbm2D worlds,</text>
+    <text x="38" y="150" font-family="'Segoe UI', sans-serif" font-size="14.5" fill="#DFCFAF">guide civilizations &amp; diplomacy, or unleash Meteor &amp; Lightning.</text>
+    <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#2AA8A4">↗ github.com/Frost1412/Re.Rinascita</text>
 
-      <rect x="108" y="0" width="116" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
-      <text x="166" y="19.5" text-anchor="middle" fill="#f5d061">HTML5 Canvas</text>
-
-      <rect x="234" y="0" width="88" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
-      <text x="278" y="19.5" text-anchor="middle" fill="#f5d061">World AI</text>
-
-      <rect x="332" y="0" width="116" height="30" rx="15" fill="#4c0810" stroke="#f5d061" stroke-width="1.2"/>
-      <text x="390" y="19.5" text-anchor="middle" fill="#fff3b0">GitHub Pages</text>
+    <!-- 3 Metrics -->
+    <g transform="translate(38, 218)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#F2C14E">4</text>
+      <text x="0" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">CIVILIZATIONS</text>
+      <text x="128" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FFF4C4">fbm2D</text>
+      <text x="128" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">WORLD ENGINE</text>
+      <text x="276" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FF3B5C">LIVE</text>
+      <text x="276" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">GITHUB PAGES</text>
     </g>
+
+    <!-- Skewed Runestone Tags -->
+    <g transform="translate(38, 254)" font-family="Consolas, monospace" font-size="12.5" font-weight="bold">
+      <polygon points="8,0 106,0 98,28 0,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="53" y="18" text-anchor="middle" fill="#F2E8D5">JavaScript</text>
+      <polygon points="118,0 232,0 224,28 110,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="171" y="18" text-anchor="middle" fill="#F2E8D5">HTML5 Canvas</text>
+      <polygon points="244,0 330,0 322,28 236,28" fill="#171118" stroke="#2AA8A4" stroke-width="1.2"/><text x="283" y="18" text-anchor="middle" fill="#2AA8A4">World AI</text>
+      <polygon points="342,0 452,0 444,28 334,28" fill="#8B1228" stroke="#FFF4C4" stroke-width="1.2"/><text x="393" y="18" text-anchor="middle" fill="#FFF4C4">GitHub Pages</text>
+    </g>
+
+    <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="url(#rrGold)" stroke-width="1.8" opacity="0.58"/>
+    <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="#FFF4C4" stroke-width="2.6" stroke-dasharray="140 2420">
+      <animate attributeName="stroke-dashoffset" from="0" to="-2560" dur="4.2s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>
 """

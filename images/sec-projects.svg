@@ -1,25 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" width="100%" role="img" aria-label="II. Projects - The Grand Tomes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 78" width="100%" role="img" aria-label="II. Bounty and Quest Manifesto">
   <defs>
-    <linearGradient id="sh2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#070507" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#9a7420"/>
-      <stop offset="50%" stop-color="#fff3b0">
-        <animate attributeName="offset" values="0.75;0.25;0.75" dur="6s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="82%" stop-color="#9a7420"/>
-      <stop offset="100%" stop-color="#070507" stop-opacity="0"/>
+    <linearGradient id="sp2Bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0A0E"/><stop offset="50%" stop-color="#1E131A"/><stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
-    <filter id="g2" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="1.8" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <linearGradient id="sp2Gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="50%" stop-color="#FFF5C8"><animate attributeName="offset" values="0.1;0.9;0.1" dur="4.2s" begin="0.8s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#9A6E14"/>
+    </linearGradient>
+    <linearGradient id="sp2Sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/><stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.28"/><stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sp2Clip"><polygon points="0,12 1000,12 986,66 14,66"/></clipPath>
   </defs>
-  <line x1="20" y1="36" x2="255" y2="36" stroke="url(#sh2)" stroke-width="1.2"/>
-  <line x1="745" y1="36" x2="980" y2="36" stroke="url(#sh2)" stroke-width="1.2"/>
-  <g transform="translate(288, 36)">
-    <polygon points="0,-20 20,0 0,20 -20,0" fill="#3c0916" stroke="#f5d061" stroke-width="1.6" filter="url(#g2)"/>
-    <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#f5d061">II</text>
+  <g clip-path="url(#sp2Clip)">
+    <polygon points="0,12 1000,12 986,66 14,66" fill="url(#sp2Bg)"/>
+    <polygon points="14,12 118,12 98,66 -6,66" fill="#C41E3A"/>
+    <polygon points="126,12 140,12 120,66 106,66" fill="#2AA8A4"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" begin="0.4s" repeatCount="indefinite"/></polygon>
+    <polygon points="866,12 998,12 986,66 848,66" fill="#F2C14E"/>
+    <g transform="skewX(-24)"><rect x="-120" y="10" width="90" height="58" fill="url(#sp2Sheen)"><animate attributeName="x" values="-120;1140;-120" dur="6.2s" begin="1.4s" keyTimes="0;0.48;1" repeatCount="indefinite"/></rect></g>
+    <text x="58" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#FFF4C4">II</text>
+    <text x="166" y="34" font-family="Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="3.2" fill="#F2C14E">ARCHIVVM OPERVM // CONTRACTS</text>
+    <text x="166" y="57" font-family="Georgia, serif" font-size="22" font-weight="bold" letter-spacing="2.4" fill="#F2E8D5">BOUNTY &amp; QUEST MANIFESTO</text>
+    <circle cx="882" cy="40" r="4" fill="#8B1228"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.3s" repeatCount="indefinite"/></circle>
+    <text x="932" y="45" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">4 ACTIVE</text>
+    <line x1="166" y1="62" x2="836" y2="62" stroke="url(#sp2Gold)" stroke-width="1.6" stroke-dasharray="22 8"><animate attributeName="stroke-dashoffset" from="0" to="60" dur="3.4s" repeatCount="indefinite"/></line>
   </g>
-  <text x="515" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="bold" letter-spacing="5" fill="#f5d061" filter="url(#g2)">ARCHIVVM OPERVM</text>
-  <text x="515" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-style="italic" letter-spacing="2.5" fill="#d8c398">PROJECTS  ·  THE GRAND TOMES</text>
+  <polygon points="0,12 1000,12 986,66 14,66" fill="none" stroke="url(#sp2Gold)" stroke-width="1.8"/>
 </svg>

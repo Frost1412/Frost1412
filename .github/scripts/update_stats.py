@@ -107,495 +107,482 @@ def render_stats_svg(
     followers: int,
     top_langs: list[tuple[str, float]],
 ) -> str:
-    """Render images/stats.svg with animated 1000px Renaissance Obsidian-Gold styling."""
-    bar_colors = ["#f5d061", "#dc2626", "#b8860b", "#991b1b"]
+    """Render images/stats.svg in Metaphor: ReFantazio Royal Ranking style."""
+    bar_colors = ["#F2C14E", "#C41E3A", "#2AA8A4", "#E5D5B7"]
     lang_rows = []
     for idx, (lang, pct) in enumerate(top_langs[:4]):
-        y_text = 12 + idx * 35
-        y_bar = 20 + idx * 35
-        width = max(14, int(414 * (pct / 100.0)))
-        dur = 1.4 + idx * 0.2
+        y_text = 14 + idx * 36
+        y_bar = 22 + idx * 36
+        width = max(14, int(406 * (pct / 100.0)))
+        dur = 1.2 + idx * 0.2
         color = bar_colors[idx % len(bar_colors)]
         safe_lang = lang.replace("&", "&amp;")
         lang_rows.append(
-            f'      <text x="0" y="{y_text}" fill="#f4ecd8">{safe_lang}</text>\n'
-            f'      <text x="414" y="{y_text}" text-anchor="end" fill="#f5d061">{pct:.1f}%</text>\n'
-            f'      <rect x="0" y="{y_bar}" width="414" height="9" rx="4.5" fill="#1e1416"/>\n'
-            f'      <rect x="0" y="{y_bar}" width="{width}" height="9" rx="4.5" fill="{color}">\n'
-            f'        <animate attributeName="width" from="0" to="{width}" dur="{dur:.1f}s" fill="freeze"/>\n'
-            f'      </rect>'
+            f'      <text x="0" y="{y_text}" fill="#F2E8D5">{safe_lang}</text>\n'
+            f'      <text x="406" y="{y_text}" text-anchor="end" fill="#F2C14E">{pct:.1f}%</text>\n'
+            f'      <polygon points="4,{y_bar} 410,{y_bar} 404,{y_bar + 10} -2,{y_bar + 10}" fill="#1E1822"/>\n'
+            f'      <polygon points="4,{y_bar} {4 + width},{y_bar} {width - 2},{y_bar + 10} -2,{y_bar + 10}" fill="{color}">\n'
+            f'        <animate attributeName="opacity" values="0.72;1;0.72" dur="{2.2 + idx * 0.35:.2f}s" repeatCount="indefinite"/>\n'
+            f'      </polygon>'
         )
     langs_block = "\n".join(lang_rows)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="100%" role="img" aria-label="Royal Ledger - GitHub Statistics">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="100%" role="img" aria-label="Royal Ranking Ledger - GitHub Statistics">
   <defs>
-    <linearGradient id="ledgerBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070507"/>
-      <stop offset="50%" stop-color="#180a10"/>
-      <stop offset="100%" stop-color="#070507"/>
+    <linearGradient id="lgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B090C"/>
+      <stop offset="52%" stop-color="#19121A"/>
+      <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
-    <linearGradient id="ledgerGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="40%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.8s" repeatCount="indefinite"/>
+    <linearGradient id="lgGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="50%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.4s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="100%" stop-color="#9A6E14"/>
     </linearGradient>
-    <linearGradient id="ledgerSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    <linearGradient id="lgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="ledgerClip"><rect width="1000" height="268" rx="14"/></clipPath>
+    <pattern id="lgDots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="3" cy="3" r="1.25" fill="#F2E8D5" opacity="0.12"/>
+    </pattern>
+    <clipPath id="lgClip"><polygon points="16,0 1000,0 984,268 0,268"/></clipPath>
   </defs>
 
-  <g clip-path="url(#ledgerClip)">
-    <rect width="1000" height="268" fill="url(#ledgerBg)"/>
+  <g clip-path="url(#lgClip)">
+    <rect width="1000" height="268" fill="url(#lgBg)"/>
+    <polygon points="500,0 1000,0 1000,268 446,268" fill="url(#lgDots)"/>
+
+    <!-- Center Diagonal Crimson/Gold Slash Divider -->
+    <polygon points="496,0 512,0 462,268 446,268" fill="#C41E3A">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.4s" repeatCount="indefinite"/>
+    </polygon>
+    <line x1="518" y1="0" x2="468" y2="268" stroke="#F2C14E" stroke-width="1.6" stroke-dasharray="14 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="44" dur="2.8s" repeatCount="indefinite"/>
+    </line>
+    <!-- Sweeping Foil Sheen -->
     <g transform="skewX(-24)">
-      <rect x="-220" y="-10" width="150" height="290" fill="url(#ledgerSheen)">
-        <animate attributeName="x" values="-220;1280;-220" dur="10.5s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      <rect x="-140" y="0" width="110" height="268" fill="url(#lgSheen)">
+        <animate attributeName="x" values="-140;1180;-140" dur="6.8s" keyTimes="0;0.48;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <rect x="10" y="10" width="980" height="248" rx="10" fill="none" stroke="url(#ledgerGold)" stroke-width="2.2"/>
-    <rect x="18" y="18" width="964" height="232" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none">
-      <path d="M 18 48 L 18 18 L 48 18"/><circle cx="25" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 952 18 L 982 18 L 982 48"/><circle cx="975" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 18 220 L 18 250 L 48 250"/><circle cx="25" cy="243" r="2.4" fill="#f5d061"/>
-      <path d="M 952 250 L 982 250 L 982 220"/><circle cx="975" cy="243" r="2.4" fill="#f5d061"/>
-    </g>
-
-    <text x="48" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
-      ROYAL LEDGER · {USERNAME.upper()}
+    <!-- Left Header Ribbon -->
+    <polygon points="44,24 446,24 434,54 32,54" fill="#F2E8D5"/>
+    <polygon points="44,24 60,24 48,54 32,54" fill="#C41E3A"/>
+    <text x="242" y="44" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="13.5" font-weight="bold" letter-spacing="2.6" fill="#0D0A0E">
+      ROYAL RANKING · {USERNAME.upper()}
     </text>
-    <line x1="48" y1="68" x2="462" y2="68" stroke="url(#ledgerGold)" stroke-width="1"/>
 
-    <g transform="translate(48, 102)" font-family="Georgia, serif" font-size="17.5">
-      <text x="0" y="0" fill="#d8c398">Public Chronicles</text>
-      <text x="414" y="0" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">{repos_count}</text>
+    <g transform="translate(46, 98)" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold">
+      <text x="0" y="0" fill="#DFCFAF">Public Chronicles</text>
+      <text x="392" y="0" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#F2C14E">{repos_count}</text>
+      <line x1="0" y1="10" x2="392" y2="10" stroke="#F2C14E" stroke-width="0.7" opacity="0.28"/>
 
-      <text x="0" y="36" fill="#d8c398">Total Stars Earned</text>
-      <text x="414" y="36" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">{stars_count}</text>
+      <text x="0" y="38" fill="#DFCFAF">Total Stars Earned</text>
+      <text x="392" y="38" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#F2C14E">{stars_count}</text>
+      <line x1="0" y1="48" x2="392" y2="48" stroke="#F2C14E" stroke-width="0.7" opacity="0.28"/>
 
-      <text x="0" y="72" fill="#d8c398">Contributions (Year)</text>
-      <text x="414" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">{contributions}</text>
+      <text x="0" y="76" fill="#DFCFAF">Contributions (Year)</text>
+      <text x="392" y="76" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#2AA8A4">{contributions}</text>
+      <line x1="0" y1="86" x2="392" y2="86" stroke="#2AA8A4" stroke-width="0.7" opacity="0.28"/>
 
-      <text x="0" y="108" fill="#d8c398">Guild Allies (Followers)</text>
-      <text x="414" y="108" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">{followers}</text>
+      <text x="0" y="114" fill="#DFCFAF">Guild Allies (Followers)</text>
+      <text x="392" y="114" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#FF3B5C">{followers}</text>
     </g>
 
-    <line x1="500" y1="36" x2="500" y2="232" stroke="#7f1d1d" stroke-width="1.4"/>
-
-    <text x="538" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
+    <!-- Right Header Ribbon -->
+    <polygon points="546,24 950,24 938,54 534,54" fill="#1D6F72"/>
+    <text x="742" y="44" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="13.5" font-weight="bold" letter-spacing="2.6" fill="#FFF4C4">
       DOMINANT TONGUES
     </text>
-    <line x1="538" y1="68" x2="952" y2="68" stroke="url(#ledgerGold)" stroke-width="1"/>
 
-    <g transform="translate(538, 96)" font-family="Consolas, monospace" font-size="15.5" font-weight="bold">
+    <g transform="translate(534, 86)" font-family="Consolas, monospace" font-size="14.5" font-weight="bold">
 {langs_block}
     </g>
+
+    <polygon points="22,6 992,6 978,262 8,262" fill="none" stroke="url(#lgGold)" stroke-width="1.8" opacity="0.58"/>
+    <polygon points="22,6 992,6 978,262 8,262" fill="none" stroke="#FFF4C4" stroke-width="2.6" stroke-dasharray="140 2360">
+      <animate attributeName="stroke-dashoffset" from="0" to="-2500" dur="4.6s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>
 """
 
 
 def render_streak_svg(contributions: int, current_streak: int, longest_streak: int) -> str:
-    """Render images/streak.svg with animated 1000px Renaissance Obsidian-Gold styling."""
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" width="100%" role="img" aria-label="Royal Streak Chronicle">
+    """Render images/streak.svg in Metaphor: ReFantazio Election Tally style."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="100%" role="img" aria-label="Royal Streak Chronicle">
   <defs>
-    <linearGradient id="streakBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#070507"/>
-      <stop offset="50%" stop-color="#210a12"/>
-      <stop offset="100%" stop-color="#070507"/>
+    <linearGradient id="skBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B090C"/>
+      <stop offset="50%" stop-color="#1E1018"/>
+      <stop offset="100%" stop-color="#0B090C"/>
     </linearGradient>
-    <linearGradient id="streakGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="40%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.6s" repeatCount="indefinite"/>
+    <linearGradient id="skGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="50%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.2s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="100%" stop-color="#9A6E14"/>
     </linearGradient>
-    <linearGradient id="streakSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="streakGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="skGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="streakClip"><rect width="1000" height="180" rx="14"/></clipPath>
+    <clipPath id="skClip"><polygon points="16,0 1000,0 984,184 0,184"/></clipPath>
   </defs>
 
-  <g clip-path="url(#streakClip)">
-    <rect width="1000" height="180" fill="url(#streakBg)"/>
+  <g clip-path="url(#skClip)">
+    <rect width="1000" height="184" fill="url(#skBg)"/>
 
-    <g transform="skewX(-24)">
-      <rect x="-220" y="-10" width="150" height="200" fill="url(#streakSheen)">
-        <animate attributeName="x" values="-220;1280;-220" dur="9.6s" begin="1.2s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
-      </rect>
-    </g>
+    <!-- Slanted Column Dividers -->
+    <polygon points="340,0 350,0 322,184 312,184" fill="#C41E3A" opacity="0.85"/>
+    <polygon points="676,0 686,0 658,184 648,184" fill="#2AA8A4" opacity="0.85"/>
 
-    <rect x="10" y="10" width="980" height="160" rx="10" fill="none" stroke="url(#streakGold)" stroke-width="2.2"/>
-    <rect x="18" y="18" width="964" height="144" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#streakGlow)">
-      <path d="M 18 46 L 18 18 L 46 18"/><circle cx="25" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 954 18 L 982 18 L 982 46"/><circle cx="975" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 18 134 L 18 162 L 46 162"/><circle cx="25" cy="155" r="2.4" fill="#f5d061"/>
-      <path d="M 954 162 L 982 162 L 982 134"/><circle cx="975" cy="155" r="2.4" fill="#f5d061"/>
-    </g>
+    <!-- Left Stat -->
+    <text x="172" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#F2C14E" filter="url(#skGlow)">{contributions}</text>
+    <polygon points="56,98 288,98 280,124 48,124" fill="#F2E8D5"/>
+    <text x="168" y="116" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">TOTAL CONTRIBUTIONS</text>
+    <text x="168" y="148" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#DFCFAF">LAST 365 DAYS</text>
 
-    <line x1="333" y1="34" x2="333" y2="146" stroke="#7f1d1d" stroke-width="1.3"/>
-    <line x1="667" y1="34" x2="667" y2="146" stroke="#7f1d1d" stroke-width="1.3"/>
-
-    <text x="172" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">{contributions}</text>
-    <text x="172" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f4ecd8">TOTAL CONTRIBUTIONS</text>
-    <text x="172" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Last 365 Days</text>
-
-    <g transform="translate(500, 68)">
+    <!-- Center Rotating Archetype Seal for Current Streak -->
+    <g transform="translate(500, 72)">
+      <circle r="38" fill="none" stroke="#F2C14E" stroke-width="1.6">
+        <animate attributeName="r" values="38;64" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.72;0" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
-        <circle r="44" fill="none" stroke="#f5d061" stroke-width="1.4" stroke-dasharray="7 5"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+        <circle r="48" fill="none" stroke="#F2C14E" stroke-width="1.8" stroke-dasharray="14 6"/>
       </g>
-      <circle r="36" fill="#2c0913" stroke="#f5d061" stroke-width="2.2" filter="url(#streakGlow)"/>
-      <text x="0" y="11" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#f5d061">{current_streak}</text>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+        <circle r="42" fill="none" stroke="#2AA8A4" stroke-width="1.2" stroke-dasharray="6 8"/>
+      </g>
+      <circle r="37" fill="#8B1228" stroke="#FFF4C4" stroke-width="2.2" filter="url(#skGlow)"/>
+      <text x="0" y="11" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#FFF4C4">{current_streak}</text>
     </g>
-    <text x="500" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f5d061">CURRENT STREAK</text>
-    <text x="500" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Days Unbroken</text>
+    <text x="500" y="140" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="13" font-weight="bold" letter-spacing="2.4" fill="#F2C14E">CURRENT STREAK</text>
+    <text x="500" y="159" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#2AA8A4">DAYS UNBROKEN</text>
 
-    <text x="828" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#f5d061" filter="url(#streakGlow)">{longest_streak}</text>
-    <text x="828" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="2" fill="#f4ecd8">LONGEST STREAK</text>
-    <text x="828" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#d8c398">Days Record</text>
+    <!-- Right Stat -->
+    <text x="828" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#2AA8A4" filter="url(#skGlow)">{longest_streak}</text>
+    <polygon points="716,98 940,98 932,124 708,124" fill="#F2E8D5"/>
+    <text x="824" y="116" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">LONGEST STREAK</text>
+    <text x="824" y="148" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#DFCFAF">DAYS RECORD</text>
+
+    <polygon points="22,6 992,6 978,178 8,178" fill="none" stroke="url(#skGold)" stroke-width="1.8" opacity="0.58"/>
+    <polygon points="22,6 992,6 978,178 8,178" fill="none" stroke="#2AA8A4" stroke-width="2.6" stroke-dasharray="130 2200">
+      <animate attributeName="stroke-dashoffset" from="0" to="2330" dur="4.2s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>
 """
 
 
 def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
-    """Render images/heatmap.svg as an opulent Da Vinci Celestial Area Graph."""
+    """Render images/heatmap.svg as Metaphor: ReFantazio Royal Deadline Calendar + Log-Scale Sprint Bars."""
+    import calendar as pycal
+    import math
+
     month_names = ["", "JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
     days = [day for week in weeks for day in week["contributionDays"]]
     days.sort(key=lambda d: d["date"])
 
     monthly: dict[str, int] = {}
+    daily_map: dict[str, int] = {}
     active_days = 0
     peak_day_count = 0
     peak_day_date = "—"
 
     for day in days:
         count = day["contributionCount"]
-        ym = day["date"][:7]
+        dt = day["date"]
+        ym = dt[:7]
+        daily_map[dt] = count
         monthly[ym] = monthly.get(ym, 0) + count
         if count > 0:
             active_days += 1
         if count > peak_day_count:
             peak_day_count = count
-            peak_day_date = day["date"]
+            peak_day_date = dt
 
-    # Keep the most recent 12 months
     keys = sorted(monthly.keys())[-12:]
     if not keys:
         keys = ["2026-01"]
         monthly["2026-01"] = 0
 
     values = [monthly[k] for k in keys]
-    max_val = max(max(values), 1)
-    # Nice rounded ceiling for clean drafting grid
-    y_ceil = ((max_val + 9) // 10) * 10
-
-    plot_left = 104
-    plot_right = 896
-    plot_top = 92
-    plot_bottom = 206
-    plot_w = plot_right - plot_left
-    plot_h = plot_bottom - plot_top
-
-    n = len(keys)
-    pts: list[tuple[float, float]] = []
-    for i, val in enumerate(values):
-        x = plot_left + (plot_w * i / max(n - 1, 1))
-        y = plot_bottom - (val / y_ceil) * plot_h
-        pts.append((x, y))
-
-    # Build smooth horizontal cubic Bezier spline
-    line_parts = [f"M {pts[0][0]:.1f} {pts[0][1]:.1f}"]
-    for i in range(1, len(pts)):
-        x0, y0 = pts[i - 1]
-        x1, y1 = pts[i]
-        cx = (x0 + x1) / 2.0
-        line_parts.append(f"C {cx:.1f} {y0:.1f}, {cx:.1f} {y1:.1f}, {x1:.1f} {y1:.1f}")
-    line_d = " ".join(line_parts)
-    area_d = f"{line_d} L {pts[-1][0]:.1f} {plot_bottom:.1f} L {pts[0][0]:.1f} {plot_bottom:.1f} Z"
-
-    # Y-axis horizontal Da Vinci drafting grid
-    y_ticks = [0, y_ceil // 2, y_ceil]
-    grid_lines = []
-    for tv in y_ticks:
-        ty = plot_bottom - (tv / y_ceil) * plot_h
-        grid_lines.append(
-            f'      <line x1="{plot_left}" y1="{ty:.1f}" x2="{plot_right}" y2="{ty:.1f}" '
-            f'stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.32"/>\n'
-            f'      <text x="{plot_left - 14}" y="{ty + 4:.1f}" text-anchor="end" '
-            f'font-family="Consolas, monospace" font-size="11" fill="#c5a059">{tv}</text>'
-        )
-    grid_block = "\n".join(grid_lines)
-
-    # Traveling Golden Comet + Constellation Echo linking active peaks
-    active_pts = [(x, y) for val, (x, y) in zip(values, pts) if val > 0]
-    constellation_d = ""
-    if len(active_pts) >= 2:
-        c_parts = [f"M {active_pts[0][0]:.1f} {active_pts[0][1]:.1f}"]
-        for cx_p, cy_p in active_pts[1:]:
-            c_parts.append(f"L {cx_p:.1f} {cy_p:.1f}")
-        constellation_d = " ".join(c_parts)
-
-    constellation_block = (
-        f'      <path d="{constellation_d}" fill="none" stroke="#fff3b0" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.48"/>\n'
-        if constellation_d
-        else ""
-    )
-
-    # Sagittarius Arrow Trajectory from origin/first active peak to Zenith peak
     peak_m_idx = values.index(max(values))
-    peak_x, peak_y = pts[peak_m_idx]
-    arrow_start_x = active_pts[0][0] if len(active_pts) >= 2 else plot_left + 12
-    arrow_start_y = active_pts[0][1] if len(active_pts) >= 2 else plot_bottom - 8
-    dx = peak_x - arrow_start_x
-    dy = peak_y - arrow_start_y
-    length = (dx * dx + dy * dy) ** 0.5 or 1.0
-    ux, uy = dx / length, dy / length
-    # Stop arrowhead slightly before center star so it points right into the crown
-    tip_x = peak_x - ux * 15
-    tip_y = peak_y - uy * 15
-    base_x = tip_x - ux * 16
-    base_y = tip_y - uy * 16
-    px, py = -uy * 6.5, ux * 6.5
-    archer_arrow_block = ""
-    if length > 40:
-        archer_arrow_block = (
-            f'      <line x1="{arrow_start_x:.1f}" y1="{arrow_start_y:.1f}" x2="{tip_x:.1f}" y2="{tip_y:.1f}" '
-            f'stroke="#f5d061" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.82" filter="url(#cgGlow)"/>\n'
-            f'      <polygon points="{tip_x:.1f},{tip_y:.1f} {base_x + px:.1f},{base_y + py:.1f} {base_x - px:.1f},{base_y - py:.1f}" '
-            f'fill="#fff3b0" stroke="#f5d061" stroke-width="0.8" filter="url(#cgJewel)"/>\n'
-            f'      <circle r="3.6" fill="#fff8d6" filter="url(#cgJewel)">\n'
-            f'        <animateMotion path="M {arrow_start_x:.1f} {arrow_start_y:.1f} L {tip_x:.1f} {tip_y:.1f}" dur="3.4s" repeatCount="indefinite"/>\n'
-            f'        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.4s" repeatCount="indefinite"/>\n'
-            f'      </circle>\n'
+    focus_ym = keys[peak_m_idx]
+    focus_year = int(focus_ym[:4])
+    focus_month = int(focus_ym[5:7])
+    focus_label = f"{month_names[focus_month]} {focus_year}"
+    peak_month_name = month_names[focus_month]
+    peak_month_val = max(values)
+
+    # --- LEFT PANEL: ROYAL DEADLINE CALENDAR GRID ---
+    cal = pycal.Calendar(firstweekday=0)  # Monday first
+    month_weeks = cal.monthdayscalendar(focus_year, focus_month)
+    dow_labels = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
+
+    cal_x0 = 50
+    cal_y0 = 104
+    cell_w = 50
+    cell_h = 34
+    gap = 6
+
+    dow_svg = []
+    for c, label in enumerate(dow_labels):
+        cx = cal_x0 + c * (cell_w + gap) + cell_w / 2
+        fill = "#C41E3A" if c >= 5 else "#D4A024"
+        dow_svg.append(
+            f'      <text x="{cx:.1f}" y="{cal_y0 - 8}" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" letter-spacing="1.2" fill="{fill}">{label}</text>'
         )
 
-    # Vertical ticks, month labels, and radiant star nodes
-    v_guides = []
-    m_labels = []
-    nodes = []
-    for i, (k, val, (x, y)) in enumerate(zip(keys, values, pts)):
-        m_num = int(k[5:7])
-        label = month_names[m_num]
-        v_guides.append(
-            f'      <line x1="{x:.1f}" y1="{plot_top}" x2="{x:.1f}" y2="{plot_bottom}" '
-            f'stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>'
-        )
-        m_labels.append(
-            f'      <text x="{x:.1f}" y="{plot_bottom + 20}" text-anchor="middle" '
-            f'font-family="Georgia, serif" font-size="11" letter-spacing="1.2" '
-            f'fill="{"#f5d061" if val > 0 else "#a58d63"}" font-weight="{"bold" if i == peak_m_idx else "normal"}">{label}</text>'
-        )
-        if val > 0:
-            if i == peak_m_idx:
-                nodes.append(
-                    f'      <g transform="translate({x:.1f}, {y:.1f})">\n'
-                    f'        <g opacity="0.62">\n'
-                    f'          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>\n'
-                    f'          <circle r="22" fill="none" stroke="#f5d061" stroke-width="0.8" stroke-dasharray="4 4"/>\n'
-                    f'          <line x1="0" y1="-28" x2="0" y2="28" stroke="#f5d061" stroke-width="1"/>\n'
-                    f'          <line x1="-28" y1="0" x2="28" y2="0" stroke="#f5d061" stroke-width="1"/>\n'
-                    f'          <line x1="-19" y1="-19" x2="19" y2="19" stroke="#dc2626" stroke-width="0.9"/>\n'
-                    f'          <line x1="19" y1="-19" x2="-19" y2="19" stroke="#dc2626" stroke-width="0.9"/>\n'
-                    f'        </g>\n'
-                    f'        <circle r="16" fill="#dc2626" opacity="0.32">\n'
-                    f'          <animate attributeName="r" values="12;26;12" dur="2.6s" repeatCount="indefinite"/>\n'
-                    f'          <animate attributeName="opacity" values="0.45;0.1;0.45" dur="2.6s" repeatCount="indefinite"/>\n'
-                    f'        </circle>\n'
-                    f'        <polygon points="0,-11.5 3.4,-3.4 11.5,0 3.4,3.4 0,11.5 -3.4,3.4 -11.5,0 -3.4,-3.4" fill="#fff8d6" stroke="#f5d061" stroke-width="1.1" filter="url(#cgJewel)"/>\n'
-                    f'        <text x="0" y="-33" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" letter-spacing="2" fill="#f5d061">♐ ZENITH</text>\n'
-                    f'        <text x="0" y="-18" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#fff3b0">{val}</text>\n'
-                    f'      </g>'
-                )
+    day_cells = []
+    for r, wk in enumerate(month_weeks[:6]):
+        for c, dnum in enumerate(wk):
+            if dnum == 0:
+                continue
+            dt_str = f"{focus_year:04d}-{focus_month:02d}-{dnum:02d}"
+            cnt = daily_map.get(dt_str, 0)
+            x = cal_x0 + c * (cell_w + gap)
+            y = cal_y0 + r * (cell_h + gap)
+            is_peak = (dt_str == peak_day_date and cnt > 0)
+
+            if is_peak:
+                fill, stroke, sw, num_col, cnt_col = "#8B1228", "#FFF4C4", "2.2", "#FFF4C4", "#F2C14E"
+            elif cnt >= 20:
+                fill, stroke, sw, num_col, cnt_col = "#4E1220", "#F2C14E", "1.6", "#FFF4C4", "#F2C14E"
+            elif cnt >= 10:
+                fill, stroke, sw, num_col, cnt_col = "#153D40", "#2AA8A4", "1.5", "#F2E8D5", "#7AF5F0"
+            elif cnt > 0:
+                fill, stroke, sw, num_col, cnt_col = "#241826", "#D4A024", "1.2", "#F2E8D5", "#F2C14E"
             else:
-                nodes.append(
-                    f'      <g transform="translate({x:.1f}, {y:.1f})">\n'
-                    f'        <polygon points="0,-6.5 6.5,0 0,6.5 -6.5,0" fill="#dc2626" stroke="#f5d061" stroke-width="1.2" filter="url(#cgGlow)"/>\n'
-                    f'        <text x="0" y="-12" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#f5d061">{val}</text>\n'
-                    f'      </g>'
+                fill, stroke, sw, num_col, cnt_col = "#130F16", "#2E2533", "0.9", "#6F6475", "#6F6475"
+
+            pts_str = f"{x + 4},{y} {x + cell_w},{y} {x + cell_w - 4},{y + cell_h} {x},{y + cell_h}"
+            pulse = ""
+            if is_peak:
+                pulse = (
+                    f'\n        <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="1.4s" repeatCount="indefinite"/>'
                 )
-        else:
-            nodes.append(
-                f'      <circle cx="{x:.1f}" cy="{y:.1f}" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>'
+            extra = ""
+            if is_peak:
+                cx_p = x + cell_w / 2
+                cy_p = y + cell_h / 2
+                extra = (
+                    f'\n      <circle cx="{cx_p:.1f}" cy="{cy_p:.1f}" r="18" fill="none" stroke="#F2C14E" stroke-width="1.6">'
+                    f'<animate attributeName="r" values="14;32" dur="2s" repeatCount="indefinite"/>'
+                    f'<animate attributeName="opacity" values="0.85;0" dur="2s" repeatCount="indefinite"/></circle>'
+                )
+            badge = (
+                f'\n      <text x="{x + cell_w - 6:.1f}" y="{y + cell_h - 6:.1f}" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="{cnt_col}">{cnt}</text>'
+                if cnt > 0
+                else ""
+            )
+            day_cells.append(
+                f'      <polygon points="{pts_str}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}">{pulse}</polygon>\n'
+                f'      <text x="{x + 9:.1f}" y="{y + 13:.1f}" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="{num_col}">{dnum:02d}</text>{badge}{extra}'
             )
 
-    v_guides_block = "\n".join(v_guides)
-    m_labels_block = "\n".join(m_labels)
-    nodes_block = "\n".join(nodes)
-    peak_month_name = month_names[int(keys[peak_m_idx][5:7])]
+    dow_block = "\n".join(dow_svg)
+    cal_block = "\n".join(day_cells)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Charta Contributionvm - Da Vinci Celestial Activity Graph">
+    # --- RIGHT PANEL: 12-MONTH LOG-SCALE SPRINT BARS ---
+    bar_x0 = 492
+    bar_bottom = 248
+    bar_max_h = 112
+    bar_w = 27
+    bar_gap = 12
+    max_log = math.log1p(max(peak_month_val, 1))
+
+    bars_svg = []
+    for i, (k, val) in enumerate(zip(keys, values)):
+        m_lbl = month_names[int(k[5:7])]
+        bx = bar_x0 + i * (bar_w + bar_gap)
+        if val > 0:
+            bh = max(20.0, (math.log1p(val) / max_log) * bar_max_h)
+            by = bar_bottom - bh
+            if i == peak_m_idx:
+                bfill, bstroke, label_col = "url(#hmPeakBar)", "#FFF4C4", "#F2C14E"
+            else:
+                bfill, bstroke, label_col = "url(#hmActiveBar)", "#2AA8A4", "#7AF5F0"
+            dur = 2.0 + (i % 4) * 0.35
+            bars_svg.append(
+                f'      <polygon points="{bx + 4},{by:.1f} {bx + bar_w + 4},{by:.1f} {bx + bar_w},{bar_bottom} {bx},{bar_bottom}" fill="{bfill}" stroke="{bstroke}" stroke-width="1.3">\n'
+                f'        <animate attributeName="opacity" values="0.78;1;0.78" dur="{dur:.2f}s" repeatCount="indefinite"/>\n'
+                f'      </polygon>\n'
+                f'      <text x="{bx + bar_w / 2 + 4:.1f}" y="{by - 7:.1f}" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="{label_col}">{val}</text>'
+            )
+            if i == peak_m_idx:
+                bars_svg.append(
+                    f'      <polygon points="{bx + bar_w / 2 + 4:.1f},{by - 32:.1f} {bx + bar_w / 2 + 10:.1f},{by - 22:.1f} {bx + bar_w / 2 + 4:.1f},{by - 25:.1f} {bx + bar_w / 2 - 2:.1f},{by - 22:.1f}" fill="#F2C14E" filter="url(#hmGlow)"/>'
+                )
+        else:
+            # Subtle base notch for quiet months
+            bars_svg.append(
+                f'      <polygon points="{bx + 2},{bar_bottom - 5} {bx + bar_w + 2},{bar_bottom - 5} {bx + bar_w},{bar_bottom} {bx},{bar_bottom}" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>'
+            )
+        bars_svg.append(
+            f'      <text x="{bx + bar_w / 2:.1f}" y="{bar_bottom + 18}" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="{"bold" if val > 0 else "normal"}" fill="{"#F2C14E" if i == peak_m_idx else ("#F2E8D5" if val > 0 else "#75687C")}">{m_lbl}</text>'
+        )
+    bars_block = "\n".join(bars_svg)
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 356" width="100%" role="img" aria-label="Royal Deadline Calendar and 12-Month Log-Scale Momentum">
   <defs>
-    <linearGradient id="cgBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060406"/>
-      <stop offset="50%" stop-color="#1d0811"/>
-      <stop offset="100%" stop-color="#070507"/>
+    <linearGradient id="hmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09070B"/>
+      <stop offset="48%" stop-color="#1A101B"/>
+      <stop offset="100%" stop-color="#0C171B"/>
     </linearGradient>
-    <radialGradient id="cgHalo" cx="55%" cy="46%" r="50%">
-      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.34">
-        <animate attributeName="stop-opacity" values="0.24;0.42;0.24" dur="5.2s" repeatCount="indefinite"/>
+    <radialGradient id="hmPeakGlow" cx="26%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#C41E3A" stop-opacity="0.34">
+        <animate attributeName="stop-opacity" values="0.22;0.48;0.22" dur="3.4s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#060406" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#09070B" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cgGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="35%" stop-color="#f5d061"/>
-      <stop offset="50%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.4s" repeatCount="indefinite"/>
+    <radialGradient id="hmTealGlow" cx="80%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#2AA8A4" stop-opacity="0.26">
+        <animate attributeName="stop-opacity" values="0.14;0.34;0.14" dur="4s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="100%" stop-color="#09070B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hmGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="35%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.08;0.92;0.08" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="70%" stop-color="#2AA8A4"/>
+      <stop offset="100%" stop-color="#9A6E14"/>
     </linearGradient>
-    <linearGradient id="cgArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.46"/>
-      <stop offset="45%" stop-color="#b91c1c" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#1a080f" stop-opacity="0.04"/>
+    <linearGradient id="hmPeakBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4C4"/>
+      <stop offset="35%" stop-color="#F2C14E"/>
+      <stop offset="100%" stop-color="#C41E3A"/>
     </linearGradient>
-    <linearGradient id="cgPillar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#150a0d"/>
-      <stop offset="45%" stop-color="#462b14"/>
-      <stop offset="55%" stop-color="#d4af37" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#0f070a"/>
+    <linearGradient id="hmActiveBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7AF5F0"/>
+      <stop offset="100%" stop-color="#1D6F72"/>
     </linearGradient>
-    <linearGradient id="cgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    <linearGradient id="hmSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
     </linearGradient>
-    <filter id="cgGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <pattern id="hmDots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="3" cy="3" r="1.2" fill="#F2E8D5" opacity="0.12"/>
+    </pattern>
+    <filter id="hmGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="cgJewel" x="-70%" y="-70%" width="240%" height="240%">
-      <feGaussianBlur stdDeviation="3.2" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="cgClip"><rect width="1000" height="310" rx="14"/></clipPath>
+    <clipPath id="hmClip"><polygon points="16,0 1000,0 984,356 0,356"/></clipPath>
   </defs>
 
-  <g clip-path="url(#cgClip)">
-    <rect width="1000" height="310" fill="url(#cgBg)"/>
-    <rect width="1000" height="310" fill="url(#cgHalo)"/>
+  <g clip-path="url(#hmClip)">
+    <rect width="1000" height="356" fill="url(#hmBg)"/>
+    <rect width="1000" height="356" fill="url(#hmPeakGlow)"/>
+    <rect width="1000" height="356" fill="url(#hmTealGlow)"/>
+    <rect width="1000" height="356" fill="url(#hmDots)"/>
 
-    <!-- Rotating Metaphor Astrolabe Watermark -->
-    <g transform="translate(500, 152)" opacity="0.15">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="96s" repeatCount="indefinite"/>
-        <circle r="134" fill="none" stroke="#f5d061" stroke-width="1" stroke-dasharray="6 6"/>
-        <circle r="98" fill="none" stroke="#dc2626" stroke-width="0.9"/>
-        <polygon points="0,-128 110,64 -110,64" fill="none" stroke="#f5d061" stroke-width="0.8"/>
-      </g>
+    <!-- All-Out Attack Radial Burst Lines behind Calendar Peak -->
+    <g transform="translate(230, 185)" stroke="#F2C14E" stroke-width="1" opacity="0.09">
+      <line x1="-220" y1="0" x2="220" y2="0"/>
+      <line x1="0" y1="-200" x2="0" y2="200"/>
+      <line x1="-180" y1="-120" x2="180" y2="120"/>
+      <line x1="-180" y1="120" x2="180" y2="-120"/>
     </g>
 
-    <!-- Diagonal Golden Foil Sweep -->
+    <!-- Diagonal Crimson/Gold Slash Divider -->
+    <polygon points="462,0 478,0 442,356 426,356" fill="#C41E3A">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.2s" repeatCount="indefinite"/>
+    </polygon>
+    <line x1="484" y1="0" x2="448" y2="356" stroke="#F2C14E" stroke-width="1.6" stroke-dasharray="16 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="48" dur="2.4s" repeatCount="indefinite"/>
+    </line>
+    <circle r="4.5" fill="#FFF4C4" filter="url(#hmGlow)">
+      <animateMotion path="M 484 0 L 448 356" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Floating Magla Diamond Shards -->
+    <polygon points="0,-6 4,0 0,6 -4,0" fill="#F2C14E" opacity="0.75">
+      <animateMotion path="M 120 340 L 160 20" dur="6.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="6.2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-7 4,0 0,7 -4,0" fill="#2AA8A4" opacity="0.8">
+      <animateMotion path="M 880 340 L 820 18" dur="5.6s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="5.6s" begin="1.4s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Sweeping Sheen -->
     <g transform="skewX(-24)">
-      <rect x="-220" y="-10" width="160" height="330" fill="url(#cgSheen)">
-        <animate attributeName="x" values="-220;1280;-220" dur="9.8s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      <rect x="-180" y="0" width="120" height="356" fill="url(#hmSheen)">
+        <animate attributeName="x" values="-180;1240;-180" dur="6.6s" keyTimes="0;0.48;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Side Baroque Cathedral Pilasters -->
-    <g opacity="0.72">
-      <rect x="24" y="48" width="22" height="214" fill="url(#cgPillar)" stroke="#9a7420" stroke-width="0.8"/>
-      <rect x="19" y="40" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
-      <rect x="19" y="261" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
-
-      <rect x="954" y="48" width="22" height="214" fill="url(#cgPillar)" stroke="#9a7420" stroke-width="0.8"/>
-      <rect x="949" y="40" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
-      <rect x="949" y="261" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
+    <!-- LEFT HEADER: ROYAL DEADLINE CALENDAR -->
+    <g transform="translate(46, 22)">
+      <polygon points="8,0 282,0 274,30 0,30" fill="#F2E8D5" stroke="#09070B" stroke-width="1.8"/>
+      <polygon points="8,0 22,0 14,30 0,30" fill="#C41E3A"/>
+      <text x="148" y="20" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2.2" fill="#09070B">
+        ROYAL CALENDAR · {focus_label}
+      </text>
     </g>
+    <text x="342" y="42" font-family="Consolas, monospace" font-size="10.5" font-weight="bold" fill="#2AA8A4">● PEAK MONTH</text>
 
-    <!-- Double Gilded Frame & Corner Filigree -->
-    <rect x="10" y="10" width="980" height="290" rx="10" fill="none" stroke="url(#cgGold)" stroke-width="2.4"/>
-    <rect x="17" y="17" width="966" height="276" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#cgGlow)">
-      <path d="M 17 50 L 17 17 L 50 17"/><circle cx="24" cy="24" r="2.6" fill="#f5d061"/>
-      <path d="M 950 17 L 983 17 L 983 50"/><circle cx="976" cy="24" r="2.6" fill="#f5d061"/>
-      <path d="M 17 260 L 17 293 L 50 293"/><circle cx="24" cy="286" r="2.6" fill="#f5d061"/>
-      <path d="M 950 293 L 983 293 L 983 260"/><circle cx="976" cy="286" r="2.6" fill="#f5d061"/>
-    </g>
-
-    <!-- Header Cornice -->
-    <line x1="70" y1="45" x2="282" y2="45" stroke="url(#cgGold)" stroke-width="1" opacity="0.8"/>
-    <line x1="718" y1="45" x2="930" y2="45" stroke="url(#cgGold)" stroke-width="1" opacity="0.8"/>
-    <text x="500" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="16.5" font-weight="bold" letter-spacing="3.5" fill="url(#cgGold)" filter="url(#cgGlow)">
-      ♐  SAGITTA CONTRIBVTIONVM  ♐
-    </text>
-    <text x="500" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-style="italic" letter-spacing="2.2" fill="#d8c398">
-      THE ARCHER'S CELESTIAL ACTIVITY GRAPH  ·  {USERNAME.upper()}
-    </text>
-
-    <!-- Faint Sagittarius Constellation in Quiet Left Sky -->
-    <g opacity="0.34" stroke="#d4af37" stroke-width="0.75" stroke-dasharray="3 4">
-      <line x1="158" y1="126" x2="205" y2="104"/>
-      <line x1="205" y1="104" x2="248" y2="132"/>
-      <line x1="248" y1="132" x2="222" y2="168"/>
-      <line x1="222" y1="168" x2="174" y2="158"/>
-      <line x1="174" y1="158" x2="158" y2="126"/>
-    </g>
-    <g fill="#f5d061" opacity="0.72" filter="url(#cgGlow)">
-      <circle cx="158" cy="126" r="1.9"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
-      <circle cx="205" cy="104" r="2.4"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/></circle>
-      <circle cx="248" cy="132" r="1.8"><animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.9s" repeatCount="indefinite"/></circle>
-      <circle cx="222" cy="168" r="2.1"><animate attributeName="opacity" values="0.85;0.3;0.85" dur="3.7s" repeatCount="indefinite"/></circle>
-      <circle cx="174" cy="158" r="1.8"><animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.5s" repeatCount="indefinite"/></circle>
-    </g>
-
-    <!-- Da Vinci Folio Grid -->
+    <!-- CALENDAR GRID -->
     <g>
-{grid_block}
-{v_guides_block}
-      <line x1="{plot_left}" y1="{plot_bottom}" x2="{plot_right}" y2="{plot_bottom}" stroke="#d4af37" stroke-width="1.2" opacity="0.85"/>
+{dow_block}
+{cal_block}
     </g>
 
-    <!-- Velvet Crimson to Imperial Gold Area Fill + Constellation + Archer Trajectory Arrow + Spline + Comet -->
-    <path d="{area_d}" fill="url(#cgArea)"/>
-{constellation_block}{archer_arrow_block}    <path d="{line_d}" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
-    <circle r="4.8" fill="#fff8d6" filter="url(#cgJewel)">
-      <animateMotion path="{line_d}" dur="5.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.1;0.9;1" dur="5.8s" repeatCount="indefinite"/>
-    </circle>
+    <!-- RIGHT HEADER: 12-MONTH LOG-SCALE MOMENTUM -->
+    <g transform="translate(498, 22)">
+      <polygon points="8,0 328,0 320,30 0,30" fill="#C41E3A" stroke="#FFF4C4" stroke-width="1.4"/>
+      <text x="164" y="20" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2.4" fill="#FFF4C4">
+        12-MONTH MOMENTUM (LOG SCALE)
+      </text>
+    </g>
+    <text x="842" y="42" font-family="Consolas, monospace" font-size="10" fill="#F2C14E">ACTIVE: {active_days}d</text>
 
-    <!-- Month Labels & Star Nodes -->
+    <!-- Baseline & Subtle Grid -->
+    <line x1="484" y1="136" x2="962" y2="136" stroke="#F2C14E" stroke-width="0.6" stroke-dasharray="4 6" opacity="0.24"/>
+    <line x1="484" y1="192" x2="962" y2="192" stroke="#2AA8A4" stroke-width="0.6" stroke-dasharray="4 6" opacity="0.24"/>
+    <line x1="484" y1="{bar_bottom}" x2="962" y2="{bar_bottom}" stroke="#F2C14E" stroke-width="1.6"/>
+
+    <!-- LOG-SCALE BARS -->
     <g>
-{m_labels_block}
-{nodes_block}
+{bars_block}
     </g>
 
-    <!-- Bottom Imperial Summary Plaque -->
-    <rect x="66" y="242" width="868" height="40" rx="8" fill="#180a10" stroke="#9a7420" stroke-width="1"/>
-    <line x1="292" y1="251" x2="292" y2="273" stroke="#7f1d1d" stroke-width="1"/>
-    <line x1="504" y1="251" x2="504" y2="273" stroke="#7f1d1d" stroke-width="1"/>
-    <line x1="712" y1="251" x2="712" y2="273" stroke="#7f1d1d" stroke-width="1"/>
+    <!-- BOTTOM HUD SUMMARY STRIP WITH TARGET BRACKETS -->
+    <g transform="translate(486, 286)">
+      <polygon points="6,0 478,0 470,46 -2,46" fill="#130E16" stroke="#F2C14E" stroke-width="1.3"/>
+      <!-- Corner HUD Brackets -->
+      <polyline points="4,10 4,3 14,3" fill="none" stroke="#2AA8A4" stroke-width="1.6"/>
+      <polyline points="462,43 470,43 470,34" fill="none" stroke="#C41E3A" stroke-width="1.6"/>
+      <line x1="158" y1="8" x2="158" y2="38" stroke="#C41E3A" stroke-width="1.2"/>
+      <line x1="316" y1="8" x2="316" y2="38" stroke="#2AA8A4" stroke-width="1.2"/>
+      <text x="79" y="20" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#DFCFAF">TOTAL YEAR</text>
+      <text x="79" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#F2C14E">{total_contributions}</text>
+      <text x="237" y="20" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#DFCFAF">PEAK MONTH</text>
+      <text x="237" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFF4C4">{peak_month_name} · {peak_month_val}</text>
+      <text x="394" y="20" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#DFCFAF">BEST DAY</text>
+      <text x="394" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="15.5" font-weight="bold" fill="#FF3B5C">{peak_day_count} ({peak_day_date[5:]})</text>
+    </g>
 
-    <text x="179" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      <tspan font-weight="bold" fill="#f5d061">{total_contributions}</tspan> Total Contributions
-    </text>
-    <text x="398" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      <tspan font-weight="bold" fill="#f5d061">{active_days}</tspan> Active Days
-    </text>
-    <text x="608" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      Peak Month: <tspan font-weight="bold" fill="#fff3b0">{peak_month_name}</tspan> ({max(values)})
-    </text>
-    <text x="822" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      Peak Day: <tspan font-weight="bold" fill="#fff3b0">{peak_day_count}</tspan> <tspan font-size="11.5" fill="#d8c398">({peak_day_date})</tspan>
-    </text>
+    <!-- Laser Border Tracer Chasing Perimeter -->
+    <polygon points="22,6 992,6 978,350 8,350" fill="none" stroke="url(#hmGold)" stroke-width="1.6" opacity="0.55"/>
+    <polygon points="22,6 992,6 978,350 8,350" fill="none" stroke="#FFF4C4" stroke-width="2.6" stroke-dasharray="140 2480">
+      <animate attributeName="stroke-dashoffset" from="0" to="-2620" dur="5.2s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>
 """

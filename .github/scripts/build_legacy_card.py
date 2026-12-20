@@ -37,123 +37,93 @@ def encode_preview_image(path: Path) -> str:
 
 
 def render_card(b64_jpeg: str) -> str:
-    """Render seamless qxbao-style Renaissance x Metaphor Tomus II card for Legacy In Lecce."""
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Tomus II: Legacy In Lecce - Codex Regia">
+    """Render Metaphor: ReFantazio Bounty II card for Legacy In Lecce."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Bounty II: Legacy In Lecce - Codex Regia">
   <defs>
-    <linearGradient id="lcLeftFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090507" stop-opacity="1"/>
-      <stop offset="40%" stop-color="#0c0609" stop-opacity="0.98"/>
-      <stop offset="56%" stop-color="#12080d" stop-opacity="0.78"/>
-      <stop offset="76%" stop-color="#12080d" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#090507" stop-opacity="0.14"/>
-    </linearGradient>
-    <linearGradient id="lcVig" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#090507" stop-opacity="0.38"/>
-      <stop offset="18%" stop-color="#090507" stop-opacity="0"/>
-      <stop offset="82%" stop-color="#090507" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#090507" stop-opacity="0.48"/>
+    <linearGradient id="lcFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B090C" stop-opacity="1"/>
+      <stop offset="46%" stop-color="#0D0A0E" stop-opacity="0.96"/>
+      <stop offset="64%" stop-color="#0D0A0E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0B090C" stop-opacity="0.12"/>
     </linearGradient>
     <linearGradient id="lcGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9a7420"/>
-      <stop offset="32%" stop-color="#f5d061"/>
-      <stop offset="50%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.5s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="50%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.2s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="100%" stop-color="#9A6E14"/>
     </linearGradient>
     <linearGradient id="lcSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
     </linearGradient>
     <filter id="lcGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.6" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="lcClip"><rect width="1000" height="310" rx="14"/></clipPath>
+    <clipPath id="lcClip"><polygon points="16,0 1000,0 984,310 0,310"/></clipPath>
   </defs>
 
   <g clip-path="url(#lcClip)">
-    <!-- Solid Dark Obsidian Base -->
-    <rect width="1000" height="310" fill="#090507"/>
+    <rect width="1000" height="310" fill="#0B090C"/>
+    <!-- Legacy In Lecce Screenshot on the Right -->
+    <image href="data:image/jpeg;base64,{b64_jpeg}" x="470" y="0" width="530" height="310" preserveAspectRatio="xMidYMid slice"/>
+    <rect width="1000" height="310" fill="url(#lcFade)"/>
 
-    <!-- Legacy In Lecce Official Screenshot Blended on the Right -->
-    <image href="data:image/jpeg;base64,{b64_jpeg}" x="360" y="0" width="640" height="310" preserveAspectRatio="xMidYMid slice"/>
+    <!-- Left Slanted Dark Panel + Teal/Gold Slash Divider -->
+    <polygon points="0,0 592,0 508,310 0,310" fill="#0D0A0E" opacity="0.96"/>
+    <polygon points="588,0 604,0 520,310 504,310" fill="#2AA8A4"/>
+    <polygon points="610,0 616,0 532,310 526,310" fill="#F2C14E"/>
 
-    <!-- Seamless Horizontal Fade + Top/Bottom Vignette -->
-    <rect width="1000" height="310" fill="url(#lcLeftFade)"/>
-    <rect width="1000" height="310" fill="url(#lcVig)"/>
-
-    <!-- Diagonal Golden Foil Sweep -->
+    <!-- Diagonal Sheen Sweep -->
     <g transform="skewX(-24)">
-      <rect x="-240" y="-10" width="150" height="330" fill="url(#lcSheen)">
-        <animate attributeName="x" values="-240;1280;-240" dur="9.8s" begin="1.4s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      <rect x="-240" y="-10" width="130" height="330" fill="url(#lcSheen)">
+        <animate attributeName="x" values="-240;1280;-240" dur="9.4s" begin="1.4s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Ornate Double Gilded Borders & Corner Filigree -->
-    <rect x="8" y="8" width="984" height="294" rx="10" fill="none" stroke="url(#lcGold)" stroke-width="2.4"/>
-    <rect x="15" y="15" width="970" height="280" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#lcGlow)">
-      <path d="M 15 54 L 15 15 L 54 15"/><circle cx="23" cy="23" r="2.6" fill="#f5d061"/>
-      <path d="M 946 15 L 985 15 L 985 54"/><circle cx="977" cy="23" r="2.6" fill="#f5d061"/>
-      <path d="M 15 256 L 15 295 L 54 295"/><circle cx="23" cy="287" r="2.6" fill="#f5d061"/>
-      <path d="M 946 295 L 985 295 L 985 256"/><circle cx="977" cy="287" r="2.6" fill="#f5d061"/>
+    <!-- Top Bounty Ribbon -->
+    <g transform="translate(36, 22)">
+      <polygon points="8,0 288,0 278,28 -2,28" fill="#F2E8D5"/>
+      <text x="138" y="18.5" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11" font-weight="bold" letter-spacing="2.4" fill="#0D0A0E">BOUNTY II · MAIN QUEST</text>
     </g>
 
-    <!-- Top Chapter Tag -->
-    <text x="44" y="48" font-family="Georgia, serif" font-size="12.5" font-weight="bold" letter-spacing="3" fill="#f5d061">
-      TOMVS II  ·  ↗ ACTIVE TARGET
-    </text>
-
-    <!-- Main Project Title -->
-    <text x="44" y="96" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="1.6" fill="url(#lcGold)" filter="url(#lcGlow)">
-      LEGACY IN LECCE
-    </text>
-
-    <!-- Subtitle / Description -->
-    <text x="44" y="126" font-family="Georgia, serif" font-size="16" fill="#f4ecd8">
-      CODEX REGIA — local-first Royal Studiolo built for
-    </text>
-    <text x="44" y="148" font-family="Georgia, serif" font-size="15.5" fill="#d8c398">
-      Master's studies at the University of Salento (Lecce).
-    </text>
-
-    <!-- Repo Link Line -->
-    <text x="44" y="175" font-family="Consolas, monospace" font-size="13" fill="#c5a059">
-      ↗ github.com/Frost1412/Legacy_In_Lecce
-    </text>
-
-    <!-- qxbao-Style 3 Metric Callouts -->
-    <g transform="translate(44, 214)">
-      <text x="0" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#f5d061">Flask</text>
-      <text x="0" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">local engine</text>
-
-      <text x="116" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#fff3b0">LaTeX</text>
-      <text x="116" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">MathJax notes</text>
-
-      <text x="242" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#dc2626">Gemini</text>
-      <text x="242" y="18" font-family="Georgia, serif" font-size="11.5" fill="#d8c398">study quizzes</text>
+    <!-- Wax Seal Top-Right -->
+    <g transform="translate(932, 52)">
+      <circle r="26" fill="#1D6F72" stroke="#F2C14E" stroke-width="2.2"/>
+      <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFF4C4">II</text>
     </g>
 
-    <!-- Tech Runestones -->
-    <g transform="translate(44, 252)" font-family="Consolas, monospace" font-size="13" font-weight="bold">
-      <rect x="0" y="0" width="76" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
-      <text x="38" y="19.5" text-anchor="middle" fill="#f5d061">Python</text>
+    <!-- Title & Copy -->
+    <text x="38" y="96" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="1.4" fill="url(#lcGold)" filter="url(#lcGlow)">LEGACY IN LECCE</text>
+    <text x="38" y="128" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="bold" fill="#F2E8D5">CODEX REGIA — local-first Royal Studiolo built for</text>
+    <text x="38" y="150" font-family="'Segoe UI', sans-serif" font-size="14.5" fill="#DFCFAF">Master's studies at the University of Salento (Lecce).</text>
+    <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#2AA8A4">↗ github.com/Frost1412/Legacy_In_Lecce</text>
 
-      <rect x="86" y="0" width="68" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
-      <text x="120" y="19.5" text-anchor="middle" fill="#f5d061">Flask</text>
-
-      <rect x="164" y="0" width="102" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
-      <text x="215" y="19.5" text-anchor="middle" fill="#f5d061">JavaScript</text>
-
-      <rect x="276" y="0" width="84" height="30" rx="15" fill="#180c10" stroke="#d4af37" stroke-width="1.1"/>
-      <text x="318" y="19.5" text-anchor="middle" fill="#f5d061">MathJax</text>
-
-      <rect x="370" y="0" width="104" height="30" rx="15" fill="#4c0810" stroke="#f5d061" stroke-width="1.2"/>
-      <text x="422" y="19.5" text-anchor="middle" fill="#fff3b0">Gemini API</text>
+    <!-- 3 Metrics -->
+    <g transform="translate(38, 218)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#F2C14E">Flask</text>
+      <text x="0" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">LOCAL ENGINE</text>
+      <text x="116" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FFF4C4">LaTeX</text>
+      <text x="116" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">MATHJAX NOTES</text>
+      <text x="242" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FF3B5C">Gemini</text>
+      <text x="242" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">STUDY QUIZZES</text>
     </g>
+
+    <!-- Skewed Runestone Tags -->
+    <g transform="translate(38, 254)" font-family="Consolas, monospace" font-size="12.5" font-weight="bold">
+      <polygon points="8,0 82,0 74,28 0,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="41" y="18" text-anchor="middle" fill="#F2E8D5">Python</text>
+      <polygon points="92,0 158,0 150,28 84,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="121" y="18" text-anchor="middle" fill="#F2E8D5">Flask</text>
+      <polygon points="168,0 264,0 256,28 160,28" fill="#171118" stroke="#2AA8A4" stroke-width="1.2"/><text x="212" y="18" text-anchor="middle" fill="#2AA8A4">JavaScript</text>
+      <polygon points="274,0 354,0 346,28 266,28" fill="#171118" stroke="#2AA8A4" stroke-width="1.2"/><text x="310" y="18" text-anchor="middle" fill="#2AA8A4">MathJax</text>
+      <polygon points="364,0 462,0 454,28 356,28" fill="#8B1228" stroke="#FFF4C4" stroke-width="1.2"/><text x="409" y="18" text-anchor="middle" fill="#FFF4C4">Gemini API</text>
+    </g>
+
+    <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="url(#lcGold)" stroke-width="1.8" opacity="0.58"/>
+    <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="#2AA8A4" stroke-width="2.6" stroke-dasharray="140 2420">
+      <animate attributeName="stroke-dashoffset" from="0" to="2560" dur="4.6s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>
 """

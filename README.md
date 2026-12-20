@@ -1,12 +1,12 @@
 <p align="center">
   <a href="https://github.com/Frost1412">
-    <img src="images/header.svg" alt="Kaiser Kim - Codex Frost1412 Imperial Proclamation" width="100%" />
+    <img src="images/header.svg" alt="Kaiser Kim - Royal Tournament Proclamation" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Frost1412">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=21&duration=3400&pause=1100&color=F5D061&center=true&vCenter=true&width=820&lines=%E2%99%90+%E3%83%A0%E3%83%BC%E3%83%B3+%E2%99%90+MASTER'S+SCHOLAR+AT+UNIVERSITY+OF+SALENTO%2C+LECCE;I.+RE.RINASCITA+%E2%80%94+PIXEL-ART+GOD+SIMULATOR;II.+CODEX+REGIA+%E2%80%94+LEGACY+IN+LECCE;III.+VOX+ANIMAE+%E2%80%94+WAV2VEC2+SPEECH+EMOTION+AI" alt="Royal Proclamation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=21&duration=3000&pause=950&color=F2C14E&center=true&vCenter=true&width=860&lines=%E2%99%90+%E3%83%A0%E3%83%BC%E3%83%B3+%E2%99%90+SEEKER+ARCHETYPE+%E2%80%94+UNIVERSITY+OF+SALENTO%2C+LECCE;BOUNTY+I.+RE.RINASCITA+%E2%80%94+PIXEL-ART+GOD+SIMULATOR;BOUNTY+II.+LEGACY+IN+LECCE+%E2%80%94+CODEX+REGIA;BOUNTY+III.+VOX+ANIMAE+%E2%80%94+WAV2VEC2+SPEECH+EMOTION+AI" alt="Royal Tournament Typing Decree" />
   </a>
 </p>
 
@@ -18,52 +18,52 @@
 </p>
 
 <p align="center">
-  <img src="images/codex-centerpiece.svg" alt="Archetypvm Sagittarii - The Scholar Archer Monument" width="100%" />
+  <img src="images/codex-centerpiece.svg" alt="Archetype Awakening Monument - Seeker of Sagittarius" width="100%" />
 </p>
 
-<!-- I. PROLOGVS -->
+<!-- I. GAUNTLET RUNNER LOG -->
 <p align="center">
-  <img src="images/sec-prologvs.svg" alt="I. Prologvs" width="100%" />
+  <img src="images/sec-prologvs.svg" alt="I. Gauntlet Runner Log" width="100%" />
 </p>
 
 <p align="center">
-  <img src="images/prologvs.svg" alt="Prologvs - The Scholar's Chronicle of Kaiser Kim" width="100%" />
+  <img src="images/prologvs.svg" alt="Gauntlet Runner Log - Kaiser Kim" width="100%" />
 </p>
 
-<!-- II. ARCHIVVM OPERVM (PROJECTS) -->
+<!-- II. BOUNTY & QUEST MANIFESTO -->
 <p align="center">
-  <img src="images/sec-projects.svg" alt="II. Archivvm Opervm - Projects" width="100%" />
+  <img src="images/sec-projects.svg" alt="II. Bounty and Quest Manifesto" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Frost1412/Re.Rinascita">
-    <img src="images/project-rinascita.svg" alt="Tomus I: Re.Rinascita - Pixel-Art God Simulator" width="100%" />
+    <img src="images/project-rinascita.svg" alt="Bounty I: Re.Rinascita - Pixel-Art God Simulator" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Frost1412/Legacy_In_Lecce">
-    <img src="images/project-lecce.svg" alt="Tomus II: Legacy In Lecce - Codex Regia" width="100%" />
+    <img src="images/project-lecce.svg" alt="Bounty II: Legacy In Lecce - Codex Regia" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Frost1412/NCKH_2026_FITHANU">
-    <img src="images/project-nckh.svg" alt="Tomus III: NCKH 2026 FITHANU - Speech Emotion Recognition" width="100%" />
+    <img src="images/project-nckh.svg" alt="Bounty III: NCKH 2026 FITHANU - Speech Emotion Recognition" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Frost1412?tab=repositories">
-    <img src="images/project-hanu.svg" alt="Tomus IV: FIT HANU Foundations" width="100%" />
+    <img src="images/project-hanu.svg" alt="Bounty IV: FIT HANU Foundations" width="100%" />
   </a>
 </p>
 
 <details>
-<summary><b>❖ Unseal Side Quests &amp; Web Artifacts (5 Chronicles)</b></summary>
+<summary><b>❖ Unseal Side Quests &amp; Web Artifacts (5 Contracts)</b></summary>
 <br/>
 
-| Chronicle | Discipline | Inscription |
+| Contract | Discipline | Briefing |
 | :--- | :--- | :--- |
 | ✦ **[EBU2024](https://github.com/Frost1412/EBU2024)** | `HTML` | E-Business final campaign project |
 | ✦ **[Starbucks-clone-project](https://github.com/Frost1412/Starbucks-clone-project)** | `HTML` · `CSS` | Frontend craft &amp; layout trial |
@@ -73,22 +73,22 @@
 
 </details>
 
-<!-- III. ARSENALIVM ARTIS (STACK) -->
+<!-- III. ARCHETYPES & ROYAL VIRTUES -->
 <p align="center">
-  <img src="images/sec-stack.svg" alt="III. Arsenalivm Artis - Stack" width="100%" />
+  <img src="images/sec-stack.svg" alt="III. Archetype Tree and Royal Virtues" width="100%" />
 </p>
 
 <p align="center">
-  <img src="images/stack.svg" alt="Arsenalium Artis - Equipped Loadout" width="100%" />
+  <img src="images/stack.svg" alt="Archetype Tree and Royal Virtues Pentagon" width="100%" />
 </p>
 
-<!-- IV. ANNALES ET STATISTICAE (STATS) -->
+<!-- IV. ROYAL RANKING & ELECTION TALLY -->
 <p align="center">
-  <img src="images/sec-stats.svg" alt="IV. Annales et Statisticae - Stats" width="100%" />
+  <img src="images/sec-stats.svg" alt="IV. Royal Ranking and Election Tally" width="100%" />
 </p>
 
 <p align="center">
-  <img src="images/stats.svg" alt="Royal Ledger - GitHub Statistics" width="100%" />
+  <img src="images/stats.svg" alt="Royal Ranking Ledger - GitHub Statistics" width="100%" />
 </p>
 
 <p align="center">
@@ -96,10 +96,10 @@
 </p>
 
 <p align="center">
-  <img src="images/heatmap.svg" alt="Celestial Contribution Mosaic" width="100%" />
+  <img src="images/heatmap.svg" alt="Gauntlet Contribution Chart" width="100%" />
 </p>
 
 <!-- COLOPHON FOOTER -->
 <p align="center">
-  <img src="images/footer.svg" alt="Finis Coronat Opus - Codex Frost1412 Colophon" width="100%" />
+  <img src="images/footer.svg" alt="Finis Coronat Opus - Royal Tournament Colophon" width="100%" />
 </p>

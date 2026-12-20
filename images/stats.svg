@@ -1,94 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="100%" role="img" aria-label="Royal Ledger - GitHub Statistics">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="100%" role="img" aria-label="Royal Ranking Ledger - GitHub Statistics">
   <defs>
-    <linearGradient id="ledgerBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070507"/>
-      <stop offset="50%" stop-color="#180a10"/>
-      <stop offset="100%" stop-color="#070507"/>
+    <linearGradient id="lgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B090C"/>
+      <stop offset="52%" stop-color="#19121A"/>
+      <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
-    <linearGradient id="ledgerGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="40%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.8s" repeatCount="indefinite"/>
+    <linearGradient id="lgGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="50%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.4s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="100%" stop-color="#9A6E14"/>
     </linearGradient>
-    <linearGradient id="ledgerSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    <linearGradient id="lgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="ledgerClip"><rect width="1000" height="268" rx="14"/></clipPath>
+    <pattern id="lgDots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="3" cy="3" r="1.25" fill="#F2E8D5" opacity="0.12"/>
+    </pattern>
+    <clipPath id="lgClip"><polygon points="16,0 1000,0 984,268 0,268"/></clipPath>
   </defs>
 
-  <g clip-path="url(#ledgerClip)">
-    <rect width="1000" height="268" fill="url(#ledgerBg)"/>
+  <g clip-path="url(#lgClip)">
+    <rect width="1000" height="268" fill="url(#lgBg)"/>
+    <polygon points="500,0 1000,0 1000,268 446,268" fill="url(#lgDots)"/>
+
+    <!-- Center Diagonal Crimson/Gold Slash Divider -->
+    <polygon points="496,0 512,0 462,268 446,268" fill="#C41E3A">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.4s" repeatCount="indefinite"/>
+    </polygon>
+    <line x1="518" y1="0" x2="468" y2="268" stroke="#F2C14E" stroke-width="1.6" stroke-dasharray="14 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="44" dur="2.8s" repeatCount="indefinite"/>
+    </line>
+    <!-- Sweeping Foil Sheen -->
     <g transform="skewX(-24)">
-      <rect x="-220" y="-10" width="150" height="290" fill="url(#ledgerSheen)">
-        <animate attributeName="x" values="-220;1280;-220" dur="10.5s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      <rect x="-140" y="0" width="110" height="268" fill="url(#lgSheen)">
+        <animate attributeName="x" values="-140;1180;-140" dur="6.8s" keyTimes="0;0.48;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <rect x="10" y="10" width="980" height="248" rx="10" fill="none" stroke="url(#ledgerGold)" stroke-width="2.2"/>
-    <rect x="18" y="18" width="964" height="232" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none">
-      <path d="M 18 48 L 18 18 L 48 18"/><circle cx="25" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 952 18 L 982 18 L 982 48"/><circle cx="975" cy="25" r="2.4" fill="#f5d061"/>
-      <path d="M 18 220 L 18 250 L 48 250"/><circle cx="25" cy="243" r="2.4" fill="#f5d061"/>
-      <path d="M 952 250 L 982 250 L 982 220"/><circle cx="975" cy="243" r="2.4" fill="#f5d061"/>
-    </g>
-
-    <text x="48" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
-      ROYAL LEDGER · FROST1412
+    <!-- Left Header Ribbon -->
+    <polygon points="44,24 446,24 434,54 32,54" fill="#F2E8D5"/>
+    <polygon points="44,24 60,24 48,54 32,54" fill="#C41E3A"/>
+    <text x="242" y="44" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="13.5" font-weight="bold" letter-spacing="2.6" fill="#0D0A0E">
+      ROYAL RANKING · FROST1412
     </text>
-    <line x1="48" y1="68" x2="462" y2="68" stroke="url(#ledgerGold)" stroke-width="1"/>
 
-    <g transform="translate(48, 102)" font-family="Georgia, serif" font-size="17.5">
-      <text x="0" y="0" fill="#d8c398">Public Chronicles</text>
-      <text x="414" y="0" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">15</text>
+    <g transform="translate(46, 98)" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold">
+      <text x="0" y="0" fill="#DFCFAF">Public Chronicles</text>
+      <text x="392" y="0" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#F2C14E">15</text>
+      <line x1="0" y1="10" x2="392" y2="10" stroke="#F2C14E" stroke-width="0.7" opacity="0.28"/>
 
-      <text x="0" y="36" fill="#d8c398">Total Stars Earned</text>
-      <text x="414" y="36" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">18</text>
+      <text x="0" y="38" fill="#DFCFAF">Total Stars Earned</text>
+      <text x="392" y="38" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#F2C14E">18</text>
+      <line x1="0" y1="48" x2="392" y2="48" stroke="#F2C14E" stroke-width="0.7" opacity="0.28"/>
 
-      <text x="0" y="72" fill="#d8c398">Contributions (Year)</text>
-      <text x="414" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">163</text>
+      <text x="0" y="76" fill="#DFCFAF">Contributions (Year)</text>
+      <text x="392" y="76" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#2AA8A4">163</text>
+      <line x1="0" y1="86" x2="392" y2="86" stroke="#2AA8A4" stroke-width="0.7" opacity="0.28"/>
 
-      <text x="0" y="108" fill="#d8c398">Guild Allies (Followers)</text>
-      <text x="414" y="108" text-anchor="end" font-family="Consolas, monospace" font-size="19" font-weight="bold" fill="#f5d061">6</text>
+      <text x="0" y="114" fill="#DFCFAF">Guild Allies (Followers)</text>
+      <text x="392" y="114" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#FF3B5C">6</text>
     </g>
 
-    <line x1="500" y1="36" x2="500" y2="232" stroke="#7f1d1d" stroke-width="1.4"/>
-
-    <text x="538" y="54" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#f5d061">
+    <!-- Right Header Ribbon -->
+    <polygon points="546,24 950,24 938,54 534,54" fill="#1D6F72"/>
+    <text x="742" y="44" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="13.5" font-weight="bold" letter-spacing="2.6" fill="#FFF4C4">
       DOMINANT TONGUES
     </text>
-    <line x1="538" y1="68" x2="952" y2="68" stroke="url(#ledgerGold)" stroke-width="1"/>
 
-    <g transform="translate(538, 96)" font-family="Consolas, monospace" font-size="15.5" font-weight="bold">
-      <text x="0" y="12" fill="#f4ecd8">JavaScript</text>
-      <text x="414" y="12" text-anchor="end" fill="#f5d061">55.5%</text>
-      <rect x="0" y="20" width="414" height="9" rx="4.5" fill="#1e1416"/>
-      <rect x="0" y="20" width="229" height="9" rx="4.5" fill="#f5d061">
-        <animate attributeName="width" from="0" to="229" dur="1.4s" fill="freeze"/>
-      </rect>
-      <text x="0" y="47" fill="#f4ecd8">HTML</text>
-      <text x="414" y="47" text-anchor="end" fill="#f5d061">13.7%</text>
-      <rect x="0" y="55" width="414" height="9" rx="4.5" fill="#1e1416"/>
-      <rect x="0" y="55" width="56" height="9" rx="4.5" fill="#dc2626">
-        <animate attributeName="width" from="0" to="56" dur="1.6s" fill="freeze"/>
-      </rect>
-      <text x="0" y="82" fill="#f4ecd8">CSS</text>
-      <text x="414" y="82" text-anchor="end" fill="#f5d061">12.0%</text>
-      <rect x="0" y="90" width="414" height="9" rx="4.5" fill="#1e1416"/>
-      <rect x="0" y="90" width="49" height="9" rx="4.5" fill="#b8860b">
-        <animate attributeName="width" from="0" to="49" dur="1.8s" fill="freeze"/>
-      </rect>
-      <text x="0" y="117" fill="#f4ecd8">Java</text>
-      <text x="414" y="117" text-anchor="end" fill="#f5d061">9.5%</text>
-      <rect x="0" y="125" width="414" height="9" rx="4.5" fill="#1e1416"/>
-      <rect x="0" y="125" width="39" height="9" rx="4.5" fill="#991b1b">
-        <animate attributeName="width" from="0" to="39" dur="2.0s" fill="freeze"/>
-      </rect>
+    <g transform="translate(534, 86)" font-family="Consolas, monospace" font-size="14.5" font-weight="bold">
+      <text x="0" y="14" fill="#F2E8D5">JavaScript</text>
+      <text x="406" y="14" text-anchor="end" fill="#F2C14E">55.5%</text>
+      <polygon points="4,22 410,22 404,32 -2,32" fill="#1E1822"/>
+      <polygon points="4,22 229,22 223,32 -2,32" fill="#F2C14E">
+        <animate attributeName="opacity" values="0.72;1;0.72" dur="2.20s" repeatCount="indefinite"/>
+      </polygon>
+      <text x="0" y="50" fill="#F2E8D5">HTML</text>
+      <text x="406" y="50" text-anchor="end" fill="#F2C14E">13.7%</text>
+      <polygon points="4,58 410,58 404,68 -2,68" fill="#1E1822"/>
+      <polygon points="4,58 59,58 53,68 -2,68" fill="#C41E3A">
+        <animate attributeName="opacity" values="0.72;1;0.72" dur="2.55s" repeatCount="indefinite"/>
+      </polygon>
+      <text x="0" y="86" fill="#F2E8D5">CSS</text>
+      <text x="406" y="86" text-anchor="end" fill="#F2C14E">12.0%</text>
+      <polygon points="4,94 410,94 404,104 -2,104" fill="#1E1822"/>
+      <polygon points="4,94 52,94 46,104 -2,104" fill="#2AA8A4">
+        <animate attributeName="opacity" values="0.72;1;0.72" dur="2.90s" repeatCount="indefinite"/>
+      </polygon>
+      <text x="0" y="122" fill="#F2E8D5">Java</text>
+      <text x="406" y="122" text-anchor="end" fill="#F2C14E">9.5%</text>
+      <polygon points="4,130 410,130 404,140 -2,140" fill="#1E1822"/>
+      <polygon points="4,130 42,130 36,140 -2,140" fill="#E5D5B7">
+        <animate attributeName="opacity" values="0.72;1;0.72" dur="3.25s" repeatCount="indefinite"/>
+      </polygon>
     </g>
+
+    <polygon points="22,6 992,6 978,262 8,262" fill="none" stroke="url(#lgGold)" stroke-width="1.8" opacity="0.58"/>
+    <polygon points="22,6 992,6 978,262 8,262" fill="none" stroke="#FFF4C4" stroke-width="2.6" stroke-dasharray="140 2360">
+      <animate attributeName="stroke-dashoffset" from="0" to="-2500" dur="4.6s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>

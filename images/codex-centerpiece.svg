@@ -1,237 +1,154 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="100%" role="img" aria-label="Archetypvm Sagittarii - The Scholar Archer Monument of Kaiser Kim">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="100%" role="img" aria-label="Archetype Awakening Monument - Seeker of Sagittarius">
   <defs>
-    <linearGradient id="sgBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060406"/>
-      <stop offset="50%" stop-color="#1c0811"/>
-      <stop offset="100%" stop-color="#070507"/>
+    <linearGradient id="cpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B090C"/>
+      <stop offset="50%" stop-color="#1A1219"/>
+      <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
-    <radialGradient id="sgHalo" cx="50%" cy="50%" r="52%">
-      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.46">
-        <animate attributeName="stop-opacity" values="0.34;0.56;0.34" dur="5.2s" repeatCount="indefinite"/>
+    <radialGradient id="cpCore" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#2AA8A4" stop-opacity="0.34">
+        <animate attributeName="stop-opacity" values="0.22;0.48;0.22" dur="4.2s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="55%" stop-color="#450a0a" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#060406" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#C41E3A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B090C" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="sgCore" cx="50%" cy="50%" r="24%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.34">
-        <animate attributeName="stop-opacity" values="0.22;0.48;0.22" dur="3.8s" repeatCount="indefinite"/>
+    <linearGradient id="cpGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="35%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.10;0.90;0.10" dur="5.2s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="sgGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="35%" stop-color="#f5d061"/>
-      <stop offset="50%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.4s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="70%" stop-color="#F2C14E"/>
+      <stop offset="100%" stop-color="#7D5510"/>
     </linearGradient>
-    <linearGradient id="sgBrass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="45%" stop-color="#fff3b0"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+    <linearGradient id="cpParchment" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7EFE0"/>
+      <stop offset="100%" stop-color="#E1D0B0"/>
     </linearGradient>
-    <linearGradient id="sgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="sgGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.4" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <pattern id="cpDots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
+      <circle cx="4" cy="4" r="1.5" fill="#F2E8D5" opacity="0.16"/>
+    </pattern>
+    <filter id="cpGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="sgJewel" x="-70%" y="-70%" width="240%" height="240%">
-      <feGaussianBlur stdDeviation="3.4" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="sgClip"><rect width="1000" height="440" rx="14"/></clipPath>
+    <clipPath id="cpClip"><polygon points="18,0 1000,0 982,410 0,410"/></clipPath>
   </defs>
 
-  <g clip-path="url(#sgClip)">
-    <!-- Background Layers -->
-    <rect width="1000" height="440" fill="url(#sgBg)"/>
-    <rect width="1000" height="440" fill="url(#sgHalo)"/>
-    <rect width="1000" height="440" fill="url(#sgCore)"/>
+  <g clip-path="url(#cpClip)">
+    <rect width="1000" height="410" fill="url(#cpBg)"/>
+    <rect width="1000" height="410" fill="url(#cpCore)"/>
+    <polygon points="0,0 320,0 180,410 0,410" fill="url(#cpDots)"/>
+    <polygon points="740,0 1000,0 1000,410 660,410" fill="url(#cpDots)"/>
 
-    <!-- Diagonal Golden Foil Sweep -->
-    <g transform="skewX(-24)">
-      <rect x="-240" y="-10" width="170" height="460" fill="url(#sgSheen)">
-        <animate attributeName="x" values="-240;1320;-240" dur="9.8s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
-      </rect>
-    </g>
+    <!-- Diagonal Kinetic Slash Beams -->
+    <polygon points="160,0 184,0 24,410 0,410" fill="#C41E3A" opacity="0.82"/>
+    <polygon points="824,0 842,0 996,410 978,410" fill="#2AA8A4" opacity="0.58"/>
+    <line x1="205" y1="0" x2="45" y2="410" stroke="#F2C14E" stroke-width="1.4" opacity="0.55"/>
+    <line x1="802" y1="0" x2="958" y2="410" stroke="#F2C14E" stroke-width="1.4" opacity="0.55"/>
 
-    <!-- Vitruvian Drafting Crosshairs -->
-    <g stroke="#d4af37" stroke-width="0.65" stroke-dasharray="4 6" opacity="0.3">
-      <line x1="50" y1="218" x2="950" y2="218"/>
-      <line x1="500" y1="74" x2="500" y2="366"/>
-    </g>
-
-    <!-- Left Subtle Sagittarius Star-Map Constellation -->
-    <g opacity="0.42" stroke="#d4af37" stroke-width="0.8" stroke-dasharray="3 4">
-      <line x1="115" y1="185" x2="175" y2="150"/>
-      <line x1="175" y1="150" x2="225" y2="195"/>
-      <line x1="225" y1="195" x2="195" y2="255"/>
-      <line x1="195" y1="255" x2="132" y2="238"/>
-      <line x1="132" y1="238" x2="115" y2="185"/>
-    </g>
-    <g fill="#f5d061" filter="url(#sgGlow)">
-      <circle cx="115" cy="185" r="2.2"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
-      <circle cx="175" cy="150" r="2.8"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/></circle>
-      <circle cx="225" cy="195" r="2.0"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/></circle>
-      <circle cx="195" cy="255" r="2.4"><animate attributeName="opacity" values="0.8;0.3;0.8" dur="3.7s" repeatCount="indefinite"/></circle>
-      <circle cx="132" cy="238" r="2.0"><animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.5s" repeatCount="indefinite"/></circle>
-    </g>
-
-    <!-- Right Subtle Star-Map Echo -->
-    <g opacity="0.38" stroke="#d4af37" stroke-width="0.8" stroke-dasharray="3 4">
-      <line x1="795" y1="155" x2="862" y2="178"/>
-      <line x1="862" y1="178" x2="890" y2="232"/>
-      <line x1="862" y1="178" x2="825" y2="258"/>
-      <line x1="825" y1="258" x2="778" y2="215"/>
-    </g>
-    <g fill="#f5d061" filter="url(#sgGlow)">
-      <circle cx="795" cy="155" r="2.2"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/></circle>
-      <circle cx="862" cy="178" r="2.9"><animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.0s" repeatCount="indefinite"/></circle>
-      <circle cx="890" cy="232" r="2.0"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.2s" repeatCount="indefinite"/></circle>
-      <circle cx="825" cy="258" r="2.5"><animate attributeName="opacity" values="0.85;0.3;0.85" dur="3.8s" repeatCount="indefinite"/></circle>
-    </g>
-
-    <!-- Double Gilded Baroque Borders & Corner Filigree -->
-    <rect x="10" y="10" width="980" height="420" rx="10" fill="none" stroke="url(#sgGold)" stroke-width="2.4"/>
-    <rect x="18" y="18" width="964" height="404" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#sgGlow)">
-      <path d="M 18 58 L 18 18 L 58 18"/><circle cx="26" cy="26" r="2.8" fill="#f5d061"/>
-      <path d="M 942 18 L 982 18 L 982 58"/><circle cx="974" cy="26" r="2.8" fill="#f5d061"/>
-      <path d="M 18 382 L 18 422 L 58 422"/><circle cx="26" cy="414" r="2.8" fill="#f5d061"/>
-      <path d="M 942 422 L 982 422 L 982 382"/><circle cx="974" cy="414" r="2.8" fill="#f5d061"/>
-    </g>
-
-    <!-- Top Imperial Cornice -->
-    <line x1="68" y1="48" x2="262" y2="48" stroke="url(#sgGold)" stroke-width="1" opacity="0.85"/>
-    <line x1="738" y1="48" x2="932" y2="48" stroke="url(#sgGold)" stroke-width="1" opacity="0.85"/>
-    <text x="500" y="53" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="bold" letter-spacing="4" fill="url(#sgGold)" filter="url(#sgGlow)">
-      ✦  ARCHETYPVM SAGITTARII  ✦
-    </text>
-    <text x="500" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-style="italic" letter-spacing="2.6" fill="#d8c398">
-      THE SCHOLAR ARCHER  ·  ムーン  ·  FIRE &amp; JUPITER
+    <!-- Giant Watermark Roman Numeral -->
+    <text x="500" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="290" font-weight="bold" fill="#F2E8D5" opacity="0.045">
+      IX
     </text>
 
-    <!-- Central Vitruvian Celestial Astrolabe -->
-    <g transform="translate(500, 218)">
-      <!-- Outer Dial (Clockwise) -->
+    <!-- Central Archetype Awakening Mandala -->
+    <g transform="translate(500, 204)">
+      <!-- Outer Rotating Arc Ring -->
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/>
-        <circle r="134" fill="none" stroke="url(#sgBrass)" stroke-width="1.6"/>
-        <circle r="124" fill="none" stroke="#881337" stroke-width="1" stroke-dasharray="3 5"/>
-        <g font-family="Georgia, serif" font-size="10.5" fill="#f5d061" text-anchor="middle">
-          <text x="0" y="-112">XII</text>
-          <text x="114" y="4">III</text>
-          <text x="0" y="119">VI</text>
-          <text x="-114" y="4">IX</text>
-        </g>
-        <circle cx="0" cy="-134" r="3.5" fill="#fff3b0" filter="url(#sgGlow)"/>
-        <circle cx="134" cy="0" r="3" fill="#dc2626"/>
-        <circle cx="0" cy="134" r="3.5" fill="#fff3b0" filter="url(#sgGlow)"/>
-        <circle cx="-134" cy="0" r="3" fill="#dc2626"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite"/>
+        <circle r="158" fill="none" stroke="url(#cpGold)" stroke-width="2" stroke-dasharray="36 12 10 12"/>
+        <circle r="144" fill="none" stroke="#F2E8D5" stroke-width="0.9" opacity="0.45"/>
       </g>
-
-      <!-- Vitruvian Inscribed Square -->
-      <rect x="-74" y="-74" width="148" height="148" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.5"/>
-
-      <!-- Middle Counter-Rotating Sacred Geometry -->
+      <!-- Counter-rotating Crimson Ring -->
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="42s" repeatCount="indefinite"/>
-        <circle r="100" fill="none" stroke="#f5d061" stroke-width="1.2" stroke-dasharray="10 6"/>
-        <polygon points="0,-100 86.6,50 -86.6,50" fill="none" stroke="url(#sgBrass)" stroke-width="1.2" opacity="0.82"/>
-        <polygon points="0,100 86.6,-50 -86.6,-50" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.8"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
+        <circle r="126" fill="none" stroke="#C41E3A" stroke-width="2.6" stroke-dasharray="52 16 8 16"/>
+        <polygon points="0,-136 7,-120 -7,-120" fill="#2AA8A4"/>
+        <polygon points="0,136 7,120 -7,120" fill="#2AA8A4"/>
+        <polygon points="136,0 120,7 120,-7" fill="#F2C14E"/>
+        <polygon points="-136,0 -120,7 -120,-7" fill="#F2C14E"/>
       </g>
-
-      <!-- Inner Orbital Rings -->
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
-        <ellipse rx="68" ry="26" fill="none" stroke="#f5d061" stroke-width="1" opacity="0.6" transform="rotate(28)"/>
-        <ellipse rx="68" ry="26" fill="none" stroke="#dc2626" stroke-width="1" opacity="0.6" transform="rotate(-28)"/>
-        <circle cx="62" cy="0" r="2.8" fill="#fff3b0" filter="url(#sgGlow)"/>
-      </g>
-    </g>
-
-    <!-- Golden Archer's Arrow Piercing Diagonally Toward Jupiter (Hanoi -> Lecce) -->
-    <g>
-      <!-- Arrow Shaft -->
-      <line x1="336" y1="316" x2="660" y2="122" stroke="url(#sgGold)" stroke-width="3.2" stroke-linecap="round" filter="url(#sgGlow)"/>
-      <!-- Sagittarius Crossbar (♐ signature) -->
-      <line x1="382" y1="258" x2="416" y2="306" stroke="#f5d061" stroke-width="3.2" stroke-linecap="round" filter="url(#sgGlow)"/>
-      <!-- Tail Fletching -->
-      <g stroke="#d4af37" stroke-width="2" fill="none" stroke-linecap="round">
-        <path d="M 336 316 L 318 310"/>
-        <path d="M 336 316 L 330 334"/>
-        <path d="M 352 306 L 334 300"/>
-        <path d="M 352 306 L 346 324"/>
-      </g>
-      <!-- Spearhead -->
-      <polygon points="670,116 644,119 656,138" fill="#fff3b0" stroke="#f5d061" stroke-width="1" filter="url(#sgJewel)"/>
-      <!-- Traveling Light Spark Along Arrow Shaft -->
-      <circle r="4" fill="#fff8d6" filter="url(#sgJewel)">
-        <animateMotion path="M 336 316 L 664 119" dur="3.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.15;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.2s" repeatCount="indefinite"/>
+      <!-- Overlapping Geometric Star (Archetype Sigil) + Expanding Shockwave -->
+      <circle r="48" fill="none" stroke="#2AA8A4" stroke-width="1.8">
+        <animate attributeName="r" values="48;154" dur="3.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.72;0" dur="3.0s" repeatCount="indefinite"/>
       </circle>
-      <!-- Radiant Jupiter Star Target -->
-      <g transform="translate(686, 107)">
-        <circle r="14" fill="#dc2626" opacity="0.28">
-          <animate attributeName="r" values="10;20;10" dur="2.8s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.8s" repeatCount="indefinite"/>
+      <polygon points="0,-106 92,53 -92,53" fill="none" stroke="#2AA8A4" stroke-width="1.6" opacity="0.78">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="0,106 92,-53 -92,-53" fill="none" stroke="#F2C14E" stroke-width="1.6" opacity="0.88">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+      </polygon>
+      <circle r="66" fill="#0B090C" fill-opacity="0.75" stroke="#F2C14E" stroke-width="2"/>
+
+      <!-- Rising Golden Sagittarius Arrow Aimed at Jupiter Star -->
+      <g filter="url(#cpGlow)">
+        <line x1="0" y1="88" x2="0" y2="-84" stroke="url(#cpGold)" stroke-width="4"/>
+        <polygon points="0,-116 -14,-74 0,-84 14,-74" fill="#F2C14E"/>
+        <polyline points="-14,68 0,52 14,68" fill="none" stroke="#F2E8D5" stroke-width="3"/>
+        <polyline points="-14,82 0,66 14,82" fill="none" stroke="#C41E3A" stroke-width="3"/>
+        <!-- Traveling Energy Pulse -->
+        <circle cx="0" cy="60" r="4.5" fill="#2AA8A4">
+          <animate attributeName="cy" values="72;-96" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite"/>
         </circle>
-        <polygon points="0,-10 2.8,-2.8 10,0 2.8,2.8 0,10 -2.8,2.8 -10,0 -2.8,-2.8" fill="#fff8d6" stroke="#f5d061" stroke-width="0.9" filter="url(#sgJewel)"/>
-        <text x="0" y="-16" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="1.8" fill="#f5d061">JUPITER</text>
+        <!-- Central Core Diamond -->
+        <polygon points="0,-18 14,0 0,18 -14,0" fill="#2AA8A4" stroke="#FFF4C4" stroke-width="1.8"/>
       </g>
     </g>
 
-    <!-- Core Wax-Seal Crescent Moon Crest (ムーン) -->
-    <g transform="translate(500, 218)">
-      <circle r="39" fill="#2c0913" stroke="url(#sgBrass)" stroke-width="2.4" filter="url(#sgGlow)"/>
-      <circle r="32" fill="none" stroke="#f5d061" stroke-width="0.9" stroke-dasharray="2 3"/>
-      <path d="M -7 -16 A 17 17 0 1 0 14 11 A 13.5 13.5 0 1 1 -7 -16 Z" fill="url(#sgBrass)" filter="url(#sgGlow)"/>
-      <circle cx="11" cy="-6" r="2.6" fill="#fff8d6">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
-      </circle>
+    <!-- Left Slanted Awakening Callout Card -->
+    <g transform="translate(54, 114)">
+      <polygon points="10,0 282,0 264,178 -8,178" fill="#130E15" fill-opacity="0.92" stroke="#F2C14E" stroke-width="2"/>
+      <polygon points="10,0 282,0 278,34 6,34" fill="#C41E3A"/>
+      <text x="142" y="22" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="2.8" fill="#FFF4C4">ARCHETYPE AWAKENED</text>
+      <text x="20" y="68" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#F2E8D5">SEEKER OF</text>
+      <text x="20" y="96" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#F2C14E">SAGITTARIUS</text>
+      <line x1="18" y1="112" x2="242" y2="112" stroke="#2AA8A4" stroke-width="1.5"/>
+      <text x="18" y="136" font-family="Consolas, monospace" font-size="11.5" fill="#F2E8D5">LINEAGE: AI &amp; FULL-STACK</text>
+      <text x="18" y="156" font-family="Consolas, monospace" font-size="11.5" fill="#2AA8A4">CREST: ムーン · JUPITER ♐</text>
     </g>
 
-    <!-- 4 Da Vinci Drafting Annotation Callouts -->
-    <g font-family="Georgia, serif">
-      <!-- Top Left: Archetype -->
-      <text x="58" y="128" font-size="11.5" letter-spacing="2.4" fill="#d8c398">ARCHETYPE</text>
-      <text x="58" y="150" font-size="16" font-weight="bold" fill="#f5d061">THE POLYMATH</text>
-      <text x="58" y="168" font-size="12" font-style="italic" fill="#c5a059">Scholar Archer</text>
-      <line x1="210" y1="146" x2="348" y2="178" stroke="#b8860b" stroke-width="0.9" opacity="0.72"/>
-      <circle cx="348" cy="178" r="2.6" fill="#f5d061"/>
-
-      <!-- Bottom Left: Signvm -->
-      <text x="58" y="274" font-size="11.5" letter-spacing="2.4" fill="#d8c398">SIGNVM</text>
-      <text x="58" y="296" font-size="16" font-weight="bold" fill="#f5d061">♐ SAGITTARIUS</text>
-      <text x="58" y="314" font-size="12" font-style="italic" fill="#c5a059">Fire Sign · Jupiter</text>
-      <line x1="224" y1="292" x2="346" y2="262" stroke="#b8860b" stroke-width="0.9" opacity="0.72"/>
-      <circle cx="346" cy="262" r="2.6" fill="#f5d061"/>
-
-      <!-- Top Right: Origin Guild -->
-      <text x="942" y="128" text-anchor="end" font-size="11.5" letter-spacing="2.4" fill="#d8c398">ORIGIN GUILD</text>
-      <text x="942" y="150" text-anchor="end" font-size="16" font-weight="bold" fill="#f5d061">FIT HANU</text>
-      <text x="942" y="168" text-anchor="end" font-size="12" font-style="italic" fill="#c5a059">Hanoi, Vietnam</text>
-      <line x1="792" y1="146" x2="652" y2="178" stroke="#b8860b" stroke-width="0.9" opacity="0.72"/>
-      <circle cx="652" cy="178" r="2.6" fill="#f5d061"/>
-
-      <!-- Bottom Right: Citadel -->
-      <text x="942" y="274" text-anchor="end" font-size="11.5" letter-spacing="2.4" fill="#d8c398">CITADEL</text>
-      <text x="942" y="296" text-anchor="end" font-size="16" font-weight="bold" fill="#f5d061">LECCE · SALENTO</text>
-      <text x="942" y="314" text-anchor="end" font-size="12" font-style="italic" fill="#c5a059">Italy · Focusing</text>
-      <line x1="766" y1="292" x2="654" y2="262" stroke="#b8860b" stroke-width="0.9" opacity="0.72"/>
-      <circle cx="654" cy="262" r="2.6" fill="#f5d061"/>
+    <!-- Right Slanted Motto & Decree Card -->
+    <g transform="translate(674, 114)">
+      <polygon points="18,0 286,0 268,178 0,178" fill="url(#cpParchment)" stroke="#0B090C" stroke-width="2.5"/>
+      <polygon points="18,0 286,0 282,34 14,34" fill="#0B090C"/>
+      <text x="148" y="22" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="2.8" fill="#F2C14E">ROYAL DECREE · IX</text>
+      <text x="26" y="68" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#0B090C">"Fantasy is not an</text>
+      <text x="26" y="92" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#0B090C">escape — it is the</text>
+      <text x="26" y="116" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#8B1228">blueprint we build."</text>
+      <line x1="22" y1="132" x2="246" y2="132" stroke="#C41E3A" stroke-width="1.6"/>
+      <text x="22" y="156" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#1D6F72">FROM HANU TO SALENTO →</text>
     </g>
 
-    <!-- Bottom Royal Decree Strip -->
-    <rect x="64" y="366" width="872" height="38" rx="19" fill="#2c0913" stroke="url(#sgGold)" stroke-width="1.3"/>
-    <text x="500" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="2.2" fill="#f5d061">
-      ♐  "PER ASPERA AD ASTRA — AIMING BEYOND THE HORIZON"  ·  HANOI ➔ LECCE  ♐
-    </text>
+    <!-- Top & Bottom Slanted Section Tags -->
+    <g transform="translate(500, 26)">
+      <polygon points="-150,-14 150,-14 138,14 -162,14" fill="#F2E8D5" stroke="#0B090C" stroke-width="2"/>
+      <text x="-6" y="5" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="3.5" fill="#0B090C">
+        ARCHETYPE MONUMENT
+      </text>
+    </g>
+
+    <g transform="translate(500, 384)">
+      <polygon points="-190,-13 190,-13 180,13 -200,13" fill="#8B1228" stroke="#F2C14E" stroke-width="1.4"/>
+      <text x="-5" y="4.5" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="2.8" fill="#FFF4C4">
+        MAGLA RESONANCE · SYNCHRONIZED
+      </text>
+    </g>
+
+    <!-- Outer Slanted Border + Overdrive Laser Border Tracer -->
+    <polygon points="24,8 992,8 976,402 8,402" fill="none" stroke="url(#cpGold)" stroke-width="2" opacity="0.62"/>
+    <polygon points="24,8 992,8 976,402 8,402" fill="none" stroke="#FFF4C4" stroke-width="2.8" stroke-dasharray="160 2580">
+      <animate attributeName="stroke-dashoffset" from="0" to="-2740" dur="4.6s" repeatCount="indefinite"/>
+    </polygon>
+    <!-- Flying Magla Crystal Shards -->
+    <polygon points="0,-6 4,0 0,6 -4,0" fill="#2AA8A4" filter="url(#cpGlow)">
+      <animateMotion path="M 380 390 L 460 22" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="5.2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-6 4,0 0,6 -4,0" fill="#F2C14E" filter="url(#cpGlow)">
+      <animateMotion path="M 640 390 L 560 24" dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>

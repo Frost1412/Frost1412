@@ -1,34 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 52" width="190" height="52" role="img" aria-label="Instagram - _kdinh.qrqw_">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 66" width="100%" role="img" aria-label="Instagram">
   <defs>
-    <linearGradient id="b3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="190" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#dc2626"/>
-      <stop offset=".33" stop-color="#f5d061"/>
-      <stop offset=".66" stop-color="#fff3b0"/>
-      <stop offset="1" stop-color="#991b1b"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;380 0" dur="5.5s" repeatCount="indefinite"/>
+    <linearGradient id="bIgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1319"/>
+      <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
-    <linearGradient id="s3" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff3b0" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#fff3b0" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#fff3b0" stop-opacity="0"/>
+    <linearGradient id="bIgAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2C14E"/>
+      <stop offset="50%" stop-color="#C41E3A"/>
+      <stop offset="100%" stop-color="#F2C14E"/>
     </linearGradient>
-    <clipPath id="c3"><rect x="1" y="1" width="188" height="50" rx="25"/></clipPath>
+    <linearGradient id="bIgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bIgClip"><polygon points="16,4 256,4 244,62 4,62"/></clipPath>
   </defs>
-  <g>
-    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.15;1" dur=".55s" fill="freeze"/>
-    <rect x="1" y="1" width="188" height="50" rx="25" fill="#12080c" stroke="url(#b3)" stroke-width="1.8"/>
-    <g clip-path="url(#c3)">
-      <g transform="skewX(-20)">
-        <rect x="-80" y="0" width="60" height="52" fill="url(#s3)">
-          <animate attributeName="x" values="-80;230;230" keyTimes="0;.28;1" dur="5.5s" begin="1.6s" repeatCount="indefinite"/>
-        </rect>
-      </g>
+  <polygon points="18,8 258,8 246,65 6,65" fill="#F2C14E"/>
+  <g clip-path="url(#bIgClip)">
+    <polygon points="16,4 256,4 244,62 4,62" fill="url(#bIgBg)"/>
+    <polygon points="16,4 62,4 50,62 4,62" fill="#F2E8D5"/>
+    <g transform="translate(31, 33)" fill="none" stroke="#0D0A0E" stroke-width="2.2">
+      <rect x="-10" y="-10" width="20" height="20" rx="5"/>
+      <circle cx="0" cy="0" r="4.6"/>
+      <circle cx="5.6" cy="-5.6" r="1.2" fill="#0D0A0E" stroke="none"/>
     </g>
-    <g transform="translate(24 15) scale(.92)" fill="none" stroke="#f5d061" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-      <circle cx="12" cy="12" r="4"/>
-      <circle cx="17.5" cy="6.5" r=".8" fill="#f5d061"/>
+    <g transform="skewX(-22)">
+      <rect x="-80" y="0" width="60" height="66" fill="url(#bIgSheen)">
+        <animate attributeName="x" values="-80;320;-80" dur="5.6s" begin="1.6s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <text x="58" y="31.5" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="bold" letter-spacing=".8" fill="#f4ecd8">Instagram</text>
+    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.4" fill="#F2C14E">CHRONICLE</text>
+    <text x="150" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="16.5" font-weight="bold" letter-spacing="1.6" fill="#F2E8D5">INSTAGRAM</text>
   </g>
+  <polygon points="16,4 256,4 244,62 4,62" fill="none" stroke="url(#bIgAccent)" stroke-width="2.2"/>
 </svg>

@@ -1,33 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 52" width="190" height="52" role="img" aria-label="Email - Nguyenkimdinh1412@gmail.com">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 66" width="100%" role="img" aria-label="Email">
   <defs>
-    <linearGradient id="b1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="190" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#f5d061"/>
-      <stop offset=".33" stop-color="#fff3b0"/>
-      <stop offset=".66" stop-color="#dc2626"/>
-      <stop offset="1" stop-color="#b8860b"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;380 0" dur="5.5s" repeatCount="indefinite"/>
+    <linearGradient id="bEmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1219"/>
+      <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
-    <linearGradient id="s1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff3b0" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#fff3b0" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#fff3b0" stop-opacity="0"/>
+    <linearGradient id="bEmAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C41E3A"/>
+      <stop offset="55%" stop-color="#F2C14E"/>
+      <stop offset="100%" stop-color="#C41E3A"/>
     </linearGradient>
-    <clipPath id="c1"><rect x="1" y="1" width="188" height="50" rx="25"/></clipPath>
+    <linearGradient id="bEmSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bEmClip"><polygon points="16,4 256,4 244,62 4,62"/></clipPath>
   </defs>
-  <g>
-    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.15;1" dur=".55s" fill="freeze"/>
-    <rect x="1" y="1" width="188" height="50" rx="25" fill="#12080c" stroke="url(#b1)" stroke-width="1.8"/>
-    <g clip-path="url(#c1)">
-      <g transform="skewX(-20)">
-        <rect x="-80" y="0" width="60" height="52" fill="url(#s1)">
-          <animate attributeName="x" values="-80;230;230" keyTimes="0;.28;1" dur="5.5s" begin=".4s" repeatCount="indefinite"/>
-        </rect>
-      </g>
+  <polygon points="18,8 258,8 246,65 6,65" fill="#C41E3A"/>
+  <g clip-path="url(#bEmClip)">
+    <polygon points="16,4 256,4 244,62 4,62" fill="url(#bEmBg)"/>
+    <polygon points="16,4 62,4 50,62 4,62" fill="#F2E8D5"/>
+    <g transform="translate(31, 33)" fill="none" stroke="#0D0A0E" stroke-width="2.2">
+      <rect x="-11" y="-8" width="22" height="16"/>
+      <polyline points="-11,-8 0,2 11,-8"/>
     </g>
-    <g transform="translate(26 15) scale(.92)" fill="none" stroke="#f5d061" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="2" y="4" width="20" height="16" rx="2"/>
-      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+    <g transform="skewX(-22)">
+      <rect x="-80" y="0" width="60" height="66" fill="url(#bEmSheen)">
+        <animate attributeName="x" values="-80;320;-80" dur="5.6s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <text x="60" y="31.5" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" letter-spacing="1.2" fill="#f4ecd8">Email</text>
+    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.6" fill="#F2C14E">DISPATCH</text>
+    <text x="150" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="18.5" font-weight="bold" letter-spacing="2" fill="#F2E8D5">EMAIL</text>
   </g>
+  <polygon points="16,4 256,4 244,62 4,62" fill="none" stroke="url(#bEmAccent)" stroke-width="2.2"/>
 </svg>

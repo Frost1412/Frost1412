@@ -1,32 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 52" width="190" height="52" role="img" aria-label="Facebook - CallmeKimDinh">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 66" width="100%" role="img" aria-label="Facebook">
   <defs>
-    <linearGradient id="b4" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="190" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#b8860b"/>
-      <stop offset=".33" stop-color="#f5d061"/>
-      <stop offset=".66" stop-color="#dc2626"/>
-      <stop offset="1" stop-color="#fff3b0"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;380 0" dur="5.5s" repeatCount="indefinite"/>
+    <linearGradient id="bFbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19131C"/>
+      <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
-    <linearGradient id="s4" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff3b0" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#fff3b0" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#fff3b0" stop-opacity="0"/>
+    <linearGradient id="bFbAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C41E3A"/>
+      <stop offset="50%" stop-color="#2AA8A4"/>
+      <stop offset="100%" stop-color="#C41E3A"/>
     </linearGradient>
-    <clipPath id="c4"><rect x="1" y="1" width="188" height="50" rx="25"/></clipPath>
+    <linearGradient id="bFbSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bFbClip"><polygon points="16,4 256,4 244,62 4,62"/></clipPath>
   </defs>
-  <g>
-    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.15;1" dur=".55s" fill="freeze"/>
-    <rect x="1" y="1" width="188" height="50" rx="25" fill="#12080c" stroke="url(#b4)" stroke-width="1.8"/>
-    <g clip-path="url(#c4)">
-      <g transform="skewX(-20)">
-        <rect x="-80" y="0" width="60" height="52" fill="url(#s4)">
-          <animate attributeName="x" values="-80;230;230" keyTimes="0;.28;1" dur="5.5s" begin="2.2s" repeatCount="indefinite"/>
-        </rect>
-      </g>
+  <polygon points="18,8 258,8 246,65 6,65" fill="#8B1228"/>
+  <g clip-path="url(#bFbClip)">
+    <polygon points="16,4 256,4 244,62 4,62" fill="url(#bFbBg)"/>
+    <polygon points="16,4 62,4 50,62 4,62" fill="#F2E8D5"/>
+    <g transform="translate(31, 33)">
+      <path fill="#0D0A0E" d="M2 12V1.5h3.5L6-2.5H2V-5c0-1.15.32-1.93 1.97-1.93h2.1v-3.57A28 28 0 003-10.7C-.04-10.7-2.1-8.85-2.1-5.45v2.95h-3.4v4h3.4V12H2z"/>
     </g>
-    <g transform="translate(26 15) scale(.92)" fill="#f5d061">
-      <path d="M12 2a10 10 0 0 0-1.56 19.88v-7h-2.54v-2.9h2.54V9.77c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7A10 10 0 0 0 12 2Z"/>
+    <g transform="skewX(-22)">
+      <rect x="-80" y="0" width="60" height="66" fill="url(#bFbSheen)">
+        <animate attributeName="x" values="-80;320;-80" dur="5.6s" begin="2.4s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <text x="60" y="31.5" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="bold" letter-spacing=".8" fill="#f4ecd8">Facebook</text>
+    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.4" fill="#F2C14E">GUILD HALL</text>
+    <text x="150" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.6" fill="#F2E8D5">FACEBOOK</text>
   </g>
+  <polygon points="16,4 256,4 244,62 4,62" fill="none" stroke="url(#bFbAccent)" stroke-width="2.2"/>
 </svg>

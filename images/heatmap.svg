@@ -1,225 +1,258 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="Charta Contributionvm - Da Vinci Celestial Activity Graph">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 356" width="100%" role="img" aria-label="Royal Deadline Calendar and 12-Month Log-Scale Momentum">
   <defs>
-    <linearGradient id="cgBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060406"/>
-      <stop offset="50%" stop-color="#1d0811"/>
-      <stop offset="100%" stop-color="#070507"/>
+    <linearGradient id="hmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09070B"/>
+      <stop offset="48%" stop-color="#1A101B"/>
+      <stop offset="100%" stop-color="#0C171B"/>
     </linearGradient>
-    <radialGradient id="cgHalo" cx="55%" cy="46%" r="50%">
-      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.34">
-        <animate attributeName="stop-opacity" values="0.24;0.42;0.24" dur="5.2s" repeatCount="indefinite"/>
+    <radialGradient id="hmPeakGlow" cx="26%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#C41E3A" stop-opacity="0.34">
+        <animate attributeName="stop-opacity" values="0.22;0.48;0.22" dur="3.4s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#060406" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#09070B" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cgGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b6516"/>
-      <stop offset="35%" stop-color="#f5d061"/>
-      <stop offset="50%" stop-color="#fff8d6">
-        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.4s" repeatCount="indefinite"/>
+    <radialGradient id="hmTealGlow" cx="80%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#2AA8A4" stop-opacity="0.26">
+        <animate attributeName="stop-opacity" values="0.14;0.34;0.14" dur="4s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="72%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#7c5611"/>
+      <stop offset="100%" stop-color="#09070B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hmGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E14"/>
+      <stop offset="35%" stop-color="#FFF5C8">
+        <animate attributeName="offset" values="0.08;0.92;0.08" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="70%" stop-color="#2AA8A4"/>
+      <stop offset="100%" stop-color="#9A6E14"/>
     </linearGradient>
-    <linearGradient id="cgArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.46"/>
-      <stop offset="45%" stop-color="#b91c1c" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#1a080f" stop-opacity="0.04"/>
+    <linearGradient id="hmPeakBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4C4"/>
+      <stop offset="35%" stop-color="#F2C14E"/>
+      <stop offset="100%" stop-color="#C41E3A"/>
     </linearGradient>
-    <linearGradient id="cgPillar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#150a0d"/>
-      <stop offset="45%" stop-color="#462b14"/>
-      <stop offset="55%" stop-color="#d4af37" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#0f070a"/>
+    <linearGradient id="hmActiveBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7AF5F0"/>
+      <stop offset="100%" stop-color="#1D6F72"/>
     </linearGradient>
-    <linearGradient id="cgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5d061" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fff6c7" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    <linearGradient id="hmSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
     </linearGradient>
-    <filter id="cgGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <pattern id="hmDots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="3" cy="3" r="1.2" fill="#F2E8D5" opacity="0.12"/>
+    </pattern>
+    <filter id="hmGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="cgJewel" x="-70%" y="-70%" width="240%" height="240%">
-      <feGaussianBlur stdDeviation="3.2" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="cgClip"><rect width="1000" height="310" rx="14"/></clipPath>
+    <clipPath id="hmClip"><polygon points="16,0 1000,0 984,356 0,356"/></clipPath>
   </defs>
 
-  <g clip-path="url(#cgClip)">
-    <rect width="1000" height="310" fill="url(#cgBg)"/>
-    <rect width="1000" height="310" fill="url(#cgHalo)"/>
+  <g clip-path="url(#hmClip)">
+    <rect width="1000" height="356" fill="url(#hmBg)"/>
+    <rect width="1000" height="356" fill="url(#hmPeakGlow)"/>
+    <rect width="1000" height="356" fill="url(#hmTealGlow)"/>
+    <rect width="1000" height="356" fill="url(#hmDots)"/>
 
-    <!-- Rotating Metaphor Astrolabe Watermark -->
-    <g transform="translate(500, 152)" opacity="0.15">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="96s" repeatCount="indefinite"/>
-        <circle r="134" fill="none" stroke="#f5d061" stroke-width="1" stroke-dasharray="6 6"/>
-        <circle r="98" fill="none" stroke="#dc2626" stroke-width="0.9"/>
-        <polygon points="0,-128 110,64 -110,64" fill="none" stroke="#f5d061" stroke-width="0.8"/>
-      </g>
+    <!-- All-Out Attack Radial Burst Lines behind Calendar Peak -->
+    <g transform="translate(230, 185)" stroke="#F2C14E" stroke-width="1" opacity="0.09">
+      <line x1="-220" y1="0" x2="220" y2="0"/>
+      <line x1="0" y1="-200" x2="0" y2="200"/>
+      <line x1="-180" y1="-120" x2="180" y2="120"/>
+      <line x1="-180" y1="120" x2="180" y2="-120"/>
     </g>
 
-    <!-- Diagonal Golden Foil Sweep -->
+    <!-- Diagonal Crimson/Gold Slash Divider -->
+    <polygon points="462,0 478,0 442,356 426,356" fill="#C41E3A">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.2s" repeatCount="indefinite"/>
+    </polygon>
+    <line x1="484" y1="0" x2="448" y2="356" stroke="#F2C14E" stroke-width="1.6" stroke-dasharray="16 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="48" dur="2.4s" repeatCount="indefinite"/>
+    </line>
+    <circle r="4.5" fill="#FFF4C4" filter="url(#hmGlow)">
+      <animateMotion path="M 484 0 L 448 356" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Floating Magla Diamond Shards -->
+    <polygon points="0,-6 4,0 0,6 -4,0" fill="#F2C14E" opacity="0.75">
+      <animateMotion path="M 120 340 L 160 20" dur="6.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="6.2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-7 4,0 0,7 -4,0" fill="#2AA8A4" opacity="0.8">
+      <animateMotion path="M 880 340 L 820 18" dur="5.6s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="5.6s" begin="1.4s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Sweeping Sheen -->
     <g transform="skewX(-24)">
-      <rect x="-220" y="-10" width="160" height="330" fill="url(#cgSheen)">
-        <animate attributeName="x" values="-220;1280;-220" dur="9.8s" keyTimes="0;0.58;1" repeatCount="indefinite"/>
+      <rect x="-180" y="0" width="120" height="356" fill="url(#hmSheen)">
+        <animate attributeName="x" values="-180;1240;-180" dur="6.6s" keyTimes="0;0.48;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Side Baroque Cathedral Pilasters -->
-    <g opacity="0.72">
-      <rect x="24" y="48" width="22" height="214" fill="url(#cgPillar)" stroke="#9a7420" stroke-width="0.8"/>
-      <rect x="19" y="40" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
-      <rect x="19" y="261" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
-
-      <rect x="954" y="48" width="22" height="214" fill="url(#cgPillar)" stroke="#9a7420" stroke-width="0.8"/>
-      <rect x="949" y="40" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
-      <rect x="949" y="261" width="32" height="9" rx="2" fill="#2b1b12" stroke="#d4af37" stroke-width="0.9"/>
+    <!-- LEFT HEADER: ROYAL DEADLINE CALENDAR -->
+    <g transform="translate(46, 22)">
+      <polygon points="8,0 282,0 274,30 0,30" fill="#F2E8D5" stroke="#09070B" stroke-width="1.8"/>
+      <polygon points="8,0 22,0 14,30 0,30" fill="#C41E3A"/>
+      <text x="148" y="20" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2.2" fill="#09070B">
+        ROYAL CALENDAR · DEC 2026
+      </text>
     </g>
+    <text x="342" y="42" font-family="Consolas, monospace" font-size="10.5" font-weight="bold" fill="#2AA8A4">● PEAK MONTH</text>
 
-    <!-- Double Gilded Frame & Corner Filigree -->
-    <rect x="10" y="10" width="980" height="290" rx="10" fill="none" stroke="url(#cgGold)" stroke-width="2.4"/>
-    <rect x="17" y="17" width="966" height="276" rx="7" fill="none" stroke="#881337" stroke-width="1.2"/>
-    <g stroke="#f5d061" stroke-width="2" fill="none" filter="url(#cgGlow)">
-      <path d="M 17 50 L 17 17 L 50 17"/><circle cx="24" cy="24" r="2.6" fill="#f5d061"/>
-      <path d="M 950 17 L 983 17 L 983 50"/><circle cx="976" cy="24" r="2.6" fill="#f5d061"/>
-      <path d="M 17 260 L 17 293 L 50 293"/><circle cx="24" cy="286" r="2.6" fill="#f5d061"/>
-      <path d="M 950 293 L 983 293 L 983 260"/><circle cx="976" cy="286" r="2.6" fill="#f5d061"/>
-    </g>
-
-    <!-- Header Cornice -->
-    <line x1="70" y1="45" x2="282" y2="45" stroke="url(#cgGold)" stroke-width="1" opacity="0.8"/>
-    <line x1="718" y1="45" x2="930" y2="45" stroke="url(#cgGold)" stroke-width="1" opacity="0.8"/>
-    <text x="500" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="16.5" font-weight="bold" letter-spacing="3.5" fill="url(#cgGold)" filter="url(#cgGlow)">
-      ♐  SAGITTA CONTRIBVTIONVM  ♐
-    </text>
-    <text x="500" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-style="italic" letter-spacing="2.2" fill="#d8c398">
-      THE ARCHER'S CELESTIAL ACTIVITY GRAPH  ·  FROST1412
-    </text>
-
-    <!-- Faint Sagittarius Constellation in Quiet Left Sky -->
-    <g opacity="0.34" stroke="#d4af37" stroke-width="0.75" stroke-dasharray="3 4">
-      <line x1="158" y1="126" x2="205" y2="104"/>
-      <line x1="205" y1="104" x2="248" y2="132"/>
-      <line x1="248" y1="132" x2="222" y2="168"/>
-      <line x1="222" y1="168" x2="174" y2="158"/>
-      <line x1="174" y1="158" x2="158" y2="126"/>
-    </g>
-    <g fill="#f5d061" opacity="0.72" filter="url(#cgGlow)">
-      <circle cx="158" cy="126" r="1.9"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
-      <circle cx="205" cy="104" r="2.4"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/></circle>
-      <circle cx="248" cy="132" r="1.8"><animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.9s" repeatCount="indefinite"/></circle>
-      <circle cx="222" cy="168" r="2.1"><animate attributeName="opacity" values="0.85;0.3;0.85" dur="3.7s" repeatCount="indefinite"/></circle>
-      <circle cx="174" cy="158" r="1.8"><animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.5s" repeatCount="indefinite"/></circle>
-    </g>
-
-    <!-- Da Vinci Folio Grid -->
+    <!-- CALENDAR GRID -->
     <g>
-      <line x1="104" y1="206.0" x2="896" y2="206.0" stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.32"/>
-      <text x="90" y="210.0" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#c5a059">0</text>
-      <line x1="104" y1="149.0" x2="896" y2="149.0" stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.32"/>
-      <text x="90" y="153.0" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#c5a059">80</text>
-      <line x1="104" y1="92.0" x2="896" y2="92.0" stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.32"/>
-      <text x="90" y="96.0" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#c5a059">160</text>
-      <line x1="104.0" y1="92" x2="104.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="176.0" y1="92" x2="176.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="248.0" y1="92" x2="248.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="320.0" y1="92" x2="320.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="392.0" y1="92" x2="392.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="464.0" y1="92" x2="464.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="536.0" y1="92" x2="536.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="608.0" y1="92" x2="608.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="680.0" y1="92" x2="680.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="752.0" y1="92" x2="752.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="824.0" y1="92" x2="824.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="896.0" y1="92" x2="896.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
-      <line x1="104" y1="206" x2="896" y2="206" stroke="#d4af37" stroke-width="1.2" opacity="0.85"/>
+      <text x="75.0" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" letter-spacing="1.2" fill="#D4A024">MON</text>
+      <text x="131.0" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" letter-spacing="1.2" fill="#D4A024">TUE</text>
+      <text x="187.0" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" letter-spacing="1.2" fill="#D4A024">WED</text>
+      <text x="243.0" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" letter-spacing="1.2" fill="#D4A024">THU</text>
+      <text x="299.0" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" letter-spacing="1.2" fill="#D4A024">FRI</text>
+      <text x="355.0" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" letter-spacing="1.2" fill="#C41E3A">SAT</text>
+      <text x="411.0" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" letter-spacing="1.2" fill="#C41E3A">SUN</text>
+      <polygon points="110,104 156,104 152,138 106,138" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="115.0" y="117.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">01</text>
+      <polygon points="166,104 212,104 208,138 162,138" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="171.0" y="117.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">02</text>
+      <polygon points="222,104 268,104 264,138 218,138" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="227.0" y="117.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">03</text>
+      <polygon points="278,104 324,104 320,138 274,138" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="283.0" y="117.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">04</text>
+      <polygon points="334,104 380,104 376,138 330,138" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="339.0" y="117.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">05</text>
+      <polygon points="390,104 436,104 432,138 386,138" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="395.0" y="117.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">06</text>
+      <polygon points="54,144 100,144 96,178 50,178" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="59.0" y="157.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">07</text>
+      <polygon points="110,144 156,144 152,178 106,178" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="115.0" y="157.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">08</text>
+      <polygon points="166,144 212,144 208,178 162,178" fill="#153D40" stroke="#2AA8A4" stroke-width="1.5"></polygon>
+      <text x="171.0" y="157.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#F2E8D5">09</text>
+      <text x="206.0" y="172.0" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#7AF5F0">12</text>
+      <polygon points="222,144 268,144 264,178 218,178" fill="#4E1220" stroke="#F2C14E" stroke-width="1.6"></polygon>
+      <text x="227.0" y="157.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#FFF4C4">10</text>
+      <text x="262.0" y="172.0" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#F2C14E">20</text>
+      <polygon points="278,144 324,144 320,178 274,178" fill="#4E1220" stroke="#F2C14E" stroke-width="1.6"></polygon>
+      <text x="283.0" y="157.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#FFF4C4">11</text>
+      <text x="318.0" y="172.0" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#F2C14E">24</text>
+      <polygon points="334,144 380,144 376,178 330,178" fill="#8B1228" stroke="#FFF4C4" stroke-width="2.2">
+        <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="1.4s" repeatCount="indefinite"/></polygon>
+      <text x="339.0" y="157.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#FFF4C4">12</text>
+      <text x="374.0" y="172.0" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#F2C14E">70</text>
+      <circle cx="355.0" cy="161.0" r="18" fill="none" stroke="#F2C14E" stroke-width="1.6"><animate attributeName="r" values="14;32" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.85;0" dur="2s" repeatCount="indefinite"/></circle>
+      <polygon points="390,144 436,144 432,178 386,178" fill="#4E1220" stroke="#F2C14E" stroke-width="1.6"></polygon>
+      <text x="395.0" y="157.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#FFF4C4">13</text>
+      <text x="430.0" y="172.0" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#F2C14E">25</text>
+      <polygon points="54,184 100,184 96,218 50,218" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="59.0" y="197.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">14</text>
+      <polygon points="110,184 156,184 152,218 106,218" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="115.0" y="197.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">15</text>
+      <polygon points="166,184 212,184 208,218 162,218" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="171.0" y="197.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">16</text>
+      <polygon points="222,184 268,184 264,218 218,218" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="227.0" y="197.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">17</text>
+      <polygon points="278,184 324,184 320,218 274,218" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="283.0" y="197.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">18</text>
+      <polygon points="334,184 380,184 376,218 330,218" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="339.0" y="197.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">19</text>
+      <polygon points="390,184 436,184 432,218 386,218" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="395.0" y="197.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">20</text>
+      <polygon points="54,224 100,224 96,258 50,258" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="59.0" y="237.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">21</text>
+      <polygon points="110,224 156,224 152,258 106,258" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="115.0" y="237.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">22</text>
+      <polygon points="166,224 212,224 208,258 162,258" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="171.0" y="237.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">23</text>
+      <polygon points="222,224 268,224 264,258 218,258" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="227.0" y="237.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">24</text>
+      <polygon points="278,224 324,224 320,258 274,258" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="283.0" y="237.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">25</text>
+      <polygon points="334,224 380,224 376,258 330,258" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="339.0" y="237.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">26</text>
+      <polygon points="390,224 436,224 432,258 386,258" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="395.0" y="237.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">27</text>
+      <polygon points="54,264 100,264 96,298 50,298" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="59.0" y="277.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">28</text>
+      <polygon points="110,264 156,264 152,298 106,298" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="115.0" y="277.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">29</text>
+      <polygon points="166,264 212,264 208,298 162,298" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="171.0" y="277.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">30</text>
+      <polygon points="222,264 268,264 264,298 218,298" fill="#130F16" stroke="#2E2533" stroke-width="0.9"></polygon>
+      <text x="227.0" y="277.0" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#6F6475">31</text>
     </g>
 
-    <!-- Velvet Crimson to Imperial Gold Area Fill + Constellation + Archer Trajectory Arrow + Spline + Comet -->
-    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 201.7, 392.0 201.7 C 428.0 201.7, 428.0 201.7, 464.0 201.7 C 500.0 201.7, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 98.4, 896.0 98.4 L 896.0 206.0 L 104.0 206.0 Z" fill="url(#cgArea)"/>
-      <path d="M 392.0 201.7 L 464.0 201.7 L 896.0 98.4" fill="none" stroke="#fff3b0" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.48"/>
-      <line x1="392.0" y1="201.7" x2="881.3" y2="101.4" stroke="#f5d061" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.82" filter="url(#cgGlow)"/>
-      <polygon points="881.3,101.4 866.9,111.0 864.3,98.3" fill="#fff3b0" stroke="#f5d061" stroke-width="0.8" filter="url(#cgJewel)"/>
-      <circle r="3.6" fill="#fff8d6" filter="url(#cgJewel)">
-        <animateMotion path="M 392.0 201.7 L 881.3 101.4" dur="3.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.4s" repeatCount="indefinite"/>
-      </circle>
-    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 201.7, 392.0 201.7 C 428.0 201.7, 428.0 201.7, 464.0 201.7 C 500.0 201.7, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 98.4, 896.0 98.4" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
-    <circle r="4.8" fill="#fff8d6" filter="url(#cgJewel)">
-      <animateMotion path="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 201.7, 392.0 201.7 C 428.0 201.7, 428.0 201.7, 464.0 201.7 C 500.0 201.7, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 98.4, 896.0 98.4" dur="5.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.1;0.9;1" dur="5.8s" repeatCount="indefinite"/>
-    </circle>
+    <!-- RIGHT HEADER: 12-MONTH LOG-SCALE MOMENTUM -->
+    <g transform="translate(498, 22)">
+      <polygon points="8,0 328,0 320,30 0,30" fill="#C41E3A" stroke="#FFF4C4" stroke-width="1.4"/>
+      <text x="164" y="20" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2.4" fill="#FFF4C4">
+        12-MONTH MOMENTUM (LOG SCALE)
+      </text>
+    </g>
+    <text x="842" y="42" font-family="Consolas, monospace" font-size="10" fill="#F2C14E">ACTIVE: 9d</text>
 
-    <!-- Month Labels & Star Nodes -->
+    <!-- Baseline & Subtle Grid -->
+    <line x1="484" y1="136" x2="962" y2="136" stroke="#F2C14E" stroke-width="0.6" stroke-dasharray="4 6" opacity="0.24"/>
+    <line x1="484" y1="192" x2="962" y2="192" stroke="#2AA8A4" stroke-width="0.6" stroke-dasharray="4 6" opacity="0.24"/>
+    <line x1="484" y1="248" x2="962" y2="248" stroke="#F2C14E" stroke-width="1.6"/>
+
+    <!-- LOG-SCALE BARS -->
     <g>
-      <text x="104.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">JAN</text>
-      <text x="176.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">FEB</text>
-      <text x="248.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">MAR</text>
-      <text x="320.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">APR</text>
-      <text x="392.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#f5d061" font-weight="normal">MAY</text>
-      <text x="464.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#f5d061" font-weight="normal">JUN</text>
-      <text x="536.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">JUL</text>
-      <text x="608.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">AUG</text>
-      <text x="680.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">SEP</text>
-      <text x="752.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">OCT</text>
-      <text x="824.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#a58d63" font-weight="normal">NOV</text>
-      <text x="896.0" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="1.2" fill="#f5d061" font-weight="bold">DEC</text>
-      <circle cx="104.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <circle cx="176.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <circle cx="248.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <circle cx="320.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <g transform="translate(392.0, 201.7)">
-        <polygon points="0,-6.5 6.5,0 0,6.5 -6.5,0" fill="#dc2626" stroke="#f5d061" stroke-width="1.2" filter="url(#cgGlow)"/>
-        <text x="0" y="-12" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#f5d061">6</text>
-      </g>
-      <g transform="translate(464.0, 201.7)">
-        <polygon points="0,-6.5 6.5,0 0,6.5 -6.5,0" fill="#dc2626" stroke="#f5d061" stroke-width="1.2" filter="url(#cgGlow)"/>
-        <text x="0" y="-12" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#f5d061">6</text>
-      </g>
-      <circle cx="536.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <circle cx="608.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <circle cx="680.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <circle cx="752.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <circle cx="824.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <g transform="translate(896.0, 98.4)">
-        <g opacity="0.62">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
-          <circle r="22" fill="none" stroke="#f5d061" stroke-width="0.8" stroke-dasharray="4 4"/>
-          <line x1="0" y1="-28" x2="0" y2="28" stroke="#f5d061" stroke-width="1"/>
-          <line x1="-28" y1="0" x2="28" y2="0" stroke="#f5d061" stroke-width="1"/>
-          <line x1="-19" y1="-19" x2="19" y2="19" stroke="#dc2626" stroke-width="0.9"/>
-          <line x1="19" y1="-19" x2="-19" y2="19" stroke="#dc2626" stroke-width="0.9"/>
-        </g>
-        <circle r="16" fill="#dc2626" opacity="0.32">
-          <animate attributeName="r" values="12;26;12" dur="2.6s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.45;0.1;0.45" dur="2.6s" repeatCount="indefinite"/>
-        </circle>
-        <polygon points="0,-11.5 3.4,-3.4 11.5,0 3.4,3.4 0,11.5 -3.4,3.4 -11.5,0 -3.4,-3.4" fill="#fff8d6" stroke="#f5d061" stroke-width="1.1" filter="url(#cgJewel)"/>
-        <text x="0" y="-33" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" letter-spacing="2" fill="#f5d061">♐ ZENITH</text>
-        <text x="0" y="-18" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#fff3b0">151</text>
-      </g>
+      <polygon points="494,243 521,243 519,248 492,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="505.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">JAN</text>
+      <polygon points="533,243 560,243 558,248 531,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="544.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">FEB</text>
+      <polygon points="572,243 599,243 597,248 570,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="583.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">MAR</text>
+      <polygon points="611,243 638,243 636,248 609,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="622.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">APR</text>
+      <polygon points="652,204.6 679,204.6 675,248 648,248" fill="url(#hmActiveBar)" stroke="#2AA8A4" stroke-width="1.3">
+        <animate attributeName="opacity" values="0.78;1;0.78" dur="2.00s" repeatCount="indefinite"/>
+      </polygon>
+      <text x="665.5" y="197.6" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#7AF5F0">6</text>
+      <text x="661.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#F2E8D5">MAY</text>
+      <polygon points="691,204.6 718,204.6 714,248 687,248" fill="url(#hmActiveBar)" stroke="#2AA8A4" stroke-width="1.3">
+        <animate attributeName="opacity" values="0.78;1;0.78" dur="2.35s" repeatCount="indefinite"/>
+      </polygon>
+      <text x="704.5" y="197.6" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#7AF5F0">6</text>
+      <text x="700.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#F2E8D5">JUN</text>
+      <polygon points="728,243 755,243 753,248 726,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="739.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">JUL</text>
+      <polygon points="767,243 794,243 792,248 765,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="778.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">AUG</text>
+      <polygon points="806,243 833,243 831,248 804,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="817.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">SEP</text>
+      <polygon points="845,243 872,243 870,248 843,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="856.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">OCT</text>
+      <polygon points="884,243 911,243 909,248 882,248" fill="#231B29" stroke="#3B2E42" stroke-width="0.7"/>
+      <text x="895.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#75687C">NOV</text>
+      <polygon points="925,136.0 952,136.0 948,248 921,248" fill="url(#hmPeakBar)" stroke="#FFF4C4" stroke-width="1.3">
+        <animate attributeName="opacity" values="0.78;1;0.78" dur="3.05s" repeatCount="indefinite"/>
+      </polygon>
+      <text x="938.5" y="129.0" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#F2C14E">151</text>
+      <polygon points="938.5,104.0 944.5,114.0 938.5,111.0 932.5,114.0" fill="#F2C14E" filter="url(#hmGlow)"/>
+      <text x="934.5" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#F2C14E">DEC</text>
     </g>
 
-    <!-- Bottom Imperial Summary Plaque -->
-    <rect x="66" y="242" width="868" height="40" rx="8" fill="#180a10" stroke="#9a7420" stroke-width="1"/>
-    <line x1="292" y1="251" x2="292" y2="273" stroke="#7f1d1d" stroke-width="1"/>
-    <line x1="504" y1="251" x2="504" y2="273" stroke="#7f1d1d" stroke-width="1"/>
-    <line x1="712" y1="251" x2="712" y2="273" stroke="#7f1d1d" stroke-width="1"/>
+    <!-- BOTTOM HUD SUMMARY STRIP WITH TARGET BRACKETS -->
+    <g transform="translate(486, 286)">
+      <polygon points="6,0 478,0 470,46 -2,46" fill="#130E16" stroke="#F2C14E" stroke-width="1.3"/>
+      <!-- Corner HUD Brackets -->
+      <polyline points="4,10 4,3 14,3" fill="none" stroke="#2AA8A4" stroke-width="1.6"/>
+      <polyline points="462,43 470,43 470,34" fill="none" stroke="#C41E3A" stroke-width="1.6"/>
+      <line x1="158" y1="8" x2="158" y2="38" stroke="#C41E3A" stroke-width="1.2"/>
+      <line x1="316" y1="8" x2="316" y2="38" stroke="#2AA8A4" stroke-width="1.2"/>
+      <text x="79" y="20" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#DFCFAF">TOTAL YEAR</text>
+      <text x="79" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#F2C14E">163</text>
+      <text x="237" y="20" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#DFCFAF">PEAK MONTH</text>
+      <text x="237" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFF4C4">DEC · 151</text>
+      <text x="394" y="20" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#DFCFAF">BEST DAY</text>
+      <text x="394" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="15.5" font-weight="bold" fill="#FF3B5C">70 (12-12)</text>
+    </g>
 
-    <text x="179" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      <tspan font-weight="bold" fill="#f5d061">163</tspan> Total Contributions
-    </text>
-    <text x="398" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      <tspan font-weight="bold" fill="#f5d061">9</tspan> Active Days
-    </text>
-    <text x="608" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      Peak Month: <tspan font-weight="bold" fill="#fff3b0">DEC</tspan> (151)
-    </text>
-    <text x="822" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      Peak Day: <tspan font-weight="bold" fill="#fff3b0">70</tspan> <tspan font-size="11.5" fill="#d8c398">(2026-12-12)</tspan>
-    </text>
+    <!-- Laser Border Tracer Chasing Perimeter -->
+    <polygon points="22,6 992,6 978,350 8,350" fill="none" stroke="url(#hmGold)" stroke-width="1.6" opacity="0.55"/>
+    <polygon points="22,6 992,6 978,350 8,350" fill="none" stroke="#FFF4C4" stroke-width="2.6" stroke-dasharray="140 2480">
+      <animate attributeName="stroke-dashoffset" from="0" to="-2620" dur="5.2s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 </svg>
