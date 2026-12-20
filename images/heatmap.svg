@@ -120,9 +120,9 @@
       <line x1="104" y1="206.0" x2="896" y2="206.0" stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.32"/>
       <text x="90" y="210.0" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#c5a059">0</text>
       <line x1="104" y1="149.0" x2="896" y2="149.0" stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.32"/>
-      <text x="90" y="153.0" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#c5a059">95</text>
+      <text x="90" y="153.0" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#c5a059">100</text>
       <line x1="104" y1="92.0" x2="896" y2="92.0" stroke="#d4af37" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.32"/>
-      <text x="90" y="96.0" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#c5a059">190</text>
+      <text x="90" y="96.0" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#c5a059">200</text>
       <line x1="104.0" y1="92" x2="104.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
       <line x1="176.0" y1="92" x2="176.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
       <line x1="248.0" y1="92" x2="248.0" y2="206" stroke="#7f1d1d" stroke-width="0.6" opacity="0.35"/>
@@ -139,17 +139,17 @@
     </g>
 
     <!-- Velvet Crimson to Imperial Gold Area Fill + Constellation + Archer Trajectory Arrow + Spline + Comet -->
-    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 202.4, 392.0 202.4 C 428.0 202.4, 428.0 202.4, 464.0 202.4 C 500.0 202.4, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 92.0, 896.0 92.0 L 896.0 206.0 L 104.0 206.0 Z" fill="url(#cgArea)"/>
-      <path d="M 392.0 202.4 L 464.0 202.4 L 896.0 92.0" fill="none" stroke="#fff3b0" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.48"/>
-      <line x1="392.0" y1="202.4" x2="881.3" y2="95.2" stroke="#f5d061" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.82" filter="url(#cgGlow)"/>
-      <polygon points="881.3,95.2 867.1,105.0 864.3,92.3" fill="#fff3b0" stroke="#f5d061" stroke-width="0.8" filter="url(#cgJewel)"/>
+    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 202.6, 392.0 202.6 C 428.0 202.6, 428.0 202.6, 464.0 202.6 C 500.0 202.6, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 96.6, 896.0 96.6 L 896.0 206.0 L 104.0 206.0 Z" fill="url(#cgArea)"/>
+      <path d="M 392.0 202.6 L 464.0 202.6 L 896.0 96.6" fill="none" stroke="#fff3b0" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.48"/>
+      <line x1="392.0" y1="202.6" x2="881.3" y2="99.6" stroke="#f5d061" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.82" filter="url(#cgGlow)"/>
+      <polygon points="881.3,99.6 867.0,109.3 864.3,96.6" fill="#fff3b0" stroke="#f5d061" stroke-width="0.8" filter="url(#cgJewel)"/>
       <circle r="3.6" fill="#fff8d6" filter="url(#cgJewel)">
-        <animateMotion path="M 392.0 202.4 L 881.3 95.2" dur="3.4s" repeatCount="indefinite"/>
+        <animateMotion path="M 392.0 202.6 L 881.3 99.6" dur="3.4s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.4s" repeatCount="indefinite"/>
       </circle>
-    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 202.4, 392.0 202.4 C 428.0 202.4, 428.0 202.4, 464.0 202.4 C 500.0 202.4, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 92.0, 896.0 92.0" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
+    <path d="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 202.6, 392.0 202.6 C 428.0 202.6, 428.0 202.6, 464.0 202.6 C 500.0 202.6, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 96.6, 896.0 96.6" fill="none" stroke="url(#cgGold)" stroke-width="3" stroke-linecap="round" filter="url(#cgGlow)"/>
     <circle r="4.8" fill="#fff8d6" filter="url(#cgJewel)">
-      <animateMotion path="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 202.4, 392.0 202.4 C 428.0 202.4, 428.0 202.4, 464.0 202.4 C 500.0 202.4, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 92.0, 896.0 92.0" dur="5.8s" repeatCount="indefinite"/>
+      <animateMotion path="M 104.0 206.0 C 140.0 206.0, 140.0 206.0, 176.0 206.0 C 212.0 206.0, 212.0 206.0, 248.0 206.0 C 284.0 206.0, 284.0 206.0, 320.0 206.0 C 356.0 206.0, 356.0 202.6, 392.0 202.6 C 428.0 202.6, 428.0 202.6, 464.0 202.6 C 500.0 202.6, 500.0 206.0, 536.0 206.0 C 572.0 206.0, 572.0 206.0, 608.0 206.0 C 644.0 206.0, 644.0 206.0, 680.0 206.0 C 716.0 206.0, 716.0 206.0, 752.0 206.0 C 788.0 206.0, 788.0 206.0, 824.0 206.0 C 860.0 206.0, 860.0 96.6, 896.0 96.6" dur="5.8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.2;1;1;0.3" keyTimes="0;0.1;0.9;1" dur="5.8s" repeatCount="indefinite"/>
     </circle>
 
@@ -171,11 +171,11 @@
       <circle cx="176.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
       <circle cx="248.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
       <circle cx="320.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <g transform="translate(392.0, 202.4)">
+      <g transform="translate(392.0, 202.6)">
         <polygon points="0,-6.5 6.5,0 0,6.5 -6.5,0" fill="#dc2626" stroke="#f5d061" stroke-width="1.2" filter="url(#cgGlow)"/>
         <text x="0" y="-12" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#f5d061">6</text>
       </g>
-      <g transform="translate(464.0, 202.4)">
+      <g transform="translate(464.0, 202.6)">
         <polygon points="0,-6.5 6.5,0 0,6.5 -6.5,0" fill="#dc2626" stroke="#f5d061" stroke-width="1.2" filter="url(#cgGlow)"/>
         <text x="0" y="-12" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#f5d061">6</text>
       </g>
@@ -184,7 +184,7 @@
       <circle cx="680.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
       <circle cx="752.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
       <circle cx="824.0" cy="206.0" r="2.2" fill="#6b4a16" stroke="#b8860b" stroke-width="0.6" opacity="0.65"/>
-      <g transform="translate(896.0, 92.0)">
+      <g transform="translate(896.0, 96.6)">
         <g opacity="0.62">
           <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
           <circle r="22" fill="none" stroke="#f5d061" stroke-width="0.8" stroke-dasharray="4 4"/>
@@ -199,7 +199,7 @@
         </circle>
         <polygon points="0,-11.5 3.4,-3.4 11.5,0 3.4,3.4 0,11.5 -3.4,3.4 -11.5,0 -3.4,-3.4" fill="#fff8d6" stroke="#f5d061" stroke-width="1.1" filter="url(#cgJewel)"/>
         <text x="0" y="-33" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" letter-spacing="2" fill="#f5d061">♐ ZENITH</text>
-        <text x="0" y="-18" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#fff3b0">190</text>
+        <text x="0" y="-18" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#fff3b0">192</text>
       </g>
     </g>
 
@@ -210,13 +210,13 @@
     <line x1="712" y1="251" x2="712" y2="273" stroke="#7f1d1d" stroke-width="1"/>
 
     <text x="179" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      <tspan font-weight="bold" fill="#f5d061">202</tspan> Total Contributions
+      <tspan font-weight="bold" fill="#f5d061">204</tspan> Total Contributions
     </text>
     <text x="398" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      <tspan font-weight="bold" fill="#f5d061">14</tspan> Active Days
+      <tspan font-weight="bold" fill="#f5d061">15</tspan> Active Days
     </text>
     <text x="608" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
-      Peak Month: <tspan font-weight="bold" fill="#fff3b0">DEC</tspan> (190)
+      Peak Month: <tspan font-weight="bold" fill="#fff3b0">DEC</tspan> (192)
     </text>
     <text x="822" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#f4ecd8">
       Peak Day: <tspan font-weight="bold" fill="#fff3b0">70</tspan> <tspan font-size="11.5" fill="#d8c398">(2026-12-12)</tspan>
