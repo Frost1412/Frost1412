@@ -55,7 +55,7 @@
       <line x1="0" y1="54" x2="342" y2="54" stroke="#86D0CB" stroke-width="0.8" opacity="0.35"/>
 
       <text x="0" y="84" fill="#EFE4CA">Contributions (year)</text>
-      <text x="342" y="84" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#FF6D5A">212</text>
+      <text x="342" y="84" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#FF6D5A">219</text>
       <line x1="0" y1="96" x2="342" y2="96" stroke="#CE392F" stroke-width="0.8" opacity="0.45"/>
 
       <text x="0" y="126" fill="#EFE4CA">Followers</text>
@@ -73,24 +73,28 @@
 
     <g transform="translate(544, 90)" font-family="Consolas, monospace" font-size="14.5" font-weight="bold">
       <text x="0" y="14" fill="#101D2A">JavaScript</text>
-      <text x="392" y="14" text-anchor="end" fill="#8C191D">65.4%</text>
+      <text x="392" y="14" text-anchor="end" fill="#8C191D">65.3%</text>
       <polygon points="4,22 396,22 390,34 -2,34" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>
-      <polygon class="language-bar" points="4,22 260,22 254,34 -2,34" fill="#CE392F">
+      <polygon class="language-bar" points="4,22 259,22 253,34 -2,34" fill="#CE392F">
+        
       </polygon>
-      <text x="0" y="52" fill="#101D2A">HTML</text>
-      <text x="392" y="52" text-anchor="end" fill="#8C191D">9.7%</text>
+      <text x="0" y="52" fill="#101D2A">CSS</text>
+      <text x="392" y="52" text-anchor="end" fill="#8C191D">9.8%</text>
       <polygon points="4,60 396,60 390,72 -2,72" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>
       <polygon class="language-bar" points="4,60 42,60 36,72 -2,72" fill="#216770">
+        
       </polygon>
-      <text x="0" y="90" fill="#101D2A">CSS</text>
+      <text x="0" y="90" fill="#101D2A">HTML</text>
       <text x="392" y="90" text-anchor="end" fill="#8C191D">9.7%</text>
       <polygon points="4,98 396,98 390,110 -2,110" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>
-      <polygon class="language-bar" points="4,98 41,98 35,110 -2,110" fill="#B45B4D">
+      <polygon class="language-bar" points="4,98 42,98 36,110 -2,110" fill="#B45B4D">
+        
       </polygon>
       <text x="0" y="128" fill="#101D2A">Python</text>
       <text x="392" y="128" text-anchor="end" fill="#8C191D">8.4%</text>
       <polygon points="4,136 396,136 390,148 -2,148" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>
       <polygon class="language-bar" points="4,136 37,136 31,148 -2,148" fill="#101D2A">
+        
       </polygon>
     </g>
 
