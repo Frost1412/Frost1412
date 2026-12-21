@@ -7,6 +7,10 @@
       @keyframes banner-stroke { from { transform: scaleX(.05); opacity: .3; } to { transform: scaleX(1); opacity: 1; } }
       @keyframes banner-title { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
       @keyframes banner-caption { from { opacity: .2; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+      .engraving { stroke-dasharray: 48 640; animation: engraving 4.8s linear 0.46s infinite; }
+      .edge-mark { animation: edge-mark 4.4s ease-in-out 0.37s infinite; }
+      @keyframes engraving { 0% { stroke-dashoffset: 80; opacity: 0; } 18%,60% { opacity: .65; } 85%,100% { stroke-dashoffset: -620; opacity: 0; } }
+      @keyframes edge-mark { 0%,100% { opacity: .62; } 46% { opacity: 1; } }
     }
   </style>
   <defs>
@@ -21,5 +25,6 @@
   <path d="M0 31L627 18L617 75L0 90Z" fill="#101d2a"/>
   <text class="banner-title" x="40" y="75" transform="rotate(-2 40 75)" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="62" letter-spacing="-2" fill="#fbf0d9">Journal</text>
   <text class="banner-caption" x="951" y="62" text-anchor="end" font-family="Consolas, monospace" font-weight="bold" font-size="24" fill="#e8e9dc">LECCE / ITALY</text>
-  <path d="M975 25L989 24L977 76L963 86Z" fill="#ed4939"/>
+  <path class="engraving" d="M0 98L613 66" fill="none" stroke="#fbf0d9" stroke-width="2.5" opacity="0"/>
+  <path class="edge-mark" d="M975 25L989 24L977 76L963 86Z" fill="#ed4939"/>
 </svg>

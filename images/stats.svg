@@ -3,6 +3,8 @@
     @media (prefers-reduced-motion: no-preference) {
       .language-bar { transform-box: fill-box; transform-origin: left center; animation: bar-fill 1.25s cubic-bezier(.16,.72,.24,1) 240ms both; }
       @keyframes bar-fill { from { transform: scaleX(.04); } to { transform: scaleX(1); } }
+      .ledger-mark { animation: ledger-glow 4.2s ease-in-out infinite; }
+      @keyframes ledger-glow { 0%,100% { opacity: .23; } 50% { opacity: .78; } }
     }
   </style>
   <defs>
@@ -28,6 +30,7 @@
     <polygon points="502,0 1000,0 1000,280 468,280" fill="url(#lgCross)"/>
     <!-- Torn Carmine Seam -->
     <polygon points="498,0 516,0 500,66 510,140 486,214 494,280 474,280 466,214 490,140 480,66" fill="#CE392F"/>
+    <path class="ledger-mark" d="M504 0L494 49M487 235L480 279" stroke="#fbe8ca" stroke-width="2" opacity=".45"/>
 
     <!-- LEFT: ROYAL ELECTION RANKING -->
     <g transform="translate(36, 22)">

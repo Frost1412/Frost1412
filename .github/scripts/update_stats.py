@@ -132,6 +132,8 @@ def render_stats_svg(
     @media (prefers-reduced-motion: no-preference) {{
       .language-bar {{ transform-box: fill-box; transform-origin: left center; animation: bar-fill 1.25s cubic-bezier(.16,.72,.24,1) 240ms both; }}
       @keyframes bar-fill {{ from {{ transform: scaleX(.04); }} to {{ transform: scaleX(1); }} }}
+      .ledger-mark {{ animation: ledger-glow 4.2s ease-in-out infinite; }}
+      @keyframes ledger-glow {{ 0%,100% {{ opacity: .23; }} 50% {{ opacity: .78; }} }}
     }}
   </style>
   <defs>
@@ -157,6 +159,7 @@ def render_stats_svg(
     <polygon points="502,0 1000,0 1000,280 468,280" fill="url(#lgCross)"/>
     <!-- Torn Carmine Seam -->
     <polygon points="498,0 516,0 500,66 510,140 486,214 494,280 474,280 466,214 490,140 480,66" fill="#CE392F"/>
+    <path class="ledger-mark" d="M504 0L494 49M487 235L480 279" stroke="#fbe8ca" stroke-width="2" opacity=".45"/>
 
     <!-- LEFT: ROYAL ELECTION RANKING -->
     <g transform="translate(36, 22)">
@@ -429,6 +432,8 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
       .monthly-bars polygon:nth-child(3n + 2) {{ animation-delay: 390ms; }}
       .monthly-bars polygon:nth-child(3n) {{ animation-delay: 490ms; }}
       @keyframes activity-rise {{ from {{ transform: scaleY(.07); }} to {{ transform: scaleY(1); }} }}
+      .calendar-mark {{ animation: calendar-glow 4.2s ease-in-out infinite; }}
+      @keyframes calendar-glow {{ 0%,100% {{ opacity: .23; }} 50% {{ opacity: .78; }} }}
     }}
   </style>
   <defs>
@@ -492,6 +497,7 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
     <line x1="490" y1="192" x2="964" y2="192" stroke="#7FCBD1" stroke-width="0.6" stroke-dasharray="4 6" opacity="0.28"/>
     <line x1="490" y1="{bar_bottom}" x2="964" y2="{bar_bottom}" stroke="#86D0CB" stroke-width="1.8"/>
 
+    <path class="calendar-mark" d="M494 136H963M494 192H963" fill="none" stroke="#8ed8d6" stroke-width="1" stroke-dasharray="10 9" opacity=".26"/>
     <!-- LOG-SCALE BARS -->
     <g class="monthly-bars">
 {bars_block}

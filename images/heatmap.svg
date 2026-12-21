@@ -5,6 +5,8 @@
       .monthly-bars polygon:nth-child(3n + 2) { animation-delay: 390ms; }
       .monthly-bars polygon:nth-child(3n) { animation-delay: 490ms; }
       @keyframes activity-rise { from { transform: scaleY(.07); } to { transform: scaleY(1); } }
+      .calendar-mark { animation: calendar-glow 4.2s ease-in-out infinite; }
+      @keyframes calendar-glow { 0%,100% { opacity: .23; } 50% { opacity: .78; } }
     }
   </style>
   <defs>
@@ -148,6 +150,7 @@
     <line x1="490" y1="192" x2="964" y2="192" stroke="#7FCBD1" stroke-width="0.6" stroke-dasharray="4 6" opacity="0.28"/>
     <line x1="490" y1="248" x2="964" y2="248" stroke="#86D0CB" stroke-width="1.8"/>
 
+    <path class="calendar-mark" d="M494 136H963M494 192H963" fill="none" stroke="#8ed8d6" stroke-width="1" stroke-dasharray="10 9" opacity=".26"/>
     <!-- LOG-SCALE BARS -->
     <g class="monthly-bars">
       <polygon points="500,243 526,243 524,248 498,248" fill="#213645" stroke="#374E60" stroke-width="0.7"/>

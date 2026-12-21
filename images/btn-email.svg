@@ -2,9 +2,9 @@
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .button { animation: settle 480ms cubic-bezier(.15,.72,.24,1) 610ms both; }
-      .glint { animation: glint 540ms ease-out 990ms both; }
+      .glint { animation: glint 5.6s ease-out 0.00s infinite; }
       @keyframes settle { from { opacity: .4; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-      @keyframes glint { 0%,100% { opacity: 0; } 45% { opacity: .7; } }
+      @keyframes glint { 0%,100% { opacity: 0; } 13%,55% { opacity: 0; } 34% { opacity: .52; } }
     }
   </style>
   <g class="button">

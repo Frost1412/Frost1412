@@ -2,11 +2,11 @@
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .tab { animation: tab-in 620ms cubic-bezier(.2,.8,.25,1) 180ms both; }
-      .cursor { animation: cursor-nudge 720ms ease-in-out 930ms 3; }
-      .cut-light { animation: tab-light 780ms ease-out 500ms both; }
+      .cursor { animation: cursor-nudge 3.7s ease-in-out 0.8s infinite; }
+      .cut-light { animation: tab-light 4.5s ease-out 1.10s infinite; }
       @keyframes tab-in { 0% { opacity: .12; transform: translate(-15px, 14px); } 73% { opacity: 1; transform: translate(4px, -1px); } 100% { transform: none; } }
       @keyframes cursor-nudge { 0%,100% { transform: none; } 50% { transform: translateX(5px); } }
-      @keyframes tab-light { 0%,100% { opacity: 0; transform: translateX(-8px); } 42% { opacity: .44; transform: translateX(6px); } }
+      @keyframes tab-light { 0%,100% { opacity: 0; transform: translateX(-8px); } 22%,68% { opacity: 0; } 40% { opacity: .44; transform: translateX(6px); } }
     }
   </style>
   <g class="tab">
