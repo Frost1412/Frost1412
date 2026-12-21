@@ -58,7 +58,7 @@
       <line x1="0" y1="48" x2="392" y2="48" stroke="#F2C14E" stroke-width="0.7" opacity="0.28"/>
 
       <text x="0" y="76" fill="#DFCFAF">Contributions (Year)</text>
-      <text x="392" y="76" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#2AA8A4">208</text>
+      <text x="392" y="76" text-anchor="end" font-family="Consolas, monospace" font-size="20" fill="#2AA8A4">210</text>
       <line x1="0" y1="86" x2="392" y2="86" stroke="#2AA8A4" stroke-width="0.7" opacity="0.28"/>
 
       <text x="0" y="114" fill="#DFCFAF">Guild Allies (Followers)</text>

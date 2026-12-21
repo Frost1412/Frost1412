@@ -27,7 +27,7 @@
     <polygon points="676,0 686,0 658,184 648,184" fill="#2AA8A4" opacity="0.85"/>
 
     <!-- Left Stat -->
-    <text x="172" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#F2C14E" filter="url(#skGlow)">208</text>
+    <text x="172" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#F2C14E" filter="url(#skGlow)">210</text>
     <polygon points="56,98 288,98 280,124 48,124" fill="#F2E8D5"/>
     <text x="168" y="116" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">TOTAL CONTRIBUTIONS</text>
     <text x="168" y="148" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#DFCFAF">LAST 365 DAYS</text>
