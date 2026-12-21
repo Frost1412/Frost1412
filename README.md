@@ -26,7 +26,7 @@
 
 > *Per aspera ad astra.* From FIT HANU to the baroque stone of Lecce.
 
-I’m **Kaiser Kim**, a master’s student at the **University of Salento**. I build study tools, experiment with speech emotion recognition, and design pixel-art simulations for the web.
+I’m **Kaiser Kim**, a master’s student at the **University of Salento**. I build study tools, experiment with speech emotion recognition, and design things from models, games, to even a whole project.
 
 <a name="quests"></a>
 
