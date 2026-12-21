@@ -13,6 +13,8 @@
       @keyframes edge-mark { 0%,100% { opacity: .62; } 46% { opacity: 1; } }
       .ink-flecks { animation: ink-flecks 3.8s ease-in-out infinite alternate; }
       @keyframes ink-flecks { from { opacity: .14; transform: translateX(30px); } to { opacity: .64; transform: translateX(-36px); } }
+      .calendar-title-brush { animation: calendar-title-brush 2.8s ease-in-out infinite alternate; }
+      @keyframes calendar-title-brush { from { opacity: .3; transform: translateX(-60px); } to { opacity: .8; transform: translateX(70px); } }
     }
   </style>
   <defs>
@@ -25,6 +27,7 @@
   <path class="banner-stroke" d="M0 81L568 52L526 63L609 59L549 73L0 102Z" fill="#80d2cf"/>
   <path d="M10 15L601 6L388 11L0 24Z" fill="#80d2cf"/>
   <path d="M0 31L627 18L617 75L0 90Z" fill="#101d2a"/>
+  <path class="calendar-title-brush" d="M139 82L775 53L754 59L789 56L712 67L124 94Z" fill="#39868c" opacity=".62"/>
   <text class="banner-title" x="40" y="75" transform="rotate(-2 40 75)" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="62" letter-spacing="-2" fill="#fbf0d9">Calendar</text>
   <path class="ink-flecks" fill="#86d0cb" opacity=".34" d="M673 20L765 14L748 19L684 24ZM646 79L718 70L701 77L638 85ZM871 81L962 73L946 81L857 89Z"/>
   <text class="banner-caption" x="951" y="62" text-anchor="end" font-family="Consolas, monospace" font-weight="bold" font-size="24" fill="#e8e9dc">GITHUB ACTIVITY</text>

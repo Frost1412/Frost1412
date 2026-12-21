@@ -147,6 +147,8 @@ def render_stats_svg(
       }}
       @keyframes ledger-turn {{ to {{ transform: rotate(360deg); }} }}
       @keyframes language-current {{ to {{ stroke-dashoffset: -134; }} }}
+      .ledger-ink {{ animation: ledger-ink 2.8s ease-in-out infinite alternate; }}
+      @keyframes ledger-ink {{ from {{ transform: translate(-100px, 42px); opacity: .44; }} to {{ transform: translate(95px, -38px); opacity: .83; }} }}
     }}
   </style>
   <defs>
@@ -162,6 +164,7 @@ def render_stats_svg(
     <pattern id="lgCross" width="9" height="9" patternUnits="userSpaceOnUse">
       <path d="M 0 9 L 9 0" stroke="#101D2A" stroke-width="0.6" opacity="0.11"/>
     </pattern>
+    <clipPath id="lgInkClip"><path d="M0 0H502L468 280H0Z"/></clipPath>
     <clipPath id="lgClip"><polygon points="14,0 1000,0 986,280 0,280"/></clipPath>
   </defs>
 
@@ -170,6 +173,9 @@ def render_stats_svg(
     <rect width="1000" height="280" fill="url(#lgInk)"/>
     <polygon points="502,0 1000,0 1000,280 468,280" fill="url(#lgParch)"/>
     <polygon points="502,0 1000,0 1000,280 468,280" fill="url(#lgCross)"/>
+    <g clip-path="url(#lgInkClip)">
+      <path class="ledger-ink" d="M-104 203L468 39L441 54L465 49L421 78L-106 234ZM-92 255L474 96L446 112L490 104L428 132L-92 278Z" fill="#225361" opacity=".66"/>
+    </g>
     <!-- Torn Carmine Seam -->
     <polygon points="498,0 516,0 500,66 510,140 486,214 494,280 474,280 466,214 490,140 480,66" fill="#CE392F"/>
     <path class="ledger-mark" d="M504 0L494 49M487 235L480 279" stroke="#fbe8ca" stroke-width="2" opacity=".45"/>
@@ -233,100 +239,99 @@ def render_stats_svg(
 
 
 def render_streak_svg(contributions: int, current_streak: int, longest_streak: int) -> str:
-    """Render images/streak.svg as Metaphor's iconic tilted Date Scroll + Wax Streak Seal."""
+    """Render the contribution streak and campaign date."""
     now = datetime.now(timezone.utc)
     month_abbr = now.strftime("%b").upper()
     day_num = now.strftime("%d")
     dow_abbr = now.strftime("%a").upper()
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 192" width="100%" role="img" aria-label="Royal Date Scroll and Streak Chronicle">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="Contribution streak, campaign date and contribution totals">
   <style>
     @media (prefers-reduced-motion: no-preference) {{
-      .streak-ring {{ animation: streak-orbit 12s linear infinite; }}
-      @keyframes streak-orbit {{ to {{ transform: rotate(360deg); }} }}
-      .date-card {{ animation: date-in .9s cubic-bezier(.15,.82,.22,1) both, date-drift 3.8s ease-in-out .9s infinite; }}
-      .date-light {{ animation: date-light 2.9s linear infinite; stroke-dasharray: 70 245; }}
-      .streak-comet {{ animation: comet-orbit 3.2s linear infinite; }}
-      .turn-diamonds polygon {{ animation: turn-chain 2.4s ease-in-out infinite; }}
-      .turn-diamonds polygon:nth-child(2) {{ animation-delay: .24s; }}
-      .turn-diamonds polygon:nth-child(3) {{ animation-delay: .48s; }}
-      .turn-diamonds polygon:nth-child(4) {{ animation-delay: .72s; }}
-      .streak-rail {{ stroke-dasharray: 28 150; animation: streak-rail 3s linear infinite; }}
-      @keyframes date-in {{ from {{ opacity: .2; transform: translate(-45px,-12px); }} to {{ opacity: 1; transform: none; }} }}
-      @keyframes date-drift {{ 0%,100% {{ transform: none; }} 50% {{ transform: translateY(-5px) rotate(1deg); }} }}
-      @keyframes date-light {{ to {{ stroke-dashoffset: -315; }} }}
-      @keyframes comet-orbit {{ to {{ transform: rotate(-360deg); }} }}
-      @keyframes turn-chain {{ 0%,28%,100% {{ opacity: .45; }} 14% {{ opacity: 1; transform: translateY(-4px); }} }}
-      @keyframes streak-rail {{ to {{ stroke-dashoffset: -178; }} }}
+      .campaign-red {{ animation: unfurl 860ms cubic-bezier(.15,.83,.2,1) both; }}
+      .date-card {{ animation: enter-left 750ms cubic-bezier(.15,.83,.2,1) 100ms both; }}
+      .score {{ animation: enter-score 920ms cubic-bezier(.12,.8,.2,1) 220ms both; }}
+      .campaign-ring {{ transform-origin: 474px 130px; animation: turn 6s linear infinite; }}
+      .campaign-ring-inner {{ transform-origin: 474px 130px; animation: turn 4.5s linear infinite reverse; }}
+      .ink-bands {{ animation: drift 3.2s ease-in-out infinite alternate; }}
+      .campaign-glint {{ animation: glint 3s linear infinite; }}
+      .pips path {{ animation: signal 2.4s ease-in-out infinite; }}
+      .pips path:nth-child(2) {{ animation-delay: .2s; }}
+      .pips path:nth-child(3) {{ animation-delay: .4s; }}
+      .pips path:nth-child(4) {{ animation-delay: .6s; }}
+      @keyframes unfurl {{ from {{ transform: translateX(-235px); opacity: .25; }} to {{ transform: none; opacity: 1; }} }}
+      @keyframes enter-left {{ from {{ transform: translateX(-36px); opacity: 0; }} to {{ transform: none; opacity: 1; }} }}
+      @keyframes enter-score {{ from {{ transform: translateY(28px); opacity: .1; }} to {{ transform: none; opacity: 1; }} }}
+      @keyframes turn {{ to {{ transform: rotate(360deg); }} }}
+      @keyframes drift {{ from {{ transform: translate(-29px, 11px); opacity: .47; }} to {{ transform: translate(26px, -10px); opacity: .85; }} }}
+      @keyframes glint {{ from {{ transform: translateX(-360px); }} to {{ transform: translateX(420px); }} }}
+      @keyframes signal {{ 0%,35%,100% {{ opacity: .45; transform: none; }} 16% {{ opacity: 1; transform: translateY(-4px); }} }}
     }}
   </style>
   <defs>
-    <linearGradient id="skBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#101D2A"/><stop offset="50%" stop-color="#172C3C"/><stop offset="100%" stop-color="#0B1722"/>
+    <clipPath id="campaign-plate"><path d="M17 0H1000L986 233L958 260H0Z"/></clipPath>
+    <clipPath id="campaign-red"><path d="M322 0H690L621 260H253Z"/></clipPath>
+    <linearGradient id="campaign-ink" x2="1" y2="1"><stop stop-color="#1b3746"/><stop offset="1" stop-color="#0b1621"/></linearGradient>
+    <linearGradient id="campaign-light">
+      <stop stop-color="#ffd9ad" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#ffd9ad" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#ffd9ad" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="skGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#216770"/><stop offset="50%" stop-color="#FBEDD4"/><stop offset="100%" stop-color="#216770"/>
-    </linearGradient>
-    <clipPath id="skClip"><polygon points="14,0 1000,0 986,192 0,192"/></clipPath>
+    <pattern id="campaign-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+      <path d="M0 0V9M5 5V9" stroke="#f8e6ca" stroke-width="1" opacity=".22"/>
+    </pattern>
   </defs>
-
-  <g clip-path="url(#skClip)">
-    <rect width="1000" height="192" fill="url(#skBg)"/>
-
-    <!-- Left Giant Tilted Calendar Date Scroll (Iconic Metaphor Top-Left HUD!) -->
-    <g transform="translate(26, 18) rotate(-2)">
-    <g class="date-card">
-      <polygon points="10,6 226,6 212,152 -4,152" fill="#8C191D"/>
-      <polygon points="6,0 222,0 208,146 -8,146" fill="#EFE4CA" stroke="#101D2A" stroke-width="2.4"/>
-      <rect x="6" y="0" width="214" height="32" fill="#101D2A"/>
-      <path class="date-light" d="M6 2H220" stroke="#a9e3df" stroke-width="3" opacity=".7"/>
-      <text x="112" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" letter-spacing="2.4" fill="#86D0CB">{month_abbr} · {dow_abbr}</text>
-      <text x="108" y="106" text-anchor="middle" font-family="Georgia, serif" font-size="76" font-weight="bold" fill="#101D2A">{day_num}</text>
-      <polygon points="12,118 202,118 198,138 8,138" fill="#CE392F"/>
-      <text x="105" y="132" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="2" fill="#FBEDD4">ACTIVE CAMPAIGN</text>
-    </g>
-
-    </g>
-
-    <!-- Diagonal Dividers -->
-    <polygon points="274,0 286,0 258,192 246,192" fill="#CE392F"/>
-    <polygon points="712,0 724,0 696,192 684,192" fill="#216770"/>
-
-    <!-- Total Contributions -->
-    <text x="394" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#86D0CB">{contributions}</text>
-    <polygon points="292,102 496,102 488,130 284,130" fill="#EFE4CA"/>
-    <text x="390" y="121" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#101D2A">TOTAL CONTRIBUTIONS</text>
-    <text x="390" y="156" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#DCCBA8">LAST 365 DAYS</text>
-
-    <!-- Center Current Streak Wax Seal -->
-    <g transform="translate(596, 74)">
-      <g>
-        <circle class="streak-ring" r="48" fill="none" stroke="#86D0CB" stroke-width="1.8" stroke-dasharray="14 6"/>
+  <g clip-path="url(#campaign-plate)">
+    <rect width="1000" height="260" fill="url(#campaign-ink)"/>
+    <path d="M705 0H1000V260H631Z" fill="#121f2b"/>
+    <path class="ink-bands" d="M0 47L311 12L267 26L0 71ZM0 219L293 194L182 218L0 240ZM647 199L1000 153V175L740 208L682 221Z" fill="#2c7880"/>
+    <path d="M672 6L748 0L697 110L671 97ZM650 160L686 157L643 260H600Z" fill="url(#campaign-hatch)"/>
+    <g class="campaign-red">
+      <path d="M322 0H690L621 260H253Z" fill="#a12b30"/>
+      <path d="M322 0H690L621 260H253Z" fill="url(#campaign-hatch)"/>
+      <path d="M325 0H355L296 260H252L276 193L268 204ZM664 0H695L625 260H602L617 196L610 205Z" fill="#ed5444"/>
+      <path d="M329 0L264 260M690 0L618 260" stroke="#ff9a76" stroke-width="3"/>
+      <g clip-path="url(#campaign-red)">
+        <path class="campaign-glint" d="M396 0H532L448 260H309Z" fill="url(#campaign-light)" opacity=".8"/>
       </g>
-      <circle class="streak-comet" r="53" fill="none" stroke="#f08a72" stroke-width="3" stroke-dasharray="34 299" stroke-linecap="round"/>
-      <circle r="38" fill="#8C191D" stroke="#FBEDD4" stroke-width="2.4"/>
-      <text x="0" y="12" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#FBEDD4">{current_streak}</text>
     </g>
-    <text x="596" y="146" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12.5" font-weight="bold" letter-spacing="2.2" fill="#86D0CB">CURRENT STREAK</text>
-    <!-- Press Turn Diamonds -->
-    <g class="turn-diamonds" transform="translate(596, 166)">
-      <polygon points="-24,0 -19,-5 -14,0 -19,5" fill="#86D0CB"/>
-      <polygon points="-8,0 -3,-5 2,0 -3,5" fill="#86D0CB"/>
-      <polygon points="8,0 13,-5 18,0 13,5" fill="#CE392F"/>
-      <polygon points="24,0 29,-5 34,0 29,5" fill="#7FCBD1"/>
+    <g class="date-card">
+      <g transform="translate(43 37) rotate(-5 108 86)">
+        <path d="M0 9H223L216 182H-7Z" fill="#ec5a49"/>
+        <path d="M0 0H219L208 174H-8Z" fill="#f3e7d0"/>
+        <path d="M0 0H219L216 42H-2Z" fill="#152735"/>
+        <path d="M0 0H219L208 174H-8Z" fill="url(#campaign-hatch)"/>
+        <text x="105" y="27" text-anchor="middle" fill="#a9e3df" font-family="Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="2">{month_abbr} / {dow_abbr}</text>
+        <text x="103" y="117" text-anchor="middle" fill="#12212e" font-family="Georgia, serif" font-style="italic" font-size="86" font-weight="bold">{day_num}</text>
+        <path d="M13 131H196L192 156H11Z" fill="#a12b30"/>
+        <text x="103" y="149" text-anchor="middle" fill="#fff1d2" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="bold" letter-spacing="2">CAMPAIGN DATE</text>
+      </g>
     </g>
-
-    <!-- Longest Streak -->
-    <text x="854" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#8ED8D6">{longest_streak}</text>
-    <polygon points="752,102 956,102 948,130 744,130" fill="#EFE4CA"/>
-    <text x="850" y="121" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#101D2A">LONGEST STREAK</text>
-    <text x="850" y="156" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#DCCBA8">DAYS RECORD</text>
-
-    <path class="streak-rail" d="M292 172H488M756 172H950" fill="none" stroke="#87d9d4" stroke-width="2.5" opacity=".8"/>
-    <polygon points="20,6 992,6 980,186 8,186" fill="none" stroke="url(#skGold)" stroke-width="2"/>
+    <circle class="campaign-ring" cx="474" cy="130" r="103" fill="none" stroke="#ffd9ad" stroke-width="3" stroke-dasharray="53 15 7 28 12 28" opacity=".88"/>
+    <circle class="campaign-ring-inner" cx="474" cy="130" r="84" fill="none" stroke="#fff1d2" stroke-width="1.7" stroke-dasharray="20 84 2 18" opacity=".72"/>
+    <g class="score" text-anchor="middle" fill="#fff1d2">
+      <text x="474" y="62" font-family="Consolas, monospace" font-size="19" font-weight="bold" letter-spacing="2">CURRENT STREAK</text>
+      <text x="472" y="165" font-family="Georgia, serif" font-size="112" font-style="italic" font-weight="bold">{current_streak}</text>
+      <text x="474" y="190" font-family="Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="3">DAYS</text>
+    </g>
+    <g class="pips" fill="#ffe1ae">
+      <path d="M442 212l6-6 6 6-6 6Z"/><path d="M460 212l6-6 6 6-6 6Z"/>
+      <path d="M478 212l6-6 6 6-6 6Z"/><path d="M496 212l6-6 6 6-6 6Z"/>
+    </g>
+    <g font-family="Consolas, monospace" font-weight="bold">
+      <path d="M719 44L946 39L938 49L714 54ZM693 145L950 139L940 149L690 155Z" fill="#397f84"/>
+      <text x="730" y="74" font-size="17" fill="#a9e3df" letter-spacing="1">LONGEST STREAK</text>
+      <text x="728" y="118" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">{longest_streak}</text>
+      <text x="901" y="116" font-size="17" fill="#a9e3df">DAYS</text>
+      <text x="703" y="176" font-size="17" fill="#a9e3df" letter-spacing="1">CONTRIBUTIONS</text>
+      <text x="700" y="223" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">{contributions}</text>
+      <text x="703" y="243" font-size="13" fill="#a9e3df" letter-spacing="1">LAST 365 DAYS</text>
+    </g>
+    <path d="M22 6H992L977 229L953 254H9Z" fill="none" stroke="#77b6b9" stroke-width="2" opacity=".73"/>
   </g>
 </svg>
 """
+
 
 
 def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
@@ -477,7 +482,7 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
       @keyframes activity-rise {{ from {{ transform: scaleY(.07); }} to {{ transform: scaleY(1); }} }}
       .calendar-mark {{ animation: calendar-glow 4.2s ease-in-out infinite; }}
       @keyframes calendar-glow {{ 0%,100% {{ opacity: .23; }} 50% {{ opacity: .78; }} }}
-      .calendar-sweep {{ animation: tile-sweep 3.2s linear infinite; }}
+      .calendar-sweep {{ animation: tile-sweep 2.55s linear infinite; }}
       .peak-outline {{ stroke-dasharray: 15 7; animation: peak-outline 2s linear infinite; }}
       .month-current {{ stroke-dasharray: 30 100; animation: month-current 2.65s linear infinite; }}
       .momentum-trace {{ stroke-dasharray: 51 480; animation: chart-trace 3s linear infinite; }}
@@ -487,6 +492,10 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
       @keyframes month-current {{ to {{ stroke-dashoffset: -130; }} }}
       @keyframes chart-trace {{ to {{ stroke-dashoffset: -531; }} }}
       @keyframes peak-pointer {{ 0%,100% {{ transform: none; }} 50% {{ transform: translateY(-5px); }} }}
+      .momentum-ink {{ animation: momentum-ink 3.4s ease-in-out infinite alternate; }}
+      .momentum-glint {{ animation: momentum-glint 3s linear infinite; }}
+      @keyframes momentum-ink {{ from {{ transform: translate(-65px, 32px); opacity: .42; }} to {{ transform: translate(85px, -28px); opacity: .85; }} }}
+      @keyframes momentum-glint {{ from {{ transform: translateX(-206px); }} to {{ transform: translateX(405px); }} }}
     }}
   </style>
   <defs>
@@ -514,6 +523,13 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
       <stop offset=".45" stop-color="#68d9cf" stop-opacity=".33"/>
       <stop offset=".54" stop-color="#f8efdc" stop-opacity=".58"/>
       <stop offset="1" stop-color="#f8efdc" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hmChartClip"><path d="M492 68H979V246H468Z"/></clipPath>
+    <linearGradient id="hmChartGlow">
+      <stop stop-color="#6bdacd" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#6bdacd" stop-opacity=".38"/>
+      <stop offset=".7" stop-color="#cee8da" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#6bdacd" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="hmClip"><polygon points="14,0 1000,0 986,362 0,362"/></clipPath>
   </defs>
@@ -546,6 +562,11 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
 
     <g clip-path="url(#hmTileClip)">
       <path class="calendar-sweep" d="M37 99H113L45 344H-31Z" fill="url(#hmSweep)" opacity=".8"/>
+    </g>
+
+    <g clip-path="url(#hmChartClip)">
+      <path class="momentum-ink" d="M455 224L993 91L969 108L995 104L927 137L435 253ZM465 265L990 143L975 157L1004 155L960 177L464 289Z" fill="#255d68" opacity=".68"/>
+      <path class="momentum-glint" d="M621 68H707L652 246H566Z" fill="url(#hmChartGlow)" opacity=".8"/>
     </g>
 
     <!-- RIGHT HEADER -->

@@ -18,6 +18,8 @@
       }
       @keyframes ledger-turn { to { transform: rotate(360deg); } }
       @keyframes language-current { to { stroke-dashoffset: -134; } }
+      .ledger-ink { animation: ledger-ink 2.8s ease-in-out infinite alternate; }
+      @keyframes ledger-ink { from { transform: translate(-100px, 42px); opacity: .44; } to { transform: translate(95px, -38px); opacity: .83; } }
     }
   </style>
   <defs>
@@ -33,6 +35,7 @@
     <pattern id="lgCross" width="9" height="9" patternUnits="userSpaceOnUse">
       <path d="M 0 9 L 9 0" stroke="#101D2A" stroke-width="0.6" opacity="0.11"/>
     </pattern>
+    <clipPath id="lgInkClip"><path d="M0 0H502L468 280H0Z"/></clipPath>
     <clipPath id="lgClip"><polygon points="14,0 1000,0 986,280 0,280"/></clipPath>
   </defs>
 
@@ -41,6 +44,9 @@
     <rect width="1000" height="280" fill="url(#lgInk)"/>
     <polygon points="502,0 1000,0 1000,280 468,280" fill="url(#lgParch)"/>
     <polygon points="502,0 1000,0 1000,280 468,280" fill="url(#lgCross)"/>
+    <g clip-path="url(#lgInkClip)">
+      <path class="ledger-ink" d="M-104 203L468 39L441 54L465 49L421 78L-106 234ZM-92 255L474 96L446 112L490 104L428 132L-92 278Z" fill="#225361" opacity=".66"/>
+    </g>
     <!-- Torn Carmine Seam -->
     <polygon points="498,0 516,0 500,66 510,140 486,214 494,280 474,280 466,214 490,140 480,66" fill="#CE392F"/>
     <path class="ledger-mark" d="M504 0L494 49M487 235L480 279" stroke="#fbe8ca" stroke-width="2" opacity=".45"/>
