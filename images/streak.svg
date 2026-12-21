@@ -1,10 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 192" width="100%" role="img" aria-label="Royal Date Scroll and Streak Chronicle">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .streak-ring { animation: streak-orbit 12s linear infinite; }
+      @keyframes streak-orbit { to { transform: rotate(360deg); } }
+    }
+  </style>
   <defs>
     <linearGradient id="skBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1A1413"/><stop offset="50%" stop-color="#241618"/><stop offset="100%" stop-color="#141923"/>
+      <stop offset="0%" stop-color="#101D2A"/><stop offset="50%" stop-color="#172C3C"/><stop offset="100%" stop-color="#0B1722"/>
     </linearGradient>
     <linearGradient id="skGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8C6214"/><stop offset="50%" stop-color="#FBF0C4"/><stop offset="100%" stop-color="#8C6214"/>
+      <stop offset="0%" stop-color="#216770"/><stop offset="50%" stop-color="#FBEDD4"/><stop offset="100%" stop-color="#216770"/>
     </linearGradient>
     <clipPath id="skClip"><polygon points="14,0 1000,0 986,192 0,192"/></clipPath>
   </defs>
@@ -15,46 +21,45 @@
     <!-- Left Giant Tilted Calendar Date Scroll (Iconic Metaphor Top-Left HUD!) -->
     <g transform="translate(26, 18) rotate(-2)">
       <polygon points="10,6 226,6 212,152 -4,152" fill="#8C191D"/>
-      <polygon points="6,0 222,0 208,146 -8,146" fill="#EFE4CA" stroke="#1A1413" stroke-width="2.4"/>
-      <rect x="6" y="0" width="214" height="32" fill="#1A1413"/>
-      <text x="112" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" letter-spacing="2.4" fill="#E0AF3E">DEC · MON</text>
-      <text x="108" y="106" text-anchor="middle" font-family="Georgia, serif" font-size="76" font-weight="bold" fill="#1A1413">21</text>
-      <polygon points="12,118 202,118 198,138 8,138" fill="#B3262B"/>
-      <text x="105" y="132" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="2" fill="#FBF0C4">ACTIVE CAMPAIGN</text>
+      <polygon points="6,0 222,0 208,146 -8,146" fill="#EFE4CA" stroke="#101D2A" stroke-width="2.4"/>
+      <rect x="6" y="0" width="214" height="32" fill="#101D2A"/>
+      <text x="112" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" letter-spacing="2.4" fill="#86D0CB">DEC · MON</text>
+      <text x="108" y="106" text-anchor="middle" font-family="Georgia, serif" font-size="76" font-weight="bold" fill="#101D2A">21</text>
+      <polygon points="12,118 202,118 198,138 8,138" fill="#CE392F"/>
+      <text x="105" y="132" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="2" fill="#FBEDD4">ACTIVE CAMPAIGN</text>
     </g>
 
     <!-- Diagonal Dividers -->
-    <polygon points="274,0 286,0 258,192 246,192" fill="#B3262B"/>
-    <polygon points="712,0 724,0 696,192 684,192" fill="#264A78"/>
+    <polygon points="274,0 286,0 258,192 246,192" fill="#CE392F"/>
+    <polygon points="712,0 724,0 696,192 684,192" fill="#216770"/>
 
     <!-- Total Contributions -->
-    <text x="394" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#E0AF3E">212</text>
+    <text x="394" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#86D0CB">212</text>
     <polygon points="292,102 496,102 488,130 284,130" fill="#EFE4CA"/>
-    <text x="390" y="121" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#1A1413">TOTAL CONTRIBUTIONS</text>
+    <text x="390" y="121" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#101D2A">TOTAL CONTRIBUTIONS</text>
     <text x="390" y="156" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#DCCBA8">LAST 365 DAYS</text>
 
     <!-- Center Current Streak Wax Seal -->
     <g transform="translate(596, 74)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
-        <circle r="48" fill="none" stroke="#E0AF3E" stroke-width="1.8" stroke-dasharray="14 6"/>
+        <circle class="streak-ring" r="48" fill="none" stroke="#86D0CB" stroke-width="1.8" stroke-dasharray="14 6"/>
       </g>
-      <circle r="38" fill="#8C191D" stroke="#FBF0C4" stroke-width="2.4"/>
-      <text x="0" y="12" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#FBF0C4">12</text>
+      <circle r="38" fill="#8C191D" stroke="#FBEDD4" stroke-width="2.4"/>
+      <text x="0" y="12" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#FBEDD4">12</text>
     </g>
-    <text x="596" y="146" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12.5" font-weight="bold" letter-spacing="2.2" fill="#E0AF3E">CURRENT STREAK</text>
+    <text x="596" y="146" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12.5" font-weight="bold" letter-spacing="2.2" fill="#86D0CB">CURRENT STREAK</text>
     <!-- Press Turn Diamonds -->
     <g transform="translate(596, 166)">
-      <polygon points="-24,0 -19,-5 -14,0 -19,5" fill="#E0AF3E"/>
-      <polygon points="-8,0 -3,-5 2,0 -3,5" fill="#E0AF3E"/>
-      <polygon points="8,0 13,-5 18,0 13,5" fill="#B3262B"/>
-      <polygon points="24,0 29,-5 34,0 29,5" fill="#3B6EA5"/>
+      <polygon points="-24,0 -19,-5 -14,0 -19,5" fill="#86D0CB"/>
+      <polygon points="-8,0 -3,-5 2,0 -3,5" fill="#86D0CB"/>
+      <polygon points="8,0 13,-5 18,0 13,5" fill="#CE392F"/>
+      <polygon points="24,0 29,-5 34,0 29,5" fill="#7FCBD1"/>
     </g>
 
     <!-- Longest Streak -->
-    <text x="854" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#8DB6E6">12</text>
+    <text x="854" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#8ED8D6">12</text>
     <polygon points="752,102 956,102 948,130 744,130" fill="#EFE4CA"/>
-    <text x="850" y="121" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#1A1413">LONGEST STREAK</text>
+    <text x="850" y="121" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#101D2A">LONGEST STREAK</text>
     <text x="850" y="156" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#DCCBA8">DAYS RECORD</text>
 
     <polygon points="20,6 992,6 980,186 8,186" fill="none" stroke="url(#skGold)" stroke-width="2"/>

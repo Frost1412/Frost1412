@@ -1,36 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 66" width="100%" role="img" aria-label="Email">
-  <defs>
-    <linearGradient id="bEmBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1A1219"/>
-      <stop offset="100%" stop-color="#0D0A0E"/>
-    </linearGradient>
-    <linearGradient id="bEmAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#B3262B"/>
-      <stop offset="55%" stop-color="#E0AF3E"/>
-      <stop offset="100%" stop-color="#B3262B"/>
-    </linearGradient>
-    <linearGradient id="bEmSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="bEmClip"><polygon points="16,4 256,4 244,62 4,62"/></clipPath>
-  </defs>
-  <polygon points="18,8 258,8 246,65 6,65" fill="#B3262B"/>
-  <g clip-path="url(#bEmClip)">
-    <polygon points="16,4 256,4 244,62 4,62" fill="url(#bEmBg)"/>
-    <polygon points="16,4 62,4 50,62 4,62" fill="#F2E8D5"/>
-    <g transform="translate(31, 33)" fill="none" stroke="#0D0A0E" stroke-width="2.2">
-      <rect x="-11" y="-8" width="22" height="16"/>
-      <polyline points="-11,-8 0,2 11,-8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" role="img" aria-label="Email">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .button { animation: settle 480ms cubic-bezier(.15,.72,.24,1) 610ms both; }
+      .glint { animation: glint 540ms ease-out 990ms both; }
+      @keyframes settle { from { opacity: .4; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      @keyframes glint { 0%,100% { opacity: 0; } 45% { opacity: .7; } }
+    }
+  </style>
+  <g class="button">
+    <path d="M16 5H249L234 61H1Z" fill="#101d2a" stroke="#f47763" stroke-width="1.5"/>
+    <path d="M16 5H63L47 61H1Z" fill="#f47763"/>
+    <g transform="translate(32 33) scale(1.25)" fill="none" stroke="#101d2a" stroke-width="2.2">
+        <rect x="-11" y="-8" width="22" height="16"/>
+        <polyline points="-11,-8 0,2 11,-8"/>
     </g>
-    <g transform="skewX(-22)">
-      <rect x="-80" y="0" width="60" height="66" fill="url(#bEmSheen)">
-        <animate attributeName="x" values="-80;320;-80" dur="5.6s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
-      </rect>
-    </g>
-    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.6" fill="#E0AF3E">DISPATCH</text>
-    <text x="150" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="18.5" font-weight="bold" letter-spacing="2" fill="#F2E8D5">EMAIL</text>
+    <text x="64" y="44" fill="#fbf0d9" font-family="'Segoe UI', sans-serif" font-size="32" font-weight="700">Email</text>
+    <path d="M223 27H234V38M234 27L222 39" fill="none" stroke="#f47763" stroke-width="2"/>
+    <path class="glint" d="M69 9H228L215 13H68Z" fill="#f47763" opacity="0"/>
   </g>
-  <polygon points="16,4 256,4 244,62 4,62" fill="none" stroke="url(#bEmAccent)" stroke-width="2.2"/>
 </svg>

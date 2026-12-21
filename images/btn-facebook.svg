@@ -1,35 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 66" width="100%" role="img" aria-label="Facebook">
-  <defs>
-    <linearGradient id="bFbBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#19131C"/>
-      <stop offset="100%" stop-color="#0D0A0E"/>
-    </linearGradient>
-    <linearGradient id="bFbAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#B3262B"/>
-      <stop offset="50%" stop-color="#3B6EA5"/>
-      <stop offset="100%" stop-color="#B3262B"/>
-    </linearGradient>
-    <linearGradient id="bFbSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="bFbClip"><polygon points="16,4 256,4 244,62 4,62"/></clipPath>
-  </defs>
-  <polygon points="18,8 258,8 246,65 6,65" fill="#8B1228"/>
-  <g clip-path="url(#bFbClip)">
-    <polygon points="16,4 256,4 244,62 4,62" fill="url(#bFbBg)"/>
-    <polygon points="16,4 62,4 50,62 4,62" fill="#F2E8D5"/>
-    <g transform="translate(31, 33)">
-      <path fill="#0D0A0E" d="M2 12V1.5h3.5L6-2.5H2V-5c0-1.15.32-1.93 1.97-1.93h2.1v-3.57A28 28 0 003-10.7C-.04-10.7-2.1-8.85-2.1-5.45v2.95h-3.4v4h3.4V12H2z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" role="img" aria-label="Facebook">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .button { animation: settle 480ms cubic-bezier(.15,.72,.24,1) 865ms both; }
+      .glint { animation: glint 540ms ease-out 1245ms both; }
+      @keyframes settle { from { opacity: .4; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      @keyframes glint { 0%,100% { opacity: 0; } 45% { opacity: .7; } }
+    }
+  </style>
+  <g class="button">
+    <path d="M16 5H249L234 61H1Z" fill="#101d2a" stroke="#a9e3df" stroke-width="1.5"/>
+    <path d="M16 5H63L47 61H1Z" fill="#a9e3df"/>
+    <g transform="translate(32 33) scale(1.25)" fill="none" stroke="none" stroke-width="2.2">
+        <path fill="#101d2a" d="M2 12V1.5h3.5L6-2.5H2V-5c0-1.15.32-1.93 1.97-1.93h2.1v-3.57A28 28 0 003-10.7C-.04-10.7-2.1-8.85-2.1-5.45v2.95h-3.4v4h3.4V12H2z"/>
     </g>
-    <g transform="skewX(-22)">
-      <rect x="-80" y="0" width="60" height="66" fill="url(#bFbSheen)">
-        <animate attributeName="x" values="-80;320;-80" dur="5.6s" begin="2.4s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
-      </rect>
-    </g>
-    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.4" fill="#E0AF3E">GUILD HALL</text>
-    <text x="150" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.6" fill="#F2E8D5">FACEBOOK</text>
+    <text x="64" y="44" fill="#fbf0d9" font-family="'Segoe UI', sans-serif" font-size="30" font-weight="700">Facebook</text>
+    <path d="M223 27H234V38M234 27L222 39" fill="none" stroke="#a9e3df" stroke-width="2"/>
+    <path class="glint" d="M69 9H228L215 13H68Z" fill="#a9e3df" opacity="0"/>
   </g>
-  <polygon points="16,4 256,4 244,62 4,62" fill="none" stroke="url(#bFbAccent)" stroke-width="2.2"/>
 </svg>

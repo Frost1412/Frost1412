@@ -1,32 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 84" width="100%" role="img" aria-label="II. Bounty and Quest Manifesto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 102" role="img" aria-label="Quest Log">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .banner-stroke { transform-box: fill-box; transform-origin: left center; animation: banner-stroke 820ms cubic-bezier(.12,.75,.19,1) both; }
+      .banner-title { animation: banner-title 700ms ease-out 230ms both; }
+      .banner-caption { animation: banner-caption 520ms ease-out 390ms both; }
+      @keyframes banner-stroke { from { transform: scaleX(.05); opacity: .3; } to { transform: scaleX(1); opacity: 1; } }
+      @keyframes banner-title { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+      @keyframes banner-caption { from { opacity: .2; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+    }
+  </style>
   <defs>
-    <linearGradient id="sp2Bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D0A0E"/><stop offset="50%" stop-color="#1E131A"/><stop offset="100%" stop-color="#0D0A0E"/>
-    </linearGradient>
-    <linearGradient id="sp2Gold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9A6E14"/>
-      <stop offset="50%" stop-color="#FFF5C8"><animate attributeName="offset" values="0.1;0.9;0.1" dur="4.2s" begin="0.8s" repeatCount="indefinite"/></stop>
-      <stop offset="100%" stop-color="#9A6E14"/>
-    </linearGradient>
-    <linearGradient id="sp2Sheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/><stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.28"/><stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="sp2Clip"><polygon points="0,14 1000,14 986,70 14,70"/></clipPath>
+    <pattern id="scratches" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
+      <path d="M3 0V17M11 4V14" stroke="#ed4939" stroke-width="1" opacity=".28"/>
+    </pattern>
   </defs>
-  <polygon points="8,20 1000,20 992,76 20,76" fill="#264A78" opacity="0.8"/>
-  <g clip-path="url(#sp2Clip)">
-    <polygon points="0,14 1000,14 986,70 14,70" fill="url(#sp2Bg)"/>
-    <polygon points="108,14 148,14 128,70 88,70" fill="#B3262B"/>
-    <polygon points="154,14 166,14 146,70 134,70" fill="#3B6EA5"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" begin="0.4s" repeatCount="indefinite"/></polygon>
-    <polygon points="866,14 998,14 986,70 848,70" fill="#E0AF3E"/>
-    <g transform="skewX(-24)"><rect x="-120" y="10" width="90" height="64" fill="url(#sp2Sheen)"><animate attributeName="x" values="-120;1140;-120" dur="6.2s" begin="1.4s" keyTimes="0;0.48;1" repeatCount="indefinite"/></rect></g>
-    <text x="184" y="37" font-family="Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="3.2" fill="#E0AF3E">ARCHIVVM OPERVM // CONTRACTS</text>
-    <text x="184" y="60" font-family="Georgia, serif" font-size="22" font-weight="bold" letter-spacing="2.4" fill="#F2E8D5">BOUNTY &amp; QUEST MANIFESTO</text>
-    <circle cx="882" cy="43" r="4" fill="#8B1228"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.3s" repeatCount="indefinite"/></circle>
-    <text x="932" y="48" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">4 ACTIVE</text>
-    <line x1="184" y1="65" x2="836" y2="65" stroke="url(#sp2Gold)" stroke-width="1.6" stroke-dasharray="22 8"><animate attributeName="stroke-dashoffset" from="0" to="60" dur="3.4s" repeatCount="indefinite"/></line>
-  </g>
-  <polygon points="0,14 1000,14 986,70 14,70" fill="none" stroke="url(#sp2Gold)" stroke-width="1.8"/>
-  <text x="58" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="66" font-weight="bold" fill="#B3262B" opacity="0.9">II</text>
-  <text x="54" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="66" font-weight="bold" fill="#E0AF3E" stroke="#0D0A0E" stroke-width="2.5">II</text>
+  <path d="M0 15L1000 0V78L973 102H0Z" fill="#101d2a"/>
+  <path d="M0 15L1000 0V78L973 102H0Z" fill="url(#scratches)"/>
+  <path class="banner-stroke" d="M0 81L568 52L526 63L609 59L549 73L0 102Z" fill="#ed4939"/>
+  <path d="M10 15L601 6L388 11L0 24Z" fill="#ed4939"/>
+  <path d="M0 31L627 18L617 75L0 90Z" fill="#101d2a"/>
+  <text class="banner-title" x="40" y="75" transform="rotate(-2 40 75)" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="62" letter-spacing="-2" fill="#fbf0d9">Quest Log</text>
+  <text class="banner-caption" x="951" y="62" text-anchor="end" font-family="Consolas, monospace" font-weight="bold" font-size="24" fill="#e8e9dc">PROJECTS</text>
+  <path d="M975 25L989 24L977 76L963 86Z" fill="#ed4939"/>
 </svg>

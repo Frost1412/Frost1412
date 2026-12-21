@@ -1,66 +1,57 @@
+<a name="profile-menu"></a>
+
 <p align="center">
-  <a href="https://github.com/Frost1412">
-    <img src="images/header.svg" alt="Kaiser Kim - Royal Tournament Proclamation" width="100%" />
-  </a>
+  <img src="images/header.svg" alt="Kaiser Kim (@Frost1412), Seeker in Lecce" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frost1412">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=21&duration=3000&pause=950&color=F2C14E&center=true&vCenter=true&width=860&lines=%E2%99%90+%E3%83%A0%E3%83%BC%E3%83%B3+%E2%99%90+SEEKER+ARCHETYPE+%E2%80%94+UNIVERSITY+OF+SALENTO%2C+LECCE;BOUNTY+I.+RE.RINASCITA+%E2%80%94+PIXEL-ART+GOD+SIMULATOR;BOUNTY+II.+LEGACY+IN+LECCE+%E2%80%94+CODEX+REGIA;BOUNTY+III.+VOX+ANIMAE+%E2%80%94+WAV2VEC2+SPEECH+EMOTION+AI" alt="Royal Tournament Typing Decree" />
-  </a>
+  <a href="#journal"><img src="images/menu-journal.svg" alt="Journal" width="24%" /></a>
+  <a href="#quests"><img src="images/menu-quests.svg" alt="Quests" width="24%" /></a>
+  <a href="#archetypes"><img src="images/menu-archetypes.svg" alt="Archetypes" width="24%" /></a>
+  <a href="#calendar"><img src="images/menu-calendar.svg" alt="Calendar" width="24%" /></a>
 </p>
 
 <p align="center">
-  <a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="images/btn-email.svg" alt="Email" width="23%" /></a>
-  <a href="https://github.com/Frost1412"><img src="images/btn-github.svg" alt="GitHub" width="23%" /></a>
-  <a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="images/btn-instagram.svg" alt="Instagram" width="23%" /></a>
-  <a href="https://www.facebook.com/CallmeKimDinh"><img src="images/btn-facebook.svg" alt="Facebook" width="23%" /></a>
+  <a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="images/btn-email.svg" alt="Email" width="24%" /></a>
+  <a href="https://github.com/Frost1412"><img src="images/btn-github.svg" alt="GitHub" width="24%" /></a>
+  <a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="images/btn-instagram.svg" alt="Instagram" width="24%" /></a>
+  <a href="https://www.facebook.com/CallmeKimDinh"><img src="images/btn-facebook.svg" alt="Facebook" width="24%" /></a>
+</p>
+
+<a name="journal"></a>
+
+<p align="center">
+  <img src="images/sec-prologvs.svg" alt="Journal" width="100%" />
+</p>
+
+> *Per aspera ad astra.* From FIT HANU to the baroque stone of Lecce.
+
+I’m **Kaiser Kim**, a master’s student at the **University of Salento**. I build study tools, experiment with speech emotion recognition, and design pixel-art simulations for the web.
+
+<a name="quests"></a>
+
+<p align="center">
+  <img src="images/sec-projects.svg" alt="Quest Log" width="100%" />
 </p>
 
 <p align="center">
-  <img src="images/codex-centerpiece.svg" alt="Archetype Awakening Monument - Seeker of Sagittarius" width="100%" />
-</p>
-
-<!-- I. GAUNTLET RUNNER LOG -->
-<p align="center">
-  <img src="images/sec-prologvs.svg" alt="I. Gauntlet Runner Log" width="100%" />
+  <a href="https://github.com/Frost1412/Re.Rinascita"><img src="images/project-rinascita.svg" alt="Re.Rinascita, a pixel-art god sandbox with procedural worlds, civilizations and diplomacy." width="100%" /></a>
 </p>
 
 <p align="center">
-  <img src="images/prologvs.svg" alt="Gauntlet Runner Log - Kaiser Kim" width="100%" />
-</p>
-
-<!-- II. BOUNTY & QUEST MANIFESTO -->
-<p align="center">
-  <img src="images/sec-projects.svg" alt="II. Bounty and Quest Manifesto" width="100%" />
+  <a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="images/project-lecce.svg" alt="Legacy In Lecce, a local-first Flask study tool with MathJax notes and Gemini quizzes." width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frost1412/Re.Rinascita">
-    <img src="images/project-rinascita.svg" alt="Bounty I: Re.Rinascita - Pixel-Art God Simulator" width="100%" />
-  </a>
+  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/project-nckh.svg" alt="NCKH 2026 FITHANU, speech emotion recognition with Wav2Vec2, RAVDESS and Streamlit." width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frost1412/Legacy_In_Lecce">
-    <img src="images/project-lecce.svg" alt="Bounty II: Legacy In Lecce - Codex Regia" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU">
-    <img src="images/project-nckh.svg" alt="Bounty III: NCKH 2026 FITHANU - Speech Emotion Recognition" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Frost1412?tab=repositories">
-    <img src="images/project-hanu.svg" alt="Bounty IV: FIT HANU Foundations" width="100%" />
-  </a>
+  <a href="https://github.com/Frost1412?tab=repositories"><img src="images/project-hanu.svg" alt="FIT HANU foundations in data structures, algorithms, AI and object-oriented programming." width="100%" /></a>
 </p>
 
 <details>
-<summary><b>❖ Unseal Side Quests &amp; Web Artifacts (5 Contracts)</b></summary>
+<summary><b>❖ Side Quests &amp; Web Artifacts</b></summary>
 <br/>
 
 | Contract | Discipline | Briefing |
@@ -73,33 +64,34 @@
 
 </details>
 
-<!-- III. ARCHETYPES & ROYAL VIRTUES -->
+<a name="archetypes"></a>
+
 <p align="center">
-  <img src="images/sec-stack.svg" alt="III. Archetype Tree and Royal Virtues" width="100%" />
+  <img src="images/sec-stack.svg" alt="Archetypes" width="100%" />
 </p>
 
 <p align="center">
-  <img src="images/stack.svg" alt="Archetype Tree and Royal Virtues Pentagon" width="100%" />
+  <img src="images/stack.svg" alt="Royal Virtues and three toolsets: Scholar for programming, Mage for machine learning, and Artificer for apps and tools." width="100%" />
 </p>
 
-<!-- IV. ROYAL RANKING & ELECTION TALLY -->
-<p align="center">
-  <img src="images/sec-stats.svg" alt="IV. Royal Ranking and Election Tally" width="100%" />
-</p>
+<a name="calendar"></a>
 
 <p align="center">
-  <img src="images/stats.svg" alt="Royal Ranking Ledger - GitHub Statistics" width="100%" />
+  <img src="images/sec-stats.svg" alt="Calendar and GitHub Activity" width="100%" />
 </p>
 
 <p align="center">
-  <img src="images/streak.svg" alt="Royal Streak Chronicle" width="100%" />
+  <img src="images/stats.svg" alt="GitHub repositories, stars, annual contributions, followers and repository languages." width="100%" />
 </p>
 
 <p align="center">
-  <img src="images/heatmap.svg" alt="Gauntlet Contribution Chart" width="100%" />
+  <img src="images/streak.svg" alt="Contribution count, current streak and longest streak." width="100%" />
 </p>
 
-<!-- COLOPHON FOOTER -->
 <p align="center">
-  <img src="images/footer.svg" alt="Finis Coronat Opus - Royal Tournament Colophon" width="100%" />
+  <img src="images/heatmap.svg" alt="Contribution calendar and monthly activity over the last year." width="100%" />
+</p>
+
+<p align="center">
+  <a href="#profile-menu"><img src="images/footer.svg" alt="Finis coronat opus. Return to the profile menu." width="100%" /></a>
 </p>

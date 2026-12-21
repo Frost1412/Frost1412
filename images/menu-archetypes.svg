@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 69" role="img" aria-label="Archetypes">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tab { animation: tab-in 620ms cubic-bezier(.2,.8,.25,1) 400ms both; }
+      .cursor { animation: cursor-nudge 720ms ease-in-out 1150ms 3; }
+      .cut-light { animation: tab-light 780ms ease-out 720ms both; }
+      @keyframes tab-in { 0% { opacity: .12; transform: translate(-15px, 14px); } 73% { opacity: 1; transform: translate(4px, -1px); } 100% { transform: none; } }
+      @keyframes cursor-nudge { 0%,100% { transform: none; } 50% { transform: translateX(5px); } }
+      @keyframes tab-light { 0%,100% { opacity: 0; transform: translateX(-8px); } 42% { opacity: .44; transform: translateX(6px); } }
+    }
+  </style>
+  <g class="tab">
+  <path d="M13 0H250L235 64H0Z" fill="#182331"/>
+  <path d="M16 4H238L236 7H16ZM2 60H212L204 64H0Z" fill="#f4e8d2" opacity=".72"/>
+  <path d="M22 6L35 16L30 33H14L9 16ZM22 6V33M9 16H35" transform="translate(10 10)" fill="none" stroke="#f4e8d2" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="56" y="43" fill="#f4e8d2" font-family="Georgia, serif" font-size="27" font-style="italic" font-weight="bold">Archetypes</text>
+  <path class="cursor" d="m222 27 8 6-8 6" fill="none" stroke="#f4e8d2" stroke-width="2"/>
+  <path class="cut-light" d="M18 8H236L227 13H16Z" fill="#fbf0d9" opacity="0"/>
+  </g>
+</svg>
