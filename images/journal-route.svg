@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 124" role="img" aria-label="Per aspera ad astra. From FIT HANU to the baroque stone of Lecce.">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .ray { stroke-dasharray: 100 650; animation: route 3.2s linear infinite; }
+      .bearing { transform-origin: 908px 61px; animation: bearing 6s linear infinite; }
+      .inscription { animation: inscription .8s ease-out both; }
+      @keyframes route { to { stroke-dashoffset: -750; } }
+      @keyframes bearing { to { transform: rotate(360deg); } }
+      @keyframes inscription { from { opacity: .15; } to { opacity: 1; } }
+    }
+  </style>
+  <path d="M0 10L1000 0L980 113L0 124Z" fill="#101d2a"/>
+  <path d="M0 14L21 12L9 121L0 124Z" fill="#e45142"/>
+  <path d="M34 92L855 81L830 93L34 111Z" fill="#27616b" opacity=".8"/>
+  <path class="ray" d="M36 100L839 86" fill="none" stroke="#9de9e1" stroke-width="3" opacity=".88"/>
+  <g class="inscription">
+    <text x="44" y="52" fill="#fbf0d9" font-family="Georgia, serif" font-size="39" font-style="italic" font-weight="bold">Per aspera ad astra.</text>
+    <text x="46" y="83" fill="#9adbd7" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="700">From FIT HANU to the baroque stone of Lecce.</text>
+  </g>
+  <circle cx="908" cy="61" r="34" fill="none" stroke="#9adbd7" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path class="bearing" d="M908 32L913 55L937 61L913 67L908 90L903 67L879 61L903 55Z" fill="#ee6a52"/>
+</svg>

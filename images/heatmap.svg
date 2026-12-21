@@ -7,6 +7,16 @@
       @keyframes activity-rise { from { transform: scaleY(.07); } to { transform: scaleY(1); } }
       .calendar-mark { animation: calendar-glow 4.2s ease-in-out infinite; }
       @keyframes calendar-glow { 0%,100% { opacity: .23; } 50% { opacity: .78; } }
+      .calendar-sweep { animation: tile-sweep 3.2s linear infinite; }
+      .peak-outline { stroke-dasharray: 15 7; animation: peak-outline 2s linear infinite; }
+      .month-current { stroke-dasharray: 30 100; animation: month-current 2.65s linear infinite; }
+      .momentum-trace { stroke-dasharray: 51 480; animation: chart-trace 3s linear infinite; }
+      .peak-pointer { animation: peak-pointer 1.65s ease-in-out infinite; }
+      @keyframes tile-sweep { from { transform: translateX(-95px); } to { transform: translateX(435px); } }
+      @keyframes peak-outline { to { stroke-dashoffset: -44; } }
+      @keyframes month-current { to { stroke-dashoffset: -130; } }
+      @keyframes chart-trace { to { stroke-dashoffset: -531; } }
+      @keyframes peak-pointer { 0%,100% { transform: none; } 50% { transform: translateY(-5px); } }
     }
   </style>
   <defs>
@@ -28,6 +38,13 @@
     <pattern id="hmCross" width="9" height="9" patternUnits="userSpaceOnUse">
       <path d="M 0 9 L 9 0" stroke="#101D2A" stroke-width="0.6" opacity="0.11"/>
     </pattern>
+    <clipPath id="hmTileClip"><rect x="46" y="104" width="388" height="240"/></clipPath>
+    <linearGradient id="hmSweep">
+      <stop stop-color="#219a9c" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#68d9cf" stop-opacity=".33"/>
+      <stop offset=".54" stop-color="#f8efdc" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#f8efdc" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="hmClip"><polygon points="14,0 1000,0 986,362 0,362"/></clipPath>
   </defs>
 
@@ -87,7 +104,7 @@
       <polygon points="329,145 376,145 373,180 326,180" fill="#CE392F" stroke="#101D2A" stroke-width="2.4"/>
       <text x="334.0" y="159.0" font-family="Georgia, serif" font-size="11.5" font-weight="bold" fill="#FBEDD4">12</text>
       <text x="370.0" y="174.0" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#FBEDD4">70</text>
-      <circle cx="351.0" cy="162.5" r="18" fill="none" stroke="#CE392F" stroke-width="2"></circle>
+      <circle class="peak-outline" cx="351.0" cy="162.5" r="15" fill="none" stroke="#FBEDD4" stroke-width="1.8"></circle>
       <polygon points="385,145 432,145 429,180 382,180" fill="#101D2A" stroke="#CE392F" stroke-width="1.8"/>
       <text x="390.0" y="159.0" font-family="Georgia, serif" font-size="11.5" font-weight="bold" fill="#EFE4CA">13</text>
       <text x="426.0" y="174.0" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#86D0CB">32</text>
@@ -137,6 +154,10 @@
       <text x="222.0" y="282.0" font-family="Georgia, serif" font-size="11.5" font-weight="bold" fill="#786A56">31</text>
     </g>
 
+    <g clip-path="url(#hmTileClip)">
+      <path class="calendar-sweep" d="M37 99H113L45 344H-31Z" fill="url(#hmSweep)" opacity=".8"/>
+    </g>
+
     <!-- RIGHT HEADER -->
     <g transform="translate(500, 22)">
       <polygon points="8,0 328,0 320,30 0,30" fill="#CE392F" stroke="#86D0CB" stroke-width="1.2"/>
@@ -151,6 +172,7 @@
     <line x1="490" y1="248" x2="964" y2="248" stroke="#86D0CB" stroke-width="1.8"/>
 
     <path class="calendar-mark" d="M494 136H963M494 192H963" fill="none" stroke="#8ed8d6" stroke-width="1" stroke-dasharray="10 9" opacity=".26"/>
+    <path class="momentum-trace" d="M490 248H968" fill="none" stroke="#f6ca92" stroke-width="3" opacity=".88"/>
     <!-- LOG-SCALE BARS -->
     <g class="monthly-bars">
       <polygon points="500,243 526,243 524,248 498,248" fill="#213645" stroke="#374E60" stroke-width="0.7"/>
@@ -162,9 +184,11 @@
       <polygon points="614,243 640,243 638,248 612,248" fill="#213645" stroke="#374E60" stroke-width="0.7"/>
       <text x="625.0" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#7B6E68">APR</text>
       <polygon points="653,206.4 679,206.4 676,248 650,248" fill="url(#hmCobaltBar)" stroke="#8ED8D6" stroke-width="1.3"/>
+      <path class="month-current" d="M660 245V209.4" pathLength="100" stroke="#FBEDD4" stroke-width="3" opacity=".85" style="animation-delay: -1.08s"/>
       <text x="666.0" y="199.4" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#8ED8D6">6</text>
       <text x="663.0" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#EFE4CA">MAY</text>
       <polygon points="691,206.4 717,206.4 714,248 688,248" fill="url(#hmCobaltBar)" stroke="#8ED8D6" stroke-width="1.3"/>
+      <path class="month-current" d="M698 245V209.4" pathLength="100" stroke="#FBEDD4" stroke-width="3" opacity=".85" style="animation-delay: -1.35s"/>
       <text x="704.0" y="199.4" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#8ED8D6">6</text>
       <text x="701.0" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#EFE4CA">JUN</text>
       <polygon points="728,243 754,243 752,248 726,248" fill="#213645" stroke="#374E60" stroke-width="0.7"/>
@@ -178,8 +202,9 @@
       <polygon points="880,243 906,243 904,248 878,248" fill="#213645" stroke="#374E60" stroke-width="0.7"/>
       <text x="891.0" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="normal" fill="#7B6E68">NOV</text>
       <polygon points="919,134.0 945,134.0 942,248 916,248" fill="url(#hmPeakBar)" stroke="#FBEDD4" stroke-width="1.3"/>
+      <path class="month-current" d="M926 245V137.0" pathLength="100" stroke="#FBEDD4" stroke-width="3" opacity=".85" style="animation-delay: -2.97s"/>
       <text x="932.0" y="127.0" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#86D0CB">207</text>
-      <polygon points="932.0,102.0 939.0,112.0 932.0,109.0 925.0,112.0" fill="#86D0CB"/>
+      <polygon class="peak-pointer" points="932.0,102.0 939.0,112.0 932.0,109.0 925.0,112.0" fill="#86D0CB"/>
       <text x="929.0" y="266" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#86D0CB">DEC</text>
     </g>
 

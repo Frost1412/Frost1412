@@ -47,6 +47,8 @@ def render_card(b64_jpeg: str) -> str:
       @keyframes sweep {{ 0%,12% {{ transform: none; }} 33%,100% {{ transform: translateX(1510px); }} }}
       .quest-frame {{ animation: frame-breathe 5.4s ease-in-out infinite; }}
       @keyframes frame-breathe {{ 0%,100% {{ opacity: .43; }} 50% {{ opacity: .86; }} }}
+      .quest-edge {{ stroke-dasharray: 45 270; animation: quest-edge 3.2s linear infinite; }}
+      @keyframes quest-edge {{ to {{ stroke-dashoffset: -315; }} }}
     }}
   </style>
   <defs>
@@ -129,6 +131,7 @@ def render_card(b64_jpeg: str) -> str:
       <polygon points="364,0 462,0 454,28 356,28" fill="#9D2F32" stroke="#FBEDD4" stroke-width="1.2"/><text x="409" y="18" text-anchor="middle" fill="#FBEDD4">Gemini API</text>
     </g>
 
+    <path class="quest-edge" d="M602 9L522 300" fill="none" stroke="#f9e3ac" stroke-width="3" opacity=".8"/>
     <polygon class="quest-frame" points="22,6 992,6 978,304 8,304" fill="none" stroke="url(#lcGold)" stroke-width="1.8" opacity="0.58"/>
   </g>
 </svg>

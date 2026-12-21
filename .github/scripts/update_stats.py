@@ -122,8 +122,8 @@ def render_stats_svg(
             f'      <text x="392" y="{y_text}" text-anchor="end" fill="#8C191D">{pct:.1f}%</text>\n'
             f'      <polygon points="4,{y_bar} 396,{y_bar} 390,{y_bar + 12} -2,{y_bar + 12}" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>\n'
             f'      <polygon class="language-bar" points="4,{y_bar} {4 + width},{y_bar} {width - 2},{y_bar + 12} -2,{y_bar + 12}" fill="{color}">\n'
-            f'        \n'
-            f'      </polygon>'
+            f'      </polygon>\n'
+            f'      <path class="language-current" d="M3 {y_bar + 6}H{width + 1}" pathLength="100" stroke="#fff1d2" stroke-width="3" opacity=".72" style="animation-delay: {-idx * .55:.2f}s"/>'
         )
     langs_block = "\n".join(lang_rows)
 
@@ -134,6 +134,19 @@ def render_stats_svg(
       @keyframes bar-fill {{ from {{ transform: scaleX(.04); }} to {{ transform: scaleX(1); }} }}
       .ledger-mark {{ animation: ledger-glow 4.2s ease-in-out infinite; }}
       @keyframes ledger-glow {{ 0%,100% {{ opacity: .23; }} 50% {{ opacity: .78; }} }}
+      .ledger-selector {{ animation: ledger-select 4.8s cubic-bezier(.33,.04,.22,1) .8s infinite; }}
+      .ledger-compass {{ animation: ledger-turn 5.2s linear infinite; }}
+      .language-current {{ stroke-dasharray: 24 110; animation: language-current 2.8s linear infinite; }}
+      .ledger-intro {{ animation: ledger-intro .8s ease-out both; }}
+      @keyframes ledger-intro {{ from {{ opacity: .2; transform: translateX(-22px); }} to {{ opacity: 1; transform: none; }} }}
+      @keyframes ledger-select {{
+        0%,8%,100% {{ transform: translateY(0); }}
+        27%,34% {{ transform: translateY(42px); }}
+        49%,56% {{ transform: translateY(84px); }}
+        71%,78% {{ transform: translateY(126px); }}
+      }}
+      @keyframes ledger-turn {{ to {{ transform: rotate(360deg); }} }}
+      @keyframes language-current {{ to {{ stroke-dashoffset: -134; }} }}
     }}
   </style>
   <defs>
@@ -170,10 +183,17 @@ def render_stats_svg(
     </g>
     <!-- Giant Rank #1 Badge -->
     <g transform="translate(420, 88)">
+      <circle class="ledger-compass" r="30" fill="none" stroke="#86d0cb" stroke-width="1.8" stroke-dasharray="14 5 2 11"/>
       <circle r="24" fill="#86D0CB" stroke="#101D2A" stroke-width="2"/>
       <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#101D2A">✦</text>
     </g>
 
+    <g class="ledger-selector">
+      <path d="M37 77H403L395 108H32Z" fill="#326970" opacity=".53"/>
+      <path d="M37 77L32 108" stroke="#77d9d3" stroke-width="4"/>
+      <path d="M394 77H403L395 108H387Z" fill="#ef6150" opacity=".8"/>
+    </g>
+    <g class="ledger-intro">
     <g transform="translate(44, 102)" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold">
       <text x="0" y="0" fill="#EFE4CA">Public repositories</text>
       <text x="342" y="0" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#86D0CB">{repos_count}</text>
@@ -189,6 +209,8 @@ def render_stats_svg(
 
       <text x="0" y="126" fill="#EFE4CA">Followers</text>
       <text x="342" y="126" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#8ED8D6">{followers}</text>
+    </g>
+
     </g>
 
     <!-- RIGHT: DOMINANT TONGUES (BRUSH STROKES ON PARCHMENT) -->
@@ -222,6 +244,20 @@ def render_streak_svg(contributions: int, current_streak: int, longest_streak: i
     @media (prefers-reduced-motion: no-preference) {{
       .streak-ring {{ animation: streak-orbit 12s linear infinite; }}
       @keyframes streak-orbit {{ to {{ transform: rotate(360deg); }} }}
+      .date-card {{ animation: date-in .9s cubic-bezier(.15,.82,.22,1) both, date-drift 3.8s ease-in-out .9s infinite; }}
+      .date-light {{ animation: date-light 2.9s linear infinite; stroke-dasharray: 70 245; }}
+      .streak-comet {{ animation: comet-orbit 3.2s linear infinite; }}
+      .turn-diamonds polygon {{ animation: turn-chain 2.4s ease-in-out infinite; }}
+      .turn-diamonds polygon:nth-child(2) {{ animation-delay: .24s; }}
+      .turn-diamonds polygon:nth-child(3) {{ animation-delay: .48s; }}
+      .turn-diamonds polygon:nth-child(4) {{ animation-delay: .72s; }}
+      .streak-rail {{ stroke-dasharray: 28 150; animation: streak-rail 3s linear infinite; }}
+      @keyframes date-in {{ from {{ opacity: .2; transform: translate(-45px,-12px); }} to {{ opacity: 1; transform: none; }} }}
+      @keyframes date-drift {{ 0%,100% {{ transform: none; }} 50% {{ transform: translateY(-5px) rotate(1deg); }} }}
+      @keyframes date-light {{ to {{ stroke-dashoffset: -315; }} }}
+      @keyframes comet-orbit {{ to {{ transform: rotate(-360deg); }} }}
+      @keyframes turn-chain {{ 0%,28%,100% {{ opacity: .45; }} 14% {{ opacity: 1; transform: translateY(-4px); }} }}
+      @keyframes streak-rail {{ to {{ stroke-dashoffset: -178; }} }}
     }}
   </style>
   <defs>
@@ -239,13 +275,17 @@ def render_streak_svg(contributions: int, current_streak: int, longest_streak: i
 
     <!-- Left Giant Tilted Calendar Date Scroll (Iconic Metaphor Top-Left HUD!) -->
     <g transform="translate(26, 18) rotate(-2)">
+    <g class="date-card">
       <polygon points="10,6 226,6 212,152 -4,152" fill="#8C191D"/>
       <polygon points="6,0 222,0 208,146 -8,146" fill="#EFE4CA" stroke="#101D2A" stroke-width="2.4"/>
       <rect x="6" y="0" width="214" height="32" fill="#101D2A"/>
+      <path class="date-light" d="M6 2H220" stroke="#a9e3df" stroke-width="3" opacity=".7"/>
       <text x="112" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" letter-spacing="2.4" fill="#86D0CB">{month_abbr} · {dow_abbr}</text>
       <text x="108" y="106" text-anchor="middle" font-family="Georgia, serif" font-size="76" font-weight="bold" fill="#101D2A">{day_num}</text>
       <polygon points="12,118 202,118 198,138 8,138" fill="#CE392F"/>
       <text x="105" y="132" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="2" fill="#FBEDD4">ACTIVE CAMPAIGN</text>
+    </g>
+
     </g>
 
     <!-- Diagonal Dividers -->
@@ -263,12 +303,13 @@ def render_streak_svg(contributions: int, current_streak: int, longest_streak: i
       <g>
         <circle class="streak-ring" r="48" fill="none" stroke="#86D0CB" stroke-width="1.8" stroke-dasharray="14 6"/>
       </g>
+      <circle class="streak-comet" r="53" fill="none" stroke="#f08a72" stroke-width="3" stroke-dasharray="34 299" stroke-linecap="round"/>
       <circle r="38" fill="#8C191D" stroke="#FBEDD4" stroke-width="2.4"/>
       <text x="0" y="12" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#FBEDD4">{current_streak}</text>
     </g>
     <text x="596" y="146" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12.5" font-weight="bold" letter-spacing="2.2" fill="#86D0CB">CURRENT STREAK</text>
     <!-- Press Turn Diamonds -->
-    <g transform="translate(596, 166)">
+    <g class="turn-diamonds" transform="translate(596, 166)">
       <polygon points="-24,0 -19,-5 -14,0 -19,5" fill="#86D0CB"/>
       <polygon points="-8,0 -3,-5 2,0 -3,5" fill="#86D0CB"/>
       <polygon points="8,0 13,-5 18,0 13,5" fill="#CE392F"/>
@@ -281,6 +322,7 @@ def render_streak_svg(contributions: int, current_streak: int, longest_streak: i
     <text x="850" y="121" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#101D2A">LONGEST STREAK</text>
     <text x="850" y="156" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#DCCBA8">DAYS RECORD</text>
 
+    <path class="streak-rail" d="M292 172H488M756 172H950" fill="none" stroke="#87d9d4" stroke-width="2.5" opacity=".8"/>
     <polygon points="20,6 992,6 980,186 8,186" fill="none" stroke="url(#skGold)" stroke-width="2"/>
   </g>
 </svg>
@@ -372,7 +414,7 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
                 cx_p = x + cell_w / 2
                 cy_p = y + cell_h / 2
                 extra = (
-                    f'\n      <circle cx="{cx_p:.1f}" cy="{cy_p:.1f}" r="18" fill="none" stroke="#CE392F" stroke-width="2">'
+                    f'\n      <circle class="peak-outline" cx="{cx_p:.1f}" cy="{cy_p:.1f}" r="15" fill="none" stroke="#FBEDD4" stroke-width="1.8">'
                     f''
                     f'</circle>'
                 )
@@ -410,11 +452,12 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
                 bfill, bstroke, label_col = "url(#hmCobaltBar)", "#8ED8D6", "#8ED8D6"
             bars_svg.append(
                 f'      <polygon points="{bx + 3},{by:.1f} {bx + bar_w + 3},{by:.1f} {bx + bar_w},{bar_bottom} {bx},{bar_bottom}" fill="{bfill}" stroke="{bstroke}" stroke-width="1.3"/>\n'
+                f'      <path class="month-current" d="M{bx + 10} {bar_bottom - 3}V{by + 3:.1f}" pathLength="100" stroke="#FBEDD4" stroke-width="3" opacity=".85" style="animation-delay: {-i * .27:.2f}s"/>\n'
                 f'      <text x="{bx + bar_w / 2 + 3:.1f}" y="{by - 7:.1f}" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="{label_col}">{val}</text>'
             )
             if i == peak_m_idx:
                 bars_svg.append(
-                    f'      <polygon points="{bx + bar_w / 2 + 3:.1f},{by - 32:.1f} {bx + bar_w / 2 + 10:.1f},{by - 22:.1f} {bx + bar_w / 2 + 3:.1f},{by - 25:.1f} {bx + bar_w / 2 - 4:.1f},{by - 22:.1f}" fill="#86D0CB"/>'
+                    f'      <polygon class="peak-pointer" points="{bx + bar_w / 2 + 3:.1f},{by - 32:.1f} {bx + bar_w / 2 + 10:.1f},{by - 22:.1f} {bx + bar_w / 2 + 3:.1f},{by - 25:.1f} {bx + bar_w / 2 - 4:.1f},{by - 22:.1f}" fill="#86D0CB"/>'
                 )
         else:
             bars_svg.append(
@@ -434,6 +477,16 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
       @keyframes activity-rise {{ from {{ transform: scaleY(.07); }} to {{ transform: scaleY(1); }} }}
       .calendar-mark {{ animation: calendar-glow 4.2s ease-in-out infinite; }}
       @keyframes calendar-glow {{ 0%,100% {{ opacity: .23; }} 50% {{ opacity: .78; }} }}
+      .calendar-sweep {{ animation: tile-sweep 3.2s linear infinite; }}
+      .peak-outline {{ stroke-dasharray: 15 7; animation: peak-outline 2s linear infinite; }}
+      .month-current {{ stroke-dasharray: 30 100; animation: month-current 2.65s linear infinite; }}
+      .momentum-trace {{ stroke-dasharray: 51 480; animation: chart-trace 3s linear infinite; }}
+      .peak-pointer {{ animation: peak-pointer 1.65s ease-in-out infinite; }}
+      @keyframes tile-sweep {{ from {{ transform: translateX(-95px); }} to {{ transform: translateX(435px); }} }}
+      @keyframes peak-outline {{ to {{ stroke-dashoffset: -44; }} }}
+      @keyframes month-current {{ to {{ stroke-dashoffset: -130; }} }}
+      @keyframes chart-trace {{ to {{ stroke-dashoffset: -531; }} }}
+      @keyframes peak-pointer {{ 0%,100% {{ transform: none; }} 50% {{ transform: translateY(-5px); }} }}
     }}
   </style>
   <defs>
@@ -455,6 +508,13 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
     <pattern id="hmCross" width="9" height="9" patternUnits="userSpaceOnUse">
       <path d="M 0 9 L 9 0" stroke="#101D2A" stroke-width="0.6" opacity="0.11"/>
     </pattern>
+    <clipPath id="hmTileClip"><rect x="46" y="104" width="388" height="240"/></clipPath>
+    <linearGradient id="hmSweep">
+      <stop stop-color="#219a9c" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#68d9cf" stop-opacity=".33"/>
+      <stop offset=".54" stop-color="#f8efdc" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#f8efdc" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="hmClip"><polygon points="14,0 1000,0 986,362 0,362"/></clipPath>
   </defs>
 
@@ -484,6 +544,10 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
 {cal_block}
     </g>
 
+    <g clip-path="url(#hmTileClip)">
+      <path class="calendar-sweep" d="M37 99H113L45 344H-31Z" fill="url(#hmSweep)" opacity=".8"/>
+    </g>
+
     <!-- RIGHT HEADER -->
     <g transform="translate(500, 22)">
       <polygon points="8,0 328,0 320,30 0,30" fill="#CE392F" stroke="#86D0CB" stroke-width="1.2"/>
@@ -498,6 +562,7 @@ def render_heatmap_svg(weeks: list[dict], total_contributions: int) -> str:
     <line x1="490" y1="{bar_bottom}" x2="964" y2="{bar_bottom}" stroke="#86D0CB" stroke-width="1.8"/>
 
     <path class="calendar-mark" d="M494 136H963M494 192H963" fill="none" stroke="#8ed8d6" stroke-width="1" stroke-dasharray="10 9" opacity=".26"/>
+    <path class="momentum-trace" d="M490 248H968" fill="none" stroke="#f6ca92" stroke-width="3" opacity=".88"/>
     <!-- LOG-SCALE BARS -->
     <g class="monthly-bars">
 {bars_block}

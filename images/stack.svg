@@ -7,6 +7,11 @@
       @keyframes virtue-rotation { to { transform: rotate(360deg); } }
       @keyframes virtue-fill { from { opacity: .12; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
       @keyframes card-rise { from { opacity: .3; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+      .deck-trace { stroke-dasharray: 37 237; animation: deck-trace 3.2s linear infinite; }
+      .archetype-card .deck-trace { animation-delay: calc(-4 * var(--card-delay)); }
+      .virtue-pulse { animation: virtue-pulse 2.8s ease-in-out infinite; }
+      @keyframes deck-trace { to { stroke-dashoffset: -274; } }
+      @keyframes virtue-pulse { 0%,100% { opacity: .25; transform: scale(.92); } 50% { opacity: .75; transform: scale(1.09); } }
     }
   </style>
   <defs>
@@ -85,6 +90,7 @@
       <circle cx="-78" cy="-25" r="6" fill="#216770" stroke="#101D2A" stroke-width="1.8"/>
 
       <!-- Center Crest -->
+      <circle class="virtue-pulse" r="31" fill="none" stroke="#9d2f32" stroke-width="2.5" stroke-dasharray="16 7" opacity=".45"/>
       <circle r="18" fill="#101D2A" stroke="#86D0CB" stroke-width="2"/>
       <text x="0" y="5" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#FBEDD4">♐</text>
 
@@ -119,6 +125,7 @@
         <g class="archetype-card" style="--card-delay: 80ms">
         <rect x="6" y="6" width="166" height="316" fill="#8C191D"/>
         <rect x="0" y="0" width="166" height="316" fill="#EFE4CA" stroke="#101D2A" stroke-width="2.6"/>
+          <path class="deck-trace" d="M18 24H143M14 37V186" fill="none" stroke="#fff1d2" stroke-width="2.6" opacity=".8"/>
         <rect x="6" y="6" width="154" height="304" fill="none" stroke="#216770" stroke-width="1.2"/>
         <!-- Medallion Header -->
         <rect x="0" y="0" width="166" height="62" fill="#101D2A"/>
@@ -147,6 +154,7 @@
         <g class="archetype-card" style="--card-delay: 180ms">
         <rect x="7" y="7" width="174" height="328" fill="#101D2A"/>
         <rect x="0" y="0" width="174" height="328" fill="#CE392F" stroke="#86D0CB" stroke-width="2.8"/>
+          <path class="deck-trace" d="M18 24H143M14 37V186" fill="none" stroke="#fff1d2" stroke-width="2.6" opacity=".8"/>
         <rect x="7" y="7" width="160" height="314" fill="none" stroke="#FBEDD4" stroke-width="1.2"/>
         <rect x="0" y="0" width="174" height="62" fill="#101D2A"/>
         <circle cx="87" cy="74" r="21" fill="#86D0CB" stroke="#101D2A" stroke-width="2.4">
@@ -176,6 +184,7 @@
         <g class="archetype-card" style="--card-delay: 280ms">
         <rect x="6" y="6" width="166" height="316" fill="#86D0CB"/>
         <rect x="0" y="0" width="166" height="316" fill="#216770" stroke="#101D2A" stroke-width="2.6"/>
+          <path class="deck-trace" d="M18 24H143M14 37V186" fill="none" stroke="#fff1d2" stroke-width="2.6" opacity=".8"/>
         <rect x="6" y="6" width="154" height="304" fill="none" stroke="#EFE4CA" stroke-width="1.2"/>
         <rect x="0" y="0" width="166" height="62" fill="#101D2A"/>
         <circle cx="83" cy="72" r="20" fill="#EFE4CA" stroke="#86D0CB" stroke-width="2.4"/>

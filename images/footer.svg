@@ -3,11 +3,14 @@
     @media (prefers-reduced-motion: no-preference) {
       .footer-stroke { stroke-dasharray: 37 430; animation: footer-ink 5.2s linear infinite; }
       @keyframes footer-ink { from { stroke-dashoffset: 38; opacity: 0; } 14%,65% { opacity: .8; } to { stroke-dashoffset: -385; opacity: 0; } }
+      .footer-compass { transform-origin: 474px 58px; animation: footer-compass 4.2s linear infinite; }
+      @keyframes footer-compass { to { transform: rotate(360deg); } }
     }
   </style>
   <path d="M0 0H1000L976 90H0Z" fill="#101d2a"/>
   <path d="M0 66L342 41L313 49L423 47L0 88Z" fill="#ed4939"/>
   <path d="M677 9L1000 0L985 36L972 41L979 13Z" fill="#80d2cf"/>
   <path class="footer-stroke" d="M0 82L417 48" fill="none" stroke="#f6e5c7" stroke-width="2.2" opacity="0"/>
+  <path class="footer-compass" d="M474 39L478 54L493 58L478 62L474 77L470 62L455 58L470 54Z" fill="#80d2cf"/>
   <text x="952" y="57" text-anchor="end" fill="#fbf0d9" font-family="Georgia, serif" font-size="32" font-style="italic">Finis coronat opus.</text>
 </svg>

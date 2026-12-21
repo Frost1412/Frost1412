@@ -11,6 +11,8 @@
       .edge-mark { animation: edge-mark 4.4s ease-in-out 1.11s infinite; }
       @keyframes engraving { 0% { stroke-dashoffset: 80; opacity: 0; } 18%,60% { opacity: .65; } 85%,100% { stroke-dashoffset: -620; opacity: 0; } }
       @keyframes edge-mark { 0%,100% { opacity: .62; } 46% { opacity: 1; } }
+      .ink-flecks { animation: ink-flecks 3.8s ease-in-out infinite alternate; }
+      @keyframes ink-flecks { from { opacity: .14; transform: translateX(30px); } to { opacity: .64; transform: translateX(-36px); } }
     }
   </style>
   <defs>
@@ -24,6 +26,7 @@
   <path d="M10 15L601 6L388 11L0 24Z" fill="#80d2cf"/>
   <path d="M0 31L627 18L617 75L0 90Z" fill="#101d2a"/>
   <text class="banner-title" x="40" y="75" transform="rotate(-2 40 75)" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="62" letter-spacing="-2" fill="#fbf0d9">Calendar</text>
+  <path class="ink-flecks" fill="#86d0cb" opacity=".34" d="M673 20L765 14L748 19L684 24ZM646 79L718 70L701 77L638 85ZM871 81L962 73L946 81L857 89Z"/>
   <text class="banner-caption" x="951" y="62" text-anchor="end" font-family="Consolas, monospace" font-weight="bold" font-size="24" fill="#e8e9dc">GITHUB ACTIVITY</text>
   <path class="engraving" d="M0 98L613 66" fill="none" stroke="#fbf0d9" stroke-width="2.5" opacity="0"/>
   <path class="edge-mark" d="M975 25L989 24L977 76L963 86Z" fill="#80d2cf"/>

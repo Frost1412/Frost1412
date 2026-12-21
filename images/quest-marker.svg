@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .orbit { transform-origin: 12px 12px; animation: orbit 3s linear infinite; }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+    }
+  </style>
+  <circle class="orbit" cx="12" cy="12" r="9" fill="none" stroke="#73c9c7" stroke-width="2" stroke-dasharray="12 5 3 8"/>
+  <path d="M12 5L14 10L19 12L14 14L12 19L10 14L5 12L10 10Z" fill="#ee6a52"/>
+</svg>

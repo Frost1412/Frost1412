@@ -24,7 +24,9 @@
   <img src="images/sec-prologvs.svg" alt="Journal" width="100%" />
 </p>
 
-> *Per aspera ad astra.* From FIT HANU to the baroque stone of Lecce.
+<p align="center">
+  <img src="images/journal-route.svg" alt="Per aspera ad astra. From FIT HANU to the baroque stone of Lecce." width="100%" />
+</p>
 
 I’m **Kaiser Kim**, a master’s student at the **University of Salento**. I build study tools, experiment with speech emotion recognition, and design things from models, games, to even a whole project.
 
@@ -51,16 +53,16 @@ I’m **Kaiser Kim**, a master’s student at the **University of Salento**. I b
 </p>
 
 <details>
-<summary><b>❖ Side Quests &amp; Web Artifacts</b></summary>
+<summary><img src="images/quest-marker.svg" alt="" width="16" height="16" /> <b>Side Quests &amp; Web Artifacts</b></summary>
 <br/>
 
 | Contract | Discipline | Briefing |
 | :--- | :--- | :--- |
-| ✦ **[EBU2024](https://github.com/Frost1412/EBU2024)** | `HTML` | E-Business final campaign project |
-| ✦ **[Starbucks-clone-project](https://github.com/Frost1412/Starbucks-clone-project)** | `HTML` · `CSS` | Frontend craft &amp; layout trial |
-| ✦ **[thiep_2026](https://github.com/Frost1412/thiep_2026)** | `CSS` | Bespoke invitation &amp; styling study |
-| ✦ **[forbidden_project](https://github.com/Frost1412/forbidden_project)** | `HTML` | *Cấm thuật* — experimental web craft |
-| ✦ **[Fr0sTByte12.github.io](https://github.com/Frost1412/Fr0sTByte12.github.io)** | `HTML` | Early personal citadel on GitHub Pages |
+| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[EBU2024](https://github.com/Frost1412/EBU2024)** | `HTML` | E-Business final campaign project |
+| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[Starbucks-clone-project](https://github.com/Frost1412/Starbucks-clone-project)** | `HTML` · `CSS` | Frontend craft &amp; layout trial |
+| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[thiep_2026](https://github.com/Frost1412/thiep_2026)** | `CSS` | Bespoke invitation &amp; styling study |
+| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[forbidden_project](https://github.com/Frost1412/forbidden_project)** | `HTML` | *Cấm thuật* — experimental web craft |
+| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[Fr0sTByte12.github.io](https://github.com/Frost1412/Fr0sTByte12.github.io)** | `HTML` | Early personal citadel on GitHub Pages |
 
 </details>
 

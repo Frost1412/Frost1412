@@ -5,6 +5,8 @@
       .glint { animation: glint 5.6s ease-out 1.24s infinite; }
       @keyframes settle { from { opacity: .4; transform: translateY(8px); } to { opacity: 1; transform: none; } }
       @keyframes glint { 0%,100% { opacity: 0; } 13%,55% { opacity: 0; } 34% { opacity: .52; } }
+      .edge-trace { stroke-dasharray: 26 194; animation: edge-trace 3s linear infinite; }
+      @keyframes edge-trace { to { stroke-dashoffset: -220; } }
     }
   </style>
   <g class="button">
@@ -16,5 +18,6 @@
     <text x="64" y="44" fill="#fbf0d9" font-family="'Segoe UI', sans-serif" font-size="32" font-weight="700">GitHub</text>
     <path d="M223 27H234V38M234 27L222 39" fill="none" stroke="#f2e7d2" stroke-width="2"/>
     <path class="glint" d="M69 9H228L215 13H68Z" fill="#f2e7d2" opacity="0"/>
+    <path class="edge-trace" d="M18 57H232" stroke="#f8e6c6" stroke-width="2.4" opacity=".7"/>
   </g>
 </svg>
