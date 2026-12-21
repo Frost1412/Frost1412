@@ -27,7 +27,7 @@
     <polygon points="676,0 686,0 658,184 648,184" fill="#2AA8A4" opacity="0.85"/>
 
     <!-- Left Stat -->
-    <text x="172" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#F2C14E" filter="url(#skGlow)">163</text>
+    <text x="172" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#F2C14E" filter="url(#skGlow)">208</text>
     <polygon points="56,98 288,98 280,124 48,124" fill="#F2E8D5"/>
     <text x="168" y="116" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">TOTAL CONTRIBUTIONS</text>
     <text x="168" y="148" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#DFCFAF">LAST 365 DAYS</text>
@@ -47,13 +47,13 @@
         <circle r="42" fill="none" stroke="#2AA8A4" stroke-width="1.2" stroke-dasharray="6 8"/>
       </g>
       <circle r="37" fill="#8B1228" stroke="#FFF4C4" stroke-width="2.2" filter="url(#skGlow)"/>
-      <text x="0" y="11" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#FFF4C4">5</text>
+      <text x="0" y="11" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#FFF4C4">12</text>
     </g>
     <text x="500" y="140" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="13" font-weight="bold" letter-spacing="2.4" fill="#F2C14E">CURRENT STREAK</text>
     <text x="500" y="159" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#2AA8A4">DAYS UNBROKEN</text>
 
     <!-- Right Stat -->
-    <text x="828" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#2AA8A4" filter="url(#skGlow)">5</text>
+    <text x="828" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="bold" fill="#2AA8A4" filter="url(#skGlow)">12</text>
     <polygon points="716,98 940,98 932,124 708,124" fill="#F2E8D5"/>
     <text x="824" y="116" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="2" fill="#0D0A0E">LONGEST STREAK</text>
     <text x="824" y="148" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#DFCFAF">DAYS RECORD</text>
