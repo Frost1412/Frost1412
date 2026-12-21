@@ -5,9 +5,9 @@
       <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
     <linearGradient id="bIgAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F2C14E"/>
-      <stop offset="50%" stop-color="#C41E3A"/>
-      <stop offset="100%" stop-color="#F2C14E"/>
+      <stop offset="0%" stop-color="#E0AF3E"/>
+      <stop offset="50%" stop-color="#B3262B"/>
+      <stop offset="100%" stop-color="#E0AF3E"/>
     </linearGradient>
     <linearGradient id="bIgSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
@@ -16,7 +16,7 @@
     </linearGradient>
     <clipPath id="bIgClip"><polygon points="16,4 256,4 244,62 4,62"/></clipPath>
   </defs>
-  <polygon points="18,8 258,8 246,65 6,65" fill="#F2C14E"/>
+  <polygon points="18,8 258,8 246,65 6,65" fill="#E0AF3E"/>
   <g clip-path="url(#bIgClip)">
     <polygon points="16,4 256,4 244,62 4,62" fill="url(#bIgBg)"/>
     <polygon points="16,4 62,4 50,62 4,62" fill="#F2E8D5"/>
@@ -30,7 +30,7 @@
         <animate attributeName="x" values="-80;320;-80" dur="5.6s" begin="1.6s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.4" fill="#F2C14E">CHRONICLE</text>
+    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.4" fill="#E0AF3E">CHRONICLE</text>
     <text x="150" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="16.5" font-weight="bold" letter-spacing="1.6" fill="#F2E8D5">INSTAGRAM</text>
   </g>
   <polygon points="16,4 256,4 244,62 4,62" fill="none" stroke="url(#bIgAccent)" stroke-width="2.2"/>

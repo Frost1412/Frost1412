@@ -5,9 +5,9 @@
       <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
     <linearGradient id="bFbAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C41E3A"/>
-      <stop offset="50%" stop-color="#2AA8A4"/>
-      <stop offset="100%" stop-color="#C41E3A"/>
+      <stop offset="0%" stop-color="#B3262B"/>
+      <stop offset="50%" stop-color="#3B6EA5"/>
+      <stop offset="100%" stop-color="#B3262B"/>
     </linearGradient>
     <linearGradient id="bFbSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
@@ -28,7 +28,7 @@
         <animate attributeName="x" values="-80;320;-80" dur="5.6s" begin="2.4s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.4" fill="#F2C14E">GUILD HALL</text>
+    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.4" fill="#E0AF3E">GUILD HALL</text>
     <text x="150" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" letter-spacing="1.6" fill="#F2E8D5">FACEBOOK</text>
   </g>
   <polygon points="16,4 256,4 244,62 4,62" fill="none" stroke="url(#bFbAccent)" stroke-width="2.2"/>

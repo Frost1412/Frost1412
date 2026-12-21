@@ -1,154 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="100%" role="img" aria-label="Archetype Awakening Monument - Seeker of Sagittarius">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 416" width="100%" role="img" aria-label="Archetype Awakening Monument - Seeker of Sagittarius">
   <defs>
     <linearGradient id="cpBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B090C"/>
-      <stop offset="50%" stop-color="#1A1219"/>
-      <stop offset="100%" stop-color="#0D0A0E"/>
+      <stop offset="0%" stop-color="#1A1413"/>
+      <stop offset="50%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#1A1214"/>
     </linearGradient>
-    <radialGradient id="cpCore" cx="50%" cy="50%" r="44%">
-      <stop offset="0%" stop-color="#2AA8A4" stop-opacity="0.34">
-        <animate attributeName="stop-opacity" values="0.22;0.48;0.22" dur="4.2s" repeatCount="indefinite"/>
+    <radialGradient id="cpRose" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#264A78" stop-opacity="0.48">
+        <animate attributeName="stop-opacity" values="0.34;0.58;0.34" dur="4.6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="48%" stop-color="#C41E3A" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0B090C" stop-opacity="0"/>
+      <stop offset="52%" stop-color="#8C191D" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#140F0E" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="cpGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9A6E14"/>
-      <stop offset="35%" stop-color="#FFF5C8">
+      <stop offset="0%" stop-color="#8C6214"/>
+      <stop offset="40%" stop-color="#FBF0C4">
         <animate attributeName="offset" values="0.10;0.90;0.10" dur="5.2s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="70%" stop-color="#F2C14E"/>
-      <stop offset="100%" stop-color="#7D5510"/>
+      <stop offset="72%" stop-color="#E0AF3E"/>
+      <stop offset="100%" stop-color="#765110"/>
     </linearGradient>
-    <linearGradient id="cpParchment" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F7EFE0"/>
-      <stop offset="100%" stop-color="#E1D0B0"/>
+    <linearGradient id="cpParch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F0E0"/>
+      <stop offset="100%" stop-color="#DCCBA8"/>
     </linearGradient>
-    <pattern id="cpDots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
-      <circle cx="4" cy="4" r="1.5" fill="#F2E8D5" opacity="0.16"/>
+    <pattern id="cpCross" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 0 12 L 12 0 M 0 0 L 12 12" stroke="#E0AF3E" stroke-width="0.6" opacity="0.10"/>
     </pattern>
     <filter id="cpGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="cpClip"><polygon points="18,0 1000,0 982,410 0,410"/></clipPath>
+    <clipPath id="cpClip"><polygon points="16,0 1000,0 984,416 0,416"/></clipPath>
   </defs>
 
   <g clip-path="url(#cpClip)">
-    <rect width="1000" height="410" fill="url(#cpBg)"/>
-    <rect width="1000" height="410" fill="url(#cpCore)"/>
-    <polygon points="0,0 320,0 180,410 0,410" fill="url(#cpDots)"/>
-    <polygon points="740,0 1000,0 1000,410 660,410" fill="url(#cpDots)"/>
+    <rect width="1000" height="416" fill="url(#cpBg)"/>
+    <rect width="1000" height="416" fill="url(#cpRose)"/>
+    <rect width="1000" height="416" fill="url(#cpCross)"/>
 
-    <!-- Diagonal Kinetic Slash Beams -->
-    <polygon points="160,0 184,0 24,410 0,410" fill="#C41E3A" opacity="0.82"/>
-    <polygon points="824,0 842,0 996,410 978,410" fill="#2AA8A4" opacity="0.58"/>
-    <line x1="205" y1="0" x2="45" y2="410" stroke="#F2C14E" stroke-width="1.4" opacity="0.55"/>
-    <line x1="802" y1="0" x2="958" y2="410" stroke="#F2C14E" stroke-width="1.4" opacity="0.55"/>
+    <!-- Heraldic Carmine & Cobalt Diagonal Banners -->
+    <polygon points="150,0 178,0 24,416 -4,416" fill="#B3262B" opacity="0.88"/>
+    <polygon points="826,0 850,0 998,416 974,416" fill="#264A78" opacity="0.82"/>
+    <line x1="196" y1="0" x2="42" y2="416" stroke="#E0AF3E" stroke-width="1.6" opacity="0.72"/>
+    <line x1="806" y1="0" x2="958" y2="416" stroke="#E0AF3E" stroke-width="1.6" opacity="0.72"/>
 
     <!-- Giant Watermark Roman Numeral -->
-    <text x="500" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="290" font-weight="bold" fill="#F2E8D5" opacity="0.045">
-      IX
-    </text>
+    <text x="500" y="295" text-anchor="middle" font-family="Georgia, serif" font-size="300" font-weight="bold" fill="#EFE4CA" opacity="0.045">IX</text>
 
-    <!-- Central Archetype Awakening Mandala -->
-    <g transform="translate(500, 204)">
-      <!-- Outer Rotating Arc Ring -->
+    <!-- CENTRAL STAINED-GLASS ARCHETYPE MANDALA -->
+    <g transform="translate(500, 206)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite"/>
-        <circle r="158" fill="none" stroke="url(#cpGold)" stroke-width="2" stroke-dasharray="36 12 10 12"/>
-        <circle r="144" fill="none" stroke="#F2E8D5" stroke-width="0.9" opacity="0.45"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="44s" repeatCount="indefinite"/>
+        <circle r="160" fill="none" stroke="url(#cpGold)" stroke-width="2.2" stroke-dasharray="28 10 8 10"/>
+        <circle r="144" fill="none" stroke="#EFE4CA" stroke-width="0.9" opacity="0.4"/>
       </g>
-      <!-- Counter-rotating Crimson Ring -->
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
-        <circle r="126" fill="none" stroke="#C41E3A" stroke-width="2.6" stroke-dasharray="52 16 8 16"/>
-        <polygon points="0,-136 7,-120 -7,-120" fill="#2AA8A4"/>
-        <polygon points="0,136 7,120 -7,120" fill="#2AA8A4"/>
-        <polygon points="136,0 120,7 120,-7" fill="#F2C14E"/>
-        <polygon points="-136,0 -120,7 -120,-7" fill="#F2C14E"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite"/>
+        <circle r="126" fill="none" stroke="#B3262B" stroke-width="3" stroke-dasharray="48 16 10 16"/>
+        <polygon points="0,-136 7,-120 -7,-120" fill="#3B6EA5"/>
+        <polygon points="0,136 7,120 -7,120" fill="#3B6EA5"/>
+        <polygon points="136,0 120,7 120,-7" fill="#E0AF3E"/>
+        <polygon points="-136,0 -120,7 -120,-7" fill="#E0AF3E"/>
       </g>
-      <!-- Overlapping Geometric Star (Archetype Sigil) + Expanding Shockwave -->
-      <circle r="48" fill="none" stroke="#2AA8A4" stroke-width="1.8">
-        <animate attributeName="r" values="48;154" dur="3.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.72;0" dur="3.0s" repeatCount="indefinite"/>
-      </circle>
-      <polygon points="0,-106 92,53 -92,53" fill="none" stroke="#2AA8A4" stroke-width="1.6" opacity="0.78">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+      <!-- Bosch/Da Vinci Overlapping Rotating Triangles -->
+      <polygon points="0,-106 92,53 -92,53" fill="none" stroke="#3B6EA5" stroke-width="1.8" opacity="0.88">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/>
       </polygon>
-      <polygon points="0,106 92,-53 -92,-53" fill="none" stroke="#F2C14E" stroke-width="1.6" opacity="0.88">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+      <polygon points="0,106 92,-53 -92,-53" fill="none" stroke="#E0AF3E" stroke-width="1.8" opacity="0.9">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
       </polygon>
-      <circle r="66" fill="#0B090C" fill-opacity="0.75" stroke="#F2C14E" stroke-width="2"/>
+      <circle r="64" fill="#140F0E" fill-opacity="0.85" stroke="#E0AF3E" stroke-width="2.2"/>
 
-      <!-- Rising Golden Sagittarius Arrow Aimed at Jupiter Star -->
+      <!-- Rising Gold Leaf Sagittarius Arrow + Carmine Heart -->
       <g filter="url(#cpGlow)">
-        <line x1="0" y1="88" x2="0" y2="-84" stroke="url(#cpGold)" stroke-width="4"/>
-        <polygon points="0,-116 -14,-74 0,-84 14,-74" fill="#F2C14E"/>
-        <polyline points="-14,68 0,52 14,68" fill="none" stroke="#F2E8D5" stroke-width="3"/>
-        <polyline points="-14,82 0,66 14,82" fill="none" stroke="#C41E3A" stroke-width="3"/>
-        <!-- Traveling Energy Pulse -->
-        <circle cx="0" cy="60" r="4.5" fill="#2AA8A4">
-          <animate attributeName="cy" values="72;-96" dur="2.2s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite"/>
+        <line x1="0" y1="88" x2="0" y2="-84" stroke="url(#cpGold)" stroke-width="4.2"/>
+        <polygon points="0,-118 -14,-74 0,-84 14,-74" fill="#E0AF3E"/>
+        <polyline points="-14,68 0,52 14,68" fill="none" stroke="#EFE4CA" stroke-width="3"/>
+        <polyline points="-14,82 0,66 14,82" fill="none" stroke="#B3262B" stroke-width="3"/>
+        <polygon points="0,-18 14,0 0,18 -14,0" fill="#B3262B" stroke="#FBF0C4" stroke-width="1.8"/>
+        <circle cx="0" cy="60" r="4.5" fill="#FBF0C4">
+          <animate attributeName="cy" values="74;-98" dur="2.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0" dur="2.4s" repeatCount="indefinite"/>
         </circle>
-        <!-- Central Core Diamond -->
-        <polygon points="0,-18 14,0 0,18 -14,0" fill="#2AA8A4" stroke="#FFF4C4" stroke-width="1.8"/>
       </g>
     </g>
 
-    <!-- Left Slanted Awakening Callout Card -->
-    <g transform="translate(54, 114)">
-      <polygon points="10,0 282,0 264,178 -8,178" fill="#130E15" fill-opacity="0.92" stroke="#F2C14E" stroke-width="2"/>
-      <polygon points="10,0 282,0 278,34 6,34" fill="#C41E3A"/>
-      <text x="142" y="22" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="2.8" fill="#FFF4C4">ARCHETYPE AWAKENED</text>
-      <text x="20" y="68" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#F2E8D5">SEEKER OF</text>
-      <text x="20" y="96" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#F2C14E">SAGITTARIUS</text>
-      <line x1="18" y1="112" x2="242" y2="112" stroke="#2AA8A4" stroke-width="1.5"/>
-      <text x="18" y="136" font-family="Consolas, monospace" font-size="11.5" fill="#F2E8D5">LINEAGE: AI &amp; FULL-STACK</text>
-      <text x="18" y="156" font-family="Consolas, monospace" font-size="11.5" fill="#2AA8A4">CREST: ムーン · JUPITER ♐</text>
+    <!-- Left Ink Manifesto Card -->
+    <g transform="translate(52, 114)">
+      <polygon points="14,6 286,6 268,184 -4,184" fill="#B3262B"/>
+      <polygon points="10,0 282,0 264,178 -8,178" fill="#1A1413" stroke="#E0AF3E" stroke-width="2"/>
+      <polygon points="10,0 282,0 278,34 6,34" fill="#264A78"/>
+      <text x="142" y="22" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="2.8" fill="#FBF0C4">ARCHETYPE AWAKENED</text>
+      <text x="20" y="68" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#EFE4CA">SEEKER OF</text>
+      <text x="20" y="96" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#E0AF3E">SAGITTARIUS</text>
+      <line x1="18" y1="112" x2="242" y2="112" stroke="#B3262B" stroke-width="1.8"/>
+      <text x="18" y="136" font-family="Consolas, monospace" font-size="11.5" fill="#EFE4CA">LINEAGE: AI &amp; FULL-STACK</text>
+      <text x="18" y="156" font-family="Consolas, monospace" font-size="11.5" fill="#F5D98B">CREST: ムーン · JUPITER ♐</text>
     </g>
 
-    <!-- Right Slanted Motto & Decree Card -->
+    <!-- Right Sunlit Parchment Royal Decree Card -->
     <g transform="translate(674, 114)">
-      <polygon points="18,0 286,0 268,178 0,178" fill="url(#cpParchment)" stroke="#0B090C" stroke-width="2.5"/>
-      <polygon points="18,0 286,0 282,34 14,34" fill="#0B090C"/>
-      <text x="148" y="22" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="2.8" fill="#F2C14E">ROYAL DECREE · IX</text>
-      <text x="26" y="68" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#0B090C">"Fantasy is not an</text>
-      <text x="26" y="92" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#0B090C">escape — it is the</text>
-      <text x="26" y="116" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#8B1228">blueprint we build."</text>
-      <line x1="22" y1="132" x2="246" y2="132" stroke="#C41E3A" stroke-width="1.6"/>
-      <text x="22" y="156" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#1D6F72">FROM HANU TO SALENTO →</text>
+      <polygon points="22,6 290,6 272,184 4,184" fill="#1A1413"/>
+      <polygon points="18,0 286,0 268,178 0,178" fill="url(#cpParch)" stroke="#1A1413" stroke-width="2.4"/>
+      <polygon points="18,0 286,0 282,34 14,34" fill="#8C191D"/>
+      <text x="148" y="22" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="2.8" fill="#FBF0C4">ROYAL DECREE · IX</text>
+      <text x="26" y="68" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#1A1413">"Fantasy is not an</text>
+      <text x="26" y="92" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#1A1413">escape — it is the</text>
+      <text x="26" y="116" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#8C191D">blueprint we build."</text>
+      <line x1="22" y1="132" x2="246" y2="132" stroke="#264A78" stroke-width="1.8"/>
+      <text x="22" y="156" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#264A78">FROM HANU TO SALENTO →</text>
     </g>
 
-    <!-- Top & Bottom Slanted Section Tags -->
+    <!-- Top & Bottom Stamps -->
     <g transform="translate(500, 26)">
-      <polygon points="-150,-14 150,-14 138,14 -162,14" fill="#F2E8D5" stroke="#0B090C" stroke-width="2"/>
-      <text x="-6" y="5" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="3.5" fill="#0B090C">
-        ARCHETYPE MONUMENT
-      </text>
+      <polygon points="-152,-14 152,-14 140,14 -164,14" fill="#EFE4CA" stroke="#1A1413" stroke-width="2.2"/>
+      <text x="-6" y="5" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="3.5" fill="#1A1413">ARCHETYPE MONUMENT</text>
+    </g>
+    <g transform="translate(500, 390)">
+      <polygon points="-196,-13 196,-13 186,13 -206,13" fill="#8C191D" stroke="#E0AF3E" stroke-width="1.4"/>
+      <text x="-5" y="4.5" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="2.8" fill="#FBF0C4">ILLUMINATED CODEX · SYNCHRONIZED</text>
     </g>
 
-    <g transform="translate(500, 384)">
-      <polygon points="-190,-13 190,-13 180,13 -200,13" fill="#8B1228" stroke="#F2C14E" stroke-width="1.4"/>
-      <text x="-5" y="4.5" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="2.8" fill="#FFF4C4">
-        MAGLA RESONANCE · SYNCHRONIZED
-      </text>
-    </g>
-
-    <!-- Outer Slanted Border + Overdrive Laser Border Tracer -->
-    <polygon points="24,8 992,8 976,402 8,402" fill="none" stroke="url(#cpGold)" stroke-width="2" opacity="0.62"/>
-    <polygon points="24,8 992,8 976,402 8,402" fill="none" stroke="#FFF4C4" stroke-width="2.8" stroke-dasharray="160 2580">
-      <animate attributeName="stroke-dashoffset" from="0" to="-2740" dur="4.6s" repeatCount="indefinite"/>
-    </polygon>
-    <!-- Flying Magla Crystal Shards -->
-    <polygon points="0,-6 4,0 0,6 -4,0" fill="#2AA8A4" filter="url(#cpGlow)">
-      <animateMotion path="M 380 390 L 460 22" dur="5.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0" dur="5.2s" repeatCount="indefinite"/>
-    </polygon>
-    <polygon points="0,-6 4,0 0,6 -4,0" fill="#F2C14E" filter="url(#cpGlow)">
-      <animateMotion path="M 640 390 L 560 24" dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
-    </polygon>
+    <polygon points="24,8 992,8 976,408 8,408" fill="none" stroke="url(#cpGold)" stroke-width="2"/>
   </g>
 </svg>

@@ -1,285 +1,251 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" role="img" aria-label="Royal Tournament Proclamation - Kaiser Kim / Frost1412">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="100%" role="img" aria-label="Kaiser Kim - Royal Tournament Sky Proclamation">
   <defs>
-    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09070A"/>
-      <stop offset="48%" stop-color="#171118"/>
-      <stop offset="100%" stop-color="#0B090C"/>
+    <!-- Authentic Metaphor: ReFantazio Illuminated Manuscript Palette -->
+    <linearGradient id="hParch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F0E0"/>
+      <stop offset="52%" stop-color="#EFE4CA"/>
+      <stop offset="100%" stop-color="#DCCBA8"/>
     </linearGradient>
-
-    <radialGradient id="hMaglaGlow" cx="76%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#2AA8A4" stop-opacity="0.34">
-        <animate attributeName="stop-opacity" values="0.22;0.42;0.22" dur="4.8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="55%" stop-color="#1D6F72" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#09070A" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="hCrimsonGlow" cx="22%" cy="62%" r="48%">
-      <stop offset="0%" stop-color="#C41E3A" stop-opacity="0.44">
-        <animate attributeName="stop-opacity" values="0.32;0.54;0.32" dur="5.2s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="55%" stop-color="#8B1228" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#09070A" stop-opacity="0"/>
-    </radialGradient>
-
+    <linearGradient id="hInk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1716"/>
+      <stop offset="55%" stop-color="#140F0E"/>
+      <stop offset="100%" stop-color="#211819"/>
+    </linearGradient>
     <linearGradient id="hGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9A6E14"/>
-      <stop offset="28%" stop-color="#F2C14E"/>
-      <stop offset="50%" stop-color="#FFF5C8">
-        <animate attributeName="offset" values="0.10;0.90;0.10" dur="4.6s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#8C6214"/>
+      <stop offset="32%" stop-color="#E0AF3E"/>
+      <stop offset="52%" stop-color="#FBF0C4">
+        <animate attributeName="offset" values="0.12;0.88;0.12" dur="5.2s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="74%" stop-color="#D4A024"/>
-      <stop offset="100%" stop-color="#7D5510"/>
+      <stop offset="76%" stop-color="#C4912A"/>
+      <stop offset="100%" stop-color="#765110"/>
     </linearGradient>
-
-    <linearGradient id="hCrimsonSlash" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6A0B1C"/>
-      <stop offset="45%" stop-color="#C41E3A"/>
-      <stop offset="78%" stop-color="#FF3B5C"/>
-      <stop offset="100%" stop-color="#8B1228"/>
+    <linearGradient id="hCarmine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7D1418"/>
+      <stop offset="48%" stop-color="#B3262B"/>
+      <stop offset="82%" stop-color="#D63B32"/>
+      <stop offset="100%" stop-color="#8C191D"/>
     </linearGradient>
-
-    <linearGradient id="hParchment" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F7EFE0"/>
-      <stop offset="65%" stop-color="#F2E8D5"/>
-      <stop offset="100%" stop-color="#DFCFAF"/>
+    <linearGradient id="hCobalt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B6EA5"/>
+      <stop offset="100%" stop-color="#1B3456"/>
     </linearGradient>
-
     <linearGradient id="hSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFF4C4" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FBF0C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FBF0C4" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FBF0C4" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Ben-Day Halftone Pattern (Light Ivory) -->
-    <pattern id="hHalftoneIvory" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
-      <circle cx="3" cy="3" r="1.45" fill="#F2E8D5" opacity="0.22"/>
-      <circle cx="8" cy="8" r="1.15" fill="#F2E8D5" opacity="0.14"/>
+    <!-- Woodcut Cross-Hatching Engraving Pattern -->
+    <pattern id="hCross" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 0 10 L 10 0 M -2 2 L 2 -2 M 8 12 L 12 8" stroke="#1A1413" stroke-width="0.65" opacity="0.13"/>
+    </pattern>
+    <pattern id="hCrossLight" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 0 12 L 12 0 M 0 0 L 12 12" stroke="#E0AF3E" stroke-width="0.55" opacity="0.08"/>
+    </pattern>
+    <pattern id="hHalftone" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
+      <circle cx="3" cy="3" r="1.5" fill="#B3262B" opacity="0.20"/>
     </pattern>
 
-    <!-- Ben-Day Halftone Pattern (Crimson) -->
-    <pattern id="hHalftoneCrimson" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
-      <circle cx="4" cy="4" r="1.9" fill="#C41E3A" opacity="0.34"/>
-      <circle cx="10" cy="10" r="1.2" fill="#8B1228" opacity="0.22"/>
-    </pattern>
-
-    <!-- Diagonal Hatch Lines -->
-    <pattern id="hHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
-      <line x1="0" y1="0" x2="0" y2="8" stroke="#F2C14E" stroke-width="1" opacity="0.12"/>
-    </pattern>
-
-    <filter id="hGlowGold" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.2" result="b"/>
+    <!-- Tactile Paper Grain Filter -->
+    <filter id="hGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.07  0 0 0 0 0.05  0 0 0 0.09 0" in="n" result="g"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge>
+    </filter>
+    <filter id="hGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="hGlowTeal" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-
-    <clipPath id="hFrame">
-      <polygon points="0,0 1200,0 1200,418 1172,440 0,440"/>
-    </clipPath>
+    <clipPath id="hOuter"><polygon points="0,0 1200,0 1200,444 1170,456 0,456"/></clipPath>
   </defs>
 
-  <g clip-path="url(#hFrame)">
-    <!-- Base Obsidian Canvas + Dual Radial Auras -->
-    <rect width="1200" height="440" fill="url(#hBg)"/>
-    <rect width="1200" height="440" fill="url(#hCrimsonGlow)"/>
-    <rect width="1200" height="440" fill="url(#hMaglaGlow)"/>
+  <g clip-path="url(#hOuter)">
+    <!-- BASE: Split Illuminated Parchment Left × Woodcut Ink Right -->
+    <rect width="1200" height="456" fill="url(#hInk)"/>
+    <rect width="1200" height="456" fill="url(#hCrossLight)"/>
 
-    <!-- Kinetic Background Halftone Zones -->
-    <polygon points="0,0 560,0 380,440 0,440" fill="url(#hHalftoneCrimson)"/>
-    <polygon points="790,0 1200,0 1200,440 620,440" fill="url(#hHalftoneIvory)"/>
-    <rect x="0" y="0" width="1200" height="440" fill="url(#hHatch)" opacity="0.6"/>
+    <!-- Massive Torn-Edge Sunlit Parchment Manifesto occupying left 62% -->
+    <polygon points="0,0 778,0 756,42 768,94 740,148 754,212 722,272 738,338 700,404 718,456 0,456" fill="url(#hParch)"/>
+    <polygon points="0,0 778,0 756,42 768,94 740,148 754,212 722,272 738,338 700,404 718,456 0,456" fill="url(#hCross)"/>
+    <polygon points="0,0 310,0 190,456 0,456" fill="url(#hHalftone)"/>
 
-    <!-- Giant Ghost Background Typography -->
-    <text x="-18" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="250" font-weight="bold" letter-spacing="10" fill="#F2E8D5" opacity="0.055" transform="skewX(-12)">
-      ROYAL
-    </text>
-    <text x="595" y="405" font-family="Georgia, 'Times New Roman', serif" font-size="145" font-weight="bold" letter-spacing="8" fill="#C41E3A" opacity="0.09" transform="skewX(-10)">
-      CODEX
-    </text>
+    <!-- Torn Carmine & Gold Brush Seam Dividing Light & Dark -->
+    <polygon points="774,0 792,0 770,46 782,98 754,152 768,216 736,276 752,342 714,408 732,456 712,456 694,404 732,338 716,272 748,212 734,148 762,94 750,42" fill="url(#hCarmine)"/>
+    <polyline points="798,0 776,48 788,100 760,154 774,218 742,278 758,344 720,410 738,456" fill="none" stroke="url(#hGold)" stroke-width="3.2"/>
 
-    <!-- All-Out Attack Radial Burst Lines Behind Crown -->
-    <g transform="translate(935, 222)" opacity="0.16" stroke="#F2C14E" stroke-width="1.4">
-      <line x1="-260" y1="0" x2="260" y2="0"/>
-      <line x1="0" y1="-260" x2="0" y2="260"/>
-      <line x1="-220" y1="-160" x2="220" y2="160"/>
-      <line x1="-220" y1="160" x2="220" y2="-160"/>
-      <line x1="-130" y1="-240" x2="130" y2="240" stroke="#2AA8A4"/>
-      <line x1="-240" y1="90" x2="240" y2="-90" stroke="#C41E3A"/>
-      <animateTransform attributeName="transform" type="rotate" from="0 935 222" to="360 935 222" dur="42s" repeatCount="indefinite"/>
-    </g>
+    <!-- Giant Woodcut Watermark Numerals on Parchment -->
+    <text x="16" y="290" font-family="Georgia, serif" font-size="250" font-weight="bold" fill="#1A1413" opacity="0.045" transform="skewX(-10)">XIV</text>
+    <text x="415" y="420" font-family="Georgia, serif" font-size="112" font-weight="bold" fill="#B3262B" opacity="0.09" transform="skewX(-8)">CODEX</text>
 
-    <!-- Asymmetric Torn/Diagonal Ink & Crimson Slashes -->
-    <polygon points="740,-10 1220,-10 1220,450 560,450" fill="#130E15" opacity="0.72"/>
-    <polygon points="722,-10 742,-10 562,450 542,450" fill="url(#hCrimsonSlash)"/>
-    <polygon points="752,-10 760,-10 580,450 572,450" fill="#F2C14E" opacity="0.85"/>
-    <polygon points="772,-10 777,-10 597,450 592,450" fill="#2AA8A4" opacity="0.75">
-      <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.4s" repeatCount="indefinite"/>
-    </polygon>
+    <!-- Painterly Ink & Carmine Splatters -->
+    <polygon points="34,36 68,24 54,48 80,46 48,66 26,52" fill="#B3262B" opacity="0.58"/>
+    <circle cx="88" cy="40" r="3.5" fill="#1A1413" opacity="0.65"/>
+    <circle cx="22" cy="70" r="2.6" fill="#264A78" opacity="0.72"/>
+    <path d="M 0 398 L 56 390 L 38 412 L 106 402 L 82 426 L 154 418 L 122 456 L 0 456 Z" fill="#1A1413" opacity="0.16"/>
+    <polygon points="622,102 658,88 644,112 674,108 638,128 614,114" fill="#264A78" opacity="0.34"/>
+    <circle cx="678" cy="96" r="4" fill="#B3262B" opacity="0.55"/>
 
-    <!-- Top Edge Kinetic Slash Banner -->
-    <polygon points="0,0 1200,0 1200,12 0,12" fill="url(#hGold)"/>
-    <polygon points="0,12 420,12 396,24 0,24" fill="#C41E3A"/>
-    <polygon points="880,12 1200,12 1200,24 856,24" fill="#2AA8A4"/>
+    <!-- Top Heraldic Trim Bar -->
+    <polygon points="0,0 1200,0 1200,11 0,11" fill="url(#hGold)"/>
+    <rect x="0" y="11" width="380" height="7" fill="#B3262B"/>
+    <rect x="820" y="11" width="380" height="7" fill="#264A78"/>
 
-    <!-- RIGHT SIDE: Kinetic Archetype Halo & Royal Crown Emblem -->
-    <g transform="translate(935, 222)">
-      <!-- Pulsing Core Halo -->
-      <circle r="158" fill="none" stroke="#2AA8A4" stroke-width="1.2" opacity="0.28"/>
-      <circle r="142" fill="#0B090C" fill-opacity="0.45" stroke="url(#hGold)" stroke-width="2.4" stroke-dasharray="28 10 8 10">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite"/>
+    <!-- RIGHT SIDE: STAINED-GLASS ROSE WINDOW + WINGED SEEKER ARCHETYPE CREST -->
+    <g transform="translate(968, 240)">
+      <!-- Glowing Cathedral Rose Window Backplate -->
+      <circle r="172" fill="#264A78" opacity="0.18">
+        <animate attributeName="opacity" values="0.14;0.26;0.14" dur="5.2s" repeatCount="indefinite"/>
       </circle>
-      <!-- Counter-rotating Archetype Compass Ring -->
+      <!-- Outer Rotating Stained-Glass Zodiac Ring -->
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
-        <circle r="118" fill="none" stroke="#C41E3A" stroke-width="3" stroke-dasharray="60 18 12 18"/>
-        <polygon points="0,-130 8,-112 -8,-112" fill="#F2C14E"/>
-        <polygon points="0,130 8,112 -8,112" fill="#F2C14E"/>
-        <polygon points="130,0 112,8 112,-8" fill="#2AA8A4"/>
-        <polygon points="-130,0 -112,8 -112,-8" fill="#2AA8A4"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="58s" repeatCount="indefinite"/>
+        <circle r="160" fill="none" stroke="url(#hGold)" stroke-width="2.4" stroke-dasharray="22 8 6 8"/>
+        <circle r="144" fill="none" stroke="#B3262B" stroke-width="1.8" stroke-dasharray="40 12"/>
+        <g stroke="#E0AF3E" stroke-width="1" opacity="0.55">
+          <line x1="0" y1="-160" x2="0" y2="160"/><line x1="-160" y1="0" x2="160" y2="0"/>
+          <line x1="-113" y1="-113" x2="113" y2="113"/><line x1="-113" y1="113" x2="113" y2="-113"/>
+        </g>
+        <polygon points="0,-166 7,-150 -7,-150" fill="#E0AF3E"/>
+        <polygon points="0,166 7,150 -7,150" fill="#E0AF3E"/>
+        <polygon points="166,0 150,7 150,-7" fill="#B3262B"/>
+        <polygon points="-166,0 -150,7 -150,-7" fill="#B3262B"/>
       </g>
-      <!-- Tilted Square Frame inside Halo (Soejima diamond geometry) -->
-      <g transform="rotate(45)">
-        <rect x="-76" y="-76" width="152" height="152" fill="none" stroke="#F2E8D5" stroke-width="1.5" opacity="0.65"/>
-        <rect x="-66" y="-66" width="132" height="132" fill="none" stroke="#F2C14E" stroke-width="1" stroke-dasharray="6 4"/>
+
+      <!-- Counter-rotating Cathedral Tracery Diamond -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="38s" repeatCount="indefinite"/>
+        <rect x="-86" y="-86" width="172" height="172" fill="none" stroke="#EFE4CA" stroke-width="1.5" opacity="0.52"/>
+        <rect x="-74" y="-74" width="148" height="148" fill="none" stroke="#3B6EA5" stroke-width="1.6" stroke-dasharray="10 6"/>
       </g>
-      <!-- Inner Stylized Royal Crown + Sagittarius Arrowhead -->
-      <g filter="url(#hGlowGold)">
-        <polygon points="0,-68 18,-18 58,-44 36,16 48,32 -48,32 -36,16 -58,-44 -18,-18" fill="url(#hGold)" stroke="#09070A" stroke-width="2.5"/>
-        <rect x="-46" y="38" width="92" height="12" fill="#F2E8D5"/>
-        <polygon points="-38,54 38,54 32,62 -32,62" fill="#C41E3A"/>
-        <!-- Glowing Teal Core Gem -->
-        <polygon points="0,-24 12,-2 0,20 -12,-2" fill="#2AA8A4" filter="url(#hGlowTeal)">
-          <animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" repeatCount="indefinite"/>
+
+      <!-- Stylized Winged Seeker Archetype Emblem (Bosch × Da Vinci Mechanical-Angel Crest) -->
+      <g filter="url(#hGlow)">
+        <!-- Left Wing Feathers -->
+        <polygon points="-24,-10 -122,-58 -92,-12 -136,-6 -88,16 -114,42 -58,28 -28,22" fill="#EFE4CA" stroke="#1A1413" stroke-width="2.2"/>
+        <polygon points="-36,0 -96,-34 -74,0 -98,14 -52,18" fill="url(#hCobalt)" opacity="0.88"/>
+        <!-- Right Wing Feathers -->
+        <polygon points="24,-10 122,-58 92,-12 136,-6 88,16 114,42 58,28 28,22" fill="#EFE4CA" stroke="#1A1413" stroke-width="2.2"/>
+        <polygon points="36,0 96,-34 74,0 98,14 52,18" fill="url(#hCobalt)" opacity="0.88"/>
+        <!-- Central Gold Leaf Spear / Sagittarius Crown -->
+        <polygon points="0,-96 22,-32 54,-52 34,12 42,32 -42,32 -34,12 -54,-52 -22,-32" fill="url(#hGold)" stroke="#1A1413" stroke-width="2.4"/>
+        <line x1="0" y1="-112" x2="0" y2="96" stroke="#1A1413" stroke-width="3.2"/>
+        <polygon points="0,-122 -10,-94 10,-94" fill="#B3262B" stroke="#FBF0C4" stroke-width="1.2"/>
+        <!-- Royal Carmine Heart Jewel -->
+        <polygon points="0,-24 14,-2 0,20 -14,-2" fill="#B3262B" stroke="#FBF0C4" stroke-width="2">
+          <animate attributeName="opacity" values="0.78;1;0.78" dur="2.4s" repeatCount="indefinite"/>
         </polygon>
-        <polygon points="0,-16 6,-2 0,12 -6,-2" fill="#FFF5C8"/>
+        <polygon points="0,-14 7,-2 0,10 -7,-2" fill="#FBF0C4"/>
       </g>
-      <!-- Vertical Spear / Arrow Axis -->
-      <line x1="0" y1="-172" x2="0" y2="172" stroke="#F2C14E" stroke-width="1.2" opacity="0.45"/>
-      <polygon points="0,-176 -6,-162 6,-162" fill="#F2C14E"/>
-      <!-- Japanese Katakana Crest Badge -->
-      <g transform="translate(88, 92) rotate(-6)">
-        <polygon points="-44,-18 44,-18 36,18 -52,18" fill="url(#hParchment)" stroke="#09070A" stroke-width="2"/>
-        <text x="-4" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" letter-spacing="2" fill="#09070A">ムーン ♐</text>
+
+      <!-- Wax Seal Stamp XIV -->
+      <g transform="translate(-118, -108)">
+        <circle r="30" fill="#8C191D" stroke="#B3262B" stroke-width="3.5"/>
+        <circle r="22" fill="none" stroke="#F5D98B" stroke-width="1.3" stroke-dasharray="3 2"/>
+        <text x="0" y="5" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="1" fill="#FBF0C4">XIV</text>
       </g>
-      <!-- Wax Seal Stamp -->
-      <g transform="translate(-104, -100)">
-        <circle r="28" fill="#8B1228" stroke="#C41E3A" stroke-width="3"/>
-        <circle r="21" fill="none" stroke="#F2C14E" stroke-width="1.2" stroke-dasharray="3 2"/>
-        <text x="0" y="5" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" letter-spacing="1" fill="#FFF4C4">XIV</text>
+      <!-- Katakana Seal Badge -->
+      <g transform="translate(106, 114) rotate(-5)">
+        <polygon points="-48,-20 48,-20 40,20 -56,20" fill="#EFE4CA" stroke="#1A1413" stroke-width="2.4"/>
+        <text x="-4" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" letter-spacing="2" fill="#1A1413">ムーン ♐</text>
       </g>
     </g>
 
-    <!-- LEFT SIDE: Proclamation Stacked Panels -->
-    <!-- Top Status Ribbon (Skewed Parchment) -->
-    <g transform="translate(46, 52)">
-      <polygon points="0,0 416,0 400,32 -14,32" fill="url(#hParchment)" stroke="#09070A" stroke-width="2"/>
-      <polygon points="0,0 16,0 2,32 -14,32" fill="#C41E3A"/>
-      <circle cx="30" cy="16" r="5" fill="#2AA8A4">
-        <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-      <text x="44" y="21" font-family="'Segoe UI', Impact, sans-serif" font-size="12.5" font-weight="bold" letter-spacing="3.2" fill="#09070A">
+    <!-- TOP-RIGHT METAPHOR HUD DATE / WEATHER STRIP -->
+    <g transform="translate(838, 22)">
+      <polygon points="10,0 350,0 338,34 -2,34" fill="#EFE4CA" stroke="#1A1413" stroke-width="2.2"/>
+      <polygon points="10,0 92,0 80,34 -2,34" fill="#B3262B"/>
+      <text x="41" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#FBF0C4">12/21</text>
+      <text x="150" y="21" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#1A1413">MON · LECCE</text>
+      <circle cx="226" cy="17" r="6" fill="#E0AF3E" stroke="#1A1413" stroke-width="1.3"/>
+      <text x="282" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#264A78">CLEAR</text>
+    </g>
+
+    <!-- LEFT SIDE: ILLUMINATED PUNK PROCLAMATION ON PARCHMENT -->
+    <g transform="translate(46, 46)">
+      <polygon points="8,0 442,0 426,34 -8,34" fill="#1A1413"/>
+      <polygon points="8,0 26,0 10,34 -8,34" fill="#B3262B"/>
+      <text x="224" y="22" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="12" font-weight="bold" letter-spacing="3.2" fill="#F5D98B">
         ROYAL TOURNAMENT · PROCLAMATION
       </text>
     </g>
 
-    <!-- Giant Stylized Hero Name (Chromatic Split Atlus Glitch + Layered Ink Shadow) -->
-    <g transform="translate(48, 178)">
-      <text x="-5" y="-3" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="bold" letter-spacing="4" fill="#2AA8A4" opacity="0.58" transform="skewX(-8)">
-        KAISER KIM
-        <animate attributeName="x" values="-4;-8;-3;-4" dur="3.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.35;0.78;0.35" dur="3.6s" repeatCount="indefinite"/>
-      </text>
-      <text x="6" y="6" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="bold" letter-spacing="4" fill="#C41E3A" opacity="0.92" transform="skewX(-8)">
-        KAISER KIM
-        <animate attributeName="x" values="5;9;4;5" dur="3.6s" repeatCount="indefinite"/>
-      </text>
-      <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="bold" letter-spacing="4" fill="#F2E8D5" stroke="#09070A" stroke-width="2" transform="skewX(-8)">
-        KAISER KIM
+    <!-- Giant Punk-Woodcut Stacked Hero Title -->
+    <g transform="translate(46, 184)">
+      <text x="7" y="7" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="bold" letter-spacing="3" fill="#B3262B" transform="skewX(-8)">KAISER KIM</text>
+      <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="bold" letter-spacing="3" fill="#1A1413" stroke="#EFE4CA" stroke-width="1.2" transform="skewX(-8)">KAISER KIM</text>
+      <!-- Dry-brush strike highlight behind letter -->
+      <polygon points="434,-74 470,-78 462,-56 426,-52" fill="#E0AF3E" opacity="0.65"/>
+    </g>
+
+    <!-- Heraldic Cobalt & Carmine Banner Strip -->
+    <g transform="translate(38, 204)">
+      <polygon points="0,0 598,0 582,26 -14,26" fill="#264A78"/>
+      <polygon points="590,0 612,0 596,26 574,26" fill="#B3262B"/>
+      <polygon points="620,0 636,0 620,26 604,26" fill="#E0AF3E"/>
+      <text x="18" y="17.5" font-family="Consolas, monospace" font-size="12" font-weight="bold" letter-spacing="2.6" fill="#FBF0C4">
+        @FROST1412  //  SEEKER ARCHETYPE  //  SALENTO, ITALY
       </text>
     </g>
 
-    <!-- Crimson Slash Underline Bar -->
-    <g transform="translate(38, 198)">
-      <polygon points="0,0 595,0 578,18 -14,18" fill="url(#hCrimsonSlash)"/>
-      <polygon points="586,0 604,0 587,18 569,18" fill="#F2C14E"/>
-      <polygon points="612,0 626,0 609,18 595,18" fill="#2AA8A4"/>
-      <text x="16" y="13.5" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" letter-spacing="2.8" fill="#FFF4C4">
-        @FROST1412  //  SEEKER ARCHETYPE  //  LECCE, ITALY
-      </text>
-    </g>
-
-    <!-- Secondary Manifesto Text -->
-    <g transform="translate(48, 260)">
-      <text x="0" y="0" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F2C14E" filter="url(#hGlowGold)">
+    <!-- Dark Ink Manifesto Copy on Light Parchment -->
+    <g transform="translate(46, 268)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="23" font-weight="bold" fill="#8C191D">
         Master's Scholar · University of Salento
       </text>
-      <text x="0" y="32" font-family="'Segoe UI', sans-serif" font-size="15.5" letter-spacing="0.8" fill="#F2E8D5" opacity="0.92">
-        Forging AI research, god-sim worlds &amp; royal code from Hanoi to Lecce.
+      <text x="0" y="30" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="600" fill="#1A1413">
+        Forging AI research, pixel-art god worlds &amp; bespoke tools from Hanoi to Lecce.
       </text>
     </g>
 
-    <!-- Skewed Info Callout Pills -->
-    <g transform="translate(46, 326)" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold" letter-spacing="1.6">
-      <!-- Pill 1 -->
-      <polygon points="0,0 182,0 170,38 -12,38" fill="#171118" stroke="#F2C14E" stroke-width="1.8"/>
-      <text x="84" y="16" text-anchor="middle" fill="#F2C14E" font-size="9.5" letter-spacing="2">RANK</text>
-      <text x="84" y="31" text-anchor="middle" fill="#F2E8D5">SCHOLAR · S-CLASS</text>
+    <!-- 3 Inked Tournament Seals / Status Stamps -->
+    <g transform="translate(46, 326)" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.6">
+      <polygon points="4,4 190,4 178,44 -8,44" fill="#B3262B"/>
+      <polygon points="0,0 186,0 174,40 -12,40" fill="#1A1413"/>
+      <text x="86" y="16" text-anchor="middle" fill="#E0AF3E" font-size="9" letter-spacing="2">RANK</text>
+      <text x="86" y="31" text-anchor="middle" fill="#EFE4CA">SCHOLAR · S-CLASS</text>
 
-      <!-- Pill 2 -->
-      <polygon points="198,0 384,0 372,38 186,38" fill="#171118" stroke="#2AA8A4" stroke-width="1.8"/>
-      <text x="285" y="16" text-anchor="middle" fill="#2AA8A4" font-size="9.5" letter-spacing="2">ARCHETYPE</text>
-      <text x="285" y="31" text-anchor="middle" fill="#F2E8D5">SEEKER · SAGITTARIUS</text>
+      <polygon points="204,4 394,4 382,44 192,44" fill="#1A1413"/>
+      <polygon points="200,0 390,0 378,40 188,40" fill="#264A78"/>
+      <text x="288" y="16" text-anchor="middle" fill="#F5D98B" font-size="9" letter-spacing="2">ARCHETYPE</text>
+      <text x="288" y="31" text-anchor="middle" fill="#FBF0C4">SEEKER · SAGITTARIUS</text>
 
-      <!-- Pill 3 -->
-      <polygon points="400,0 564,0 552,38 388,38" fill="#8B1228" stroke="#FFF4C4" stroke-width="1.6"/>
-      <text x="476" y="16" text-anchor="middle" fill="#FFF4C4" font-size="9.5" letter-spacing="2">STATUS</text>
-      <text x="476" y="31" text-anchor="middle" fill="#FFFFFF">ACTIVE CAMPAIGN</text>
+      <polygon points="408,4 584,4 572,44 396,44" fill="#1A1413"/>
+      <polygon points="404,0 580,0 568,40 392,40" fill="#B3262B"/>
+      <text x="486" y="16" text-anchor="middle" fill="#FBF0C4" font-size="9" letter-spacing="2">STATUS</text>
+      <text x="486" y="31" text-anchor="middle" fill="#FFFFFF">ACTIVE CAMPAIGN</text>
     </g>
 
-    <!-- Bottom Coordinate Strip -->
-    <text x="46" y="408" font-family="Consolas, monospace" font-size="10.2" letter-spacing="1.4" fill="#D4A024" opacity="0.88">
-      40.3515° N, 18.1750° E  ·  CODEX REGIA  ·  FIT HANU → SALENTO
-    </text>
-
-    <!-- Floating Magla Crystal Shards -->
-    <g>
-      <polygon points="0,-7 4,0 0,7 -4,0" fill="#F2C14E" filter="url(#hGlowGold)">
-        <animateMotion path="M 160 420 L 220 30" dur="6.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;0" dur="6.4s" repeatCount="indefinite"/>
-      </polygon>
-      <polygon points="0,-8 5,0 0,8 -5,0" fill="#2AA8A4" filter="url(#hGlowTeal)">
-        <animateMotion path="M 660 430 L 580 20" dur="5.8s" begin="1.1s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;0" dur="5.8s" begin="1.1s" repeatCount="indefinite"/>
-      </polygon>
-      <polygon points="0,-6 4,0 0,6 -4,0" fill="#FF3B5C">
-        <animateMotion path="M 1080 420 L 1010 36" dur="5.4s" begin="2.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="5.4s" begin="2.4s" repeatCount="indefinite"/>
-      </polygon>
-      <polygon points="0,-5 3.5,0 0,5 -3.5,0" fill="#FFF4C4">
-        <animateMotion path="M 480 430 L 420 26" dur="7.2s" begin="3.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="7.2s" begin="3.2s" repeatCount="indefinite"/>
-      </polygon>
+    <!-- Bottom Battle HUD Press Turn Icons (Large & Unmistakably Metaphor!) -->
+    <g transform="translate(46, 404)">
+      <text x="0" y="5" font-family="Consolas, monospace" font-size="11" font-weight="bold" letter-spacing="2.2" fill="#1A1413">PRESS TURNS</text>
+      <g transform="translate(132, 0)">
+        <polygon points="0,-13 11,0 0,13 -11,0" fill="#E0AF3E" stroke="#1A1413" stroke-width="2">
+          <animate attributeName="opacity" values="0.72;1;0.72" dur="1.8s" repeatCount="indefinite"/>
+        </polygon>
+        <polygon points="30,-13 41,0 30,13 19,0" fill="#E0AF3E" stroke="#1A1413" stroke-width="2">
+          <animate attributeName="opacity" values="0.72;1;0.72" dur="1.8s" begin="0.3s" repeatCount="indefinite"/>
+        </polygon>
+        <polygon points="60,-13 71,0 60,13 49,0" fill="#B3262B" stroke="#1A1413" stroke-width="2">
+          <animate attributeName="opacity" values="0.72;1;0.72" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+        </polygon>
+        <polygon points="90,-13 101,0 90,13 79,0" fill="#264A78" stroke="#1A1413" stroke-width="2">
+          <animate attributeName="opacity" values="0.72;1;0.72" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+        </polygon>
+      </g>
+      <text x="272" y="4" font-family="Consolas, monospace" font-size="10.5" font-weight="bold" letter-spacing="1.6" fill="#264A78">40.3515° N, 18.1750° E · LECCE</text>
     </g>
 
-    <!-- Sweeping Foil Highlight -->
+    <!-- Subtle Gold Foil Sheen Sweep -->
     <g transform="skewX(-24)">
-      <rect x="-260" y="-10" width="140" height="460" fill="url(#hSheen)">
-        <animate attributeName="x" values="-260;1550;-260" dur="6.8s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
+      <rect x="-260" y="-10" width="140" height="476" fill="url(#hSheen)">
+        <animate attributeName="x" values="-260;1550;-260" dur="7.6s" keyTimes="0;0.52;1" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Outer Framing Border + Overdrive Laser Border Tracer -->
-    <polygon points="10,10 1190,10 1190,414 1168,430 10,430" fill="none" stroke="url(#hGold)" stroke-width="2.2" opacity="0.68"/>
-    <polygon points="10,10 1190,10 1190,414 1168,430 10,430" fill="none" stroke="#FFF4C4" stroke-width="3.2" stroke-dasharray="190 3000">
-      <animate attributeName="stroke-dashoffset" from="0" to="-3190" dur="4.8s" repeatCount="indefinite"/>
-    </polygon>
-    <polygon points="18,18 1182,18 1182,410 1164,422 18,422" fill="none" stroke="#C41E3A" stroke-width="1.2" opacity="0.72"/>
-    <polygon points="18,18 1182,18 1182,410 1164,422 18,422" fill="none" stroke="#2AA8A4" stroke-width="2.2" stroke-dasharray="120 3040">
-      <animate attributeName="stroke-dashoffset" from="0" to="3160" dur="5.4s" repeatCount="indefinite"/>
-    </polygon>
+    <!-- Manuscript Grain Overlay & Double Gold/Ink Border -->
+    <rect width="1200" height="456" fill="transparent" filter="url(#hGrain)" opacity="0.75"/>
+    <polygon points="10,10 1190,10 1190,440 1166,448 10,448" fill="none" stroke="url(#hGold)" stroke-width="2.6"/>
+    <polygon points="16,16 1184,16 1184,436 1162,442 16,442" fill="none" stroke="#1A1413" stroke-width="1.2" opacity="0.55"/>
   </g>
 </svg>

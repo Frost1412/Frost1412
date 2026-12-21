@@ -1,122 +1,146 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 312" width="100%" role="img" aria-label="Gauntlet Runner Log - Kaiser Kim">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 324" width="100%" role="img" aria-label="Gauntlet Runner Log - Metaphor Dialogue Box">
   <defs>
-    <linearGradient id="plBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D0A0E"/>
-      <stop offset="52%" stop-color="#191219"/>
-      <stop offset="100%" stop-color="#110D13"/>
-    </linearGradient>
-    <linearGradient id="plPaper" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F7EFE0"/>
-      <stop offset="100%" stop-color="#DFCFAF"/>
+    <!-- CHIAROSCURO: IVORY PARCHMENT LIGHT CANVAS (breaks up dark sections, unmistakably Metaphor!) -->
+    <linearGradient id="plIvory" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF5E8"/>
+      <stop offset="55%" stop-color="#F2E8D5"/>
+      <stop offset="100%" stop-color="#E2D1B1"/>
     </linearGradient>
     <linearGradient id="plGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9A6E14"/>
-      <stop offset="50%" stop-color="#FFF5C8">
+      <stop offset="0%" stop-color="#8B1228"/>
+      <stop offset="50%" stop-color="#B3262B">
         <animate attributeName="offset" values="0.12;0.88;0.12" dur="4.8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#9A6E14"/>
+      <stop offset="100%" stop-color="#264A78"/>
     </linearGradient>
     <linearGradient id="plSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#FFF4C4" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <pattern id="plDots" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
-      <circle cx="3" cy="3" r="1.4" fill="#F2E8D5" opacity="0.14"/>
+      <circle cx="3" cy="3" r="1.4" fill="#0D0A0E" opacity="0.09"/>
+    </pattern>
+    <pattern id="plCrimDots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="4" cy="4" r="1.8" fill="#B3262B" opacity="0.16"/>
     </pattern>
     <filter id="plGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="plClip"><polygon points="14,0 1000,0 986,312 0,312"/></clipPath>
-    <clipPath id="plRibClip"><polygon points="12,0 928,0 914,56 -2,56"/></clipPath>
+    <!-- Torn Paper Outer Silhouette -->
+    <clipPath id="plClip">
+      <polygon points="16,12 180,6 340,11 520,4 720,10 996,6 990,90 995,180 986,312 760,318 510,310 260,318 4,312 10,160"/>
+    </clipPath>
   </defs>
 
+  <!-- Hard Offset Ink/Crimson Drop Shadow (Atlus Comic-Punk Layering) -->
+  <polygon points="24,20 1000,14 994,322 12,320" fill="#8B1228" opacity="0.92"/>
+
   <g clip-path="url(#plClip)">
-    <rect width="1000" height="312" fill="url(#plBg)"/>
-    <polygon points="720,0 1000,0 1000,312 620,312" fill="url(#plDots)"/>
-    <polygon points="0,0 18,0 0,118" fill="#C41E3A"><animate attributeName="opacity" values="0.7;1;0.7" dur="2.8s" repeatCount="indefinite"/></polygon>
-    <polygon points="982,190 1000,190 1000,312 964,312" fill="#2AA8A4"><animate attributeName="opacity" values="0.45;0.9;0.45" dur="3.2s" repeatCount="indefinite"/></polygon>
+    <rect width="1000" height="324" fill="url(#plIvory)"/>
+    <polygon points="0,0 380,0 240,324 0,324" fill="url(#plCrimDots)"/>
+    <polygon points="680,0 1000,0 1000,324 580,324" fill="url(#plDots)"/>
 
-    <!-- Floating Magla Particles -->
-    <circle cx="140" cy="290" r="2" fill="#F2C14E"><animate attributeName="cy" values="300;20" dur="7.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="7.4s" repeatCount="indefinite"/></circle>
-    <circle cx="840" cy="290" r="2.2" fill="#2AA8A4"><animate attributeName="cy" values="305;18" dur="6.6s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="6.6s" begin="1.8s" repeatCount="indefinite"/></circle>
+    <!-- Painterly Black & Crimson Ink Splatters on Parchment -->
+    <polygon points="880,18 930,6 912,34 958,28 920,54 888,40" fill="#0D0A0E" opacity="0.16"/>
+    <circle cx="964" cy="48" r="5" fill="#B3262B" opacity="0.45"/>
+    <circle cx="946" cy="64" r="2.8" fill="#264A78" opacity="0.5"/>
+    <path d="M 0 268 L 48 256 L 34 278 L 88 264 L 66 292 L 138 282 L 114 316 L 0 320 Z" fill="#0D0A0E" opacity="0.12"/>
+    <polygon points="22,20 68,14 54,40 16,34" fill="#B3262B" opacity="0.28"/>
 
-    <!-- Top Epigraph Torn Parchment Ribbon with Sweeping Highlight -->
-    <g transform="translate(36, 24)">
-      <g clip-path="url(#plRibClip)">
-        <polygon points="12,0 928,0 914,56 -2,56" fill="url(#plPaper)"/>
-        <polygon points="12,0 28,0 14,56 -2,56" fill="#C41E3A"/>
-        <g transform="skewX(-22)">
-          <rect x="-120" y="0" width="90" height="56" fill="url(#plSheen)">
-            <animate attributeName="x" values="-120;1060;-120" dur="6.8s" keyTimes="0;0.48;1" repeatCount="indefinite"/>
-          </rect>
-        </g>
-        <text x="468" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-style="italic" font-weight="bold" fill="#0D0A0E">
-          "Per aspera ad astra — From FIT HANU to the baroque stone of Lecce, forging wisdom in silicon, voice, and code."
-        </text>
-      </g>
-      <polygon points="12,0 928,0 914,56 -2,56" fill="none" stroke="#0D0A0E" stroke-width="2.2"/>
+    <!-- Giant Ghost Watermark Serif -->
+    <text x="515" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="190" font-weight="bold" fill="#0D0A0E" opacity="0.045" transform="skewX(-10)">
+      JOURNEY
+    </text>
+
+    <!-- Sweeping Bright Highlight -->
+    <g transform="skewX(-22)">
+      <rect x="-180" y="0" width="120" height="324" fill="url(#plSheen)">
+        <animate attributeName="x" values="-180;1220;-180" dur="7.2s" keyTimes="0;0.48;1" repeatCount="indefinite"/>
+      </rect>
     </g>
 
-    <!-- Traveler Narrative -->
-    <text x="500" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#F2E8D5">
-      Welcome aboard the <tspan font-weight="bold" fill="#F2C14E">Gauntlet Runner of Kaiser Kim</tspan> (@Frost1412 · ムーン).
+    <!-- METAPHOR ICONIC DIALOGUE BOX NAMEPLATE -->
+    <g transform="translate(36, 18)">
+      <polygon points="10,0 248,0 236,36 -2,36" fill="#0D0A0E"/>
+      <polygon points="10,0 26,0 14,36 -2,36" fill="#B3262B"/>
+      <text x="130" y="24" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="14" font-weight="bold" letter-spacing="2.8" fill="#E0AF3E">
+        KAISER KIM · ムーン
+      </text>
+      <!-- Secondary Role Ribbon -->
+      <polygon points="256,6 458,6 448,30 246,30" fill="#264A78"/>
+      <text x="352" y="22.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="bold" letter-spacing="1.8" fill="#FFF4C4">
+        SEEKER · SAGITTARIUS ♐
+      </text>
+    </g>
+
+    <!-- Top-Right Crimson Wax Seal -->
+    <g transform="translate(932, 46)">
+      <circle r="24" fill="#8B1228" stroke="#0D0A0E" stroke-width="2"/>
+      <circle r="18" fill="none" stroke="#E0AF3E" stroke-width="1" stroke-dasharray="3 2"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFF4C4">I</text>
+    </g>
+
+    <!-- DIALOGUE TEXT (Bold Dark Ink on Ivory Parchment) -->
+    <text x="48" y="92" font-family="Georgia, serif" font-size="19.5" font-weight="bold" fill="#0D0A0E">
+      "Per aspera ad astra — From <tspan fill="#8B1228">FIT HANU</tspan> to the baroque stone of <tspan fill="#264A78">Lecce</tspan>."
     </text>
-    <text x="500" y="150" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="15" letter-spacing="0.4" fill="#DFCFAF">
-      Advancing through a Master's campaign at the <tspan fill="#2AA8A4" font-weight="bold">University of Salento (Lecce, Italy)</tspan> after forging core craft at <tspan fill="#F2E8D5" font-weight="bold">FIT HANU</tspan>.
+    <text x="48" y="124" font-family="'Segoe UI', sans-serif" font-size="15.5" fill="#231D26" font-weight="600">
+      Master's Scholar at the <tspan fill="#8B1228" font-weight="bold">University of Salento</tspan> — forging AI research, pixel-art god simulators,
+    </text>
+    <text x="48" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" fill="#231D26" font-weight="600">
+      and bespoke tools aboard the <tspan fill="#0D0A0E" font-weight="bold">Gauntlet Runner @Frost1412</tspan>.
     </text>
 
-    <!-- Animated Gauntlet Runner Route Line + Traveling Cursor -->
-    <line x1="120" y1="176" x2="880" y2="176" stroke="#F2C14E" stroke-width="1.6" stroke-dasharray="10 6" opacity="0.72">
-      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2.4s" repeatCount="indefinite"/>
+    <!-- Animated Dialogue Continue Cursor (▼) -->
+    <g transform="translate(936, 138)">
+      <polygon points="-9,-6 9,-6 0,8" fill="#B3262B">
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,6;0,0" dur="1.1s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+
+    <!-- Animated Gauntlet Runner Route Line -->
+    <line x1="48" y1="176" x2="916" y2="176" stroke="#0D0A0E" stroke-width="2" stroke-dasharray="10 6" opacity="0.45">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2.2s" repeatCount="indefinite"/>
     </line>
-    <circle cx="120" cy="176" r="4.5" fill="#2AA8A4"><animate attributeName="r" values="3.8;6;3.8" dur="2.2s" repeatCount="indefinite"/></circle>
-    <circle cx="500" cy="176" r="5" fill="#C41E3A"><animate attributeName="r" values="4;7;4" dur="2.2s" begin="0.7s" repeatCount="indefinite"/></circle>
-    <circle cx="880" cy="176" r="4.5" fill="#F2C14E"><animate attributeName="r" values="3.8;6;3.8" dur="2.2s" begin="1.4s" repeatCount="indefinite"/></circle>
-    <!-- Traveling Runner Orb -->
-    <circle r="5" fill="#FFF4C4" filter="url(#plGlow)">
-      <animateMotion path="M 120 176 L 880 176" dur="4.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4.2s" repeatCount="indefinite"/>
+    <circle cx="48" cy="176" r="5" fill="#264A78"/>
+    <circle cx="482" cy="176" r="5.5" fill="#B3262B"/>
+    <circle cx="916" cy="176" r="5" fill="#0D0A0E"/>
+    <circle r="5" fill="#B3262B" filter="url(#plGlow)">
+      <animateMotion path="M 48 176 L 916 176" dur="3.8s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- 3 Asymmetric Quest Stamps -->
-    <g transform="translate(36, 198)">
-      <!-- Card 1: Main Quest -->
-      <polygon points="10,0 296,0 282,88 -4,88" fill="#171118" stroke="#F2C14E" stroke-width="1.8">
-        <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.6s" repeatCount="indefinite"/>
-      </polygon>
-      <polygon points="10,0 296,0 291,24 5,24" fill="#C41E3A"/>
-      <circle cx="272" cy="12" r="3.5" fill="#FFF4C4"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.4s" repeatCount="indefinite"/></circle>
+    <!-- 3 High-Contrast Ink Quest Stamps -->
+    <g transform="translate(38, 198)">
+      <!-- Card 1 -->
+      <polygon points="10,0 296,0 282,92 -4,92" fill="#0D0A0E" stroke="#B3262B" stroke-width="2.2"/>
+      <polygon points="10,0 296,0 291,24 5,24" fill="#B3262B"/>
       <text x="20" y="16.5" font-family="'Segoe UI', Impact, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="2.4" fill="#FFF4C4">MAIN QUEST · ACTIVE</text>
-      <text x="148" y="51" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#F2E8D5">Legacy In Lecce</text>
-      <text x="148" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#F2C14E">CODEX REGIA — Local Studiolo</text>
+      <text x="148" y="53" text-anchor="middle" font-family="Georgia, serif" font-size="18.5" font-weight="bold" fill="#F2E8D5">Legacy In Lecce</text>
+      <text x="148" y="75" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#E0AF3E">CODEX REGIA — Local Studiolo</text>
 
-      <!-- Card 2: Research Chronicle -->
-      <polygon points="322,0 608,0 594,88 308,88" fill="#171118" stroke="#2AA8A4" stroke-width="1.8">
-        <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
-      </polygon>
-      <polygon points="322,0 608,0 603,24 317,24" fill="#1D6F72"/>
-      <circle cx="584" cy="12" r="3.5" fill="#7AF5F0"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <!-- Card 2 -->
+      <polygon points="322,0 608,0 594,92 308,92" fill="#0F1B1D" stroke="#264A78" stroke-width="2.2"/>
+      <polygon points="322,0 608,0 603,24 317,24" fill="#264A78"/>
       <text x="332" y="16.5" font-family="'Segoe UI', Impact, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="2.4" fill="#FFF4C4">RESEARCH TRIAL · AI</text>
-      <text x="460" y="51" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#F2E8D5">NCKH 2026 · FITHANU</text>
-      <text x="460" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#2AA8A4">VOX ANIMAE — Wav2Vec2 SER</text>
+      <text x="460" y="53" text-anchor="middle" font-family="Georgia, serif" font-size="18.5" font-weight="bold" fill="#F2E8D5">NCKH 2026 · FITHANU</text>
+      <text x="460" y="75" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#8DB6E6">VOX ANIMAE — Wav2Vec2 SER</text>
 
-      <!-- Card 3: New Creation -->
-      <polygon points="634,0 920,0 906,88 620,88" fill="#2A0C14" stroke="#FFF4C4" stroke-width="2">
-        <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.2s" repeatCount="indefinite"/>
+      <!-- Card 3 -->
+      <polygon points="634,0 920,0 906,92 620,92" fill="#2A0C14" stroke="#E0AF3E" stroke-width="2.4">
+        <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.0s" repeatCount="indefinite"/>
       </polygon>
-      <polygon points="634,0 920,0 915,24 629,24" fill="#F2C14E"/>
-      <circle cx="896" cy="12" r="3.5" fill="#8B1228"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.2s" repeatCount="indefinite"/></circle>
+      <polygon points="634,0 920,0 915,24 629,24" fill="#E0AF3E"/>
       <text x="644" y="16.5" font-family="'Segoe UI', Impact, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="2.4" fill="#0D0A0E">NEW FLAGSHIP · ♐</text>
-      <text x="772" y="51" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#FFF4C4">Re.Rinascita</text>
-      <text x="772" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#F2E8D5">Pixel-Art God Simulator · Canvas</text>
+      <text x="772" y="53" text-anchor="middle" font-family="Georgia, serif" font-size="18.5" font-weight="bold" fill="#FFF4C4">Re.Rinascita</text>
+      <text x="772" y="75" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#F2E8D5">Pixel-Art God Simulator · Canvas</text>
     </g>
 
-    <!-- Outer Framing Border + Laser Border Tracer -->
-    <polygon points="18,6 992,6 980,306 6,306" fill="none" stroke="url(#plGold)" stroke-width="1.8" opacity="0.58"/>
-    <polygon points="18,6 992,6 980,306 6,306" fill="none" stroke="#FFF4C4" stroke-width="2.6" stroke-dasharray="140 2420">
-      <animate attributeName="stroke-dashoffset" from="0" to="-2560" dur="4.8s" repeatCount="indefinite"/>
+    <!-- Ink Frame Border + Laser Tracer -->
+    <polygon points="16,12 180,6 340,11 520,4 720,10 994,6 986,312 4,312" fill="none" stroke="#0D0A0E" stroke-width="3"/>
+    <polygon points="16,12 994,6 986,312 4,312" fill="none" stroke="#B3262B" stroke-width="2.4" stroke-dasharray="150 2450">
+      <animate attributeName="stroke-dashoffset" from="0" to="-2600" dur="4.6s" repeatCount="indefinite"/>
     </polygon>
   </g>
 </svg>

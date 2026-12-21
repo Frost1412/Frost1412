@@ -72,14 +72,15 @@ def render_card(b64_jpeg: str) -> str:
 
   <g clip-path="url(#rrClip)">
     <rect width="1000" height="310" fill="#0B090C"/>
-    <!-- Official Re.Rinascita Pixel-Art Banner on the Right -->
-    <image href="data:image/jpeg;base64,{b64_jpeg}" x="360" y="0" width="640" height="310" preserveAspectRatio="xMidYMid slice"/>
+    <!-- Official Re.Rinascita Pixel-Art Banner (focused on vibrant pixel world, avoiding dark title overlap) -->
+    <image href="data:image/jpeg;base64,{b64_jpeg}" x="460" y="0" width="540" height="310" preserveAspectRatio="xMaxYMid slice" opacity="0.92"/>
+    <rect x="460" y="0" width="540" height="310" fill="#0B090C" opacity="0.16"/>
     <rect width="1000" height="310" fill="url(#rrFade)"/>
 
     <!-- Left Slanted Dark Panel + Crimson/Gold Slash Divider -->
     <polygon points="0,0 592,0 508,310 0,310" fill="#0D0A0E" opacity="0.96"/>
-    <polygon points="588,0 604,0 520,310 504,310" fill="#C41E3A"/>
-    <polygon points="610,0 616,0 532,310 526,310" fill="#F2C14E"/>
+    <polygon points="588,0 604,0 520,310 504,310" fill="#B3262B"/>
+    <polygon points="610,0 616,0 532,310 526,310" fill="#E0AF3E"/>
 
     <!-- Diagonal Sheen Sweep -->
     <g transform="skewX(-24)">
@@ -96,7 +97,7 @@ def render_card(b64_jpeg: str) -> str:
 
     <!-- Wax Seal Top-Right -->
     <g transform="translate(932, 52)">
-      <circle r="26" fill="#8B1228" stroke="#F2C14E" stroke-width="2.2"/>
+      <circle r="26" fill="#8B1228" stroke="#E0AF3E" stroke-width="2.2"/>
       <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#FFF4C4">I</text>
     </g>
 
@@ -104,23 +105,23 @@ def render_card(b64_jpeg: str) -> str:
     <text x="38" y="96" font-family="Georgia, serif" font-size="40" font-weight="bold" letter-spacing="1.6" fill="url(#rrGold)" filter="url(#rrGlow)">RE.RINASCITA</text>
     <text x="38" y="128" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="bold" fill="#F2E8D5">Pixel-art god sandbox on the web — sculpt fbm2D worlds,</text>
     <text x="38" y="150" font-family="'Segoe UI', sans-serif" font-size="14.5" fill="#DFCFAF">guide civilizations &amp; diplomacy, or unleash Meteor &amp; Lightning.</text>
-    <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#2AA8A4">↗ github.com/Frost1412/Re.Rinascita</text>
+    <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#3B6EA5">↗ github.com/Frost1412/Re.Rinascita</text>
 
     <!-- 3 Metrics -->
     <g transform="translate(38, 218)">
-      <text x="0" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#F2C14E">4</text>
+      <text x="0" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#E0AF3E">4</text>
       <text x="0" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">CIVILIZATIONS</text>
       <text x="128" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FFF4C4">fbm2D</text>
       <text x="128" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">WORLD ENGINE</text>
-      <text x="276" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FF3B5C">LIVE</text>
+      <text x="276" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#D63B32">LIVE</text>
       <text x="276" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">GITHUB PAGES</text>
     </g>
 
     <!-- Skewed Runestone Tags -->
     <g transform="translate(38, 254)" font-family="Consolas, monospace" font-size="12.5" font-weight="bold">
-      <polygon points="8,0 106,0 98,28 0,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="53" y="18" text-anchor="middle" fill="#F2E8D5">JavaScript</text>
-      <polygon points="118,0 232,0 224,28 110,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="171" y="18" text-anchor="middle" fill="#F2E8D5">HTML5 Canvas</text>
-      <polygon points="244,0 330,0 322,28 236,28" fill="#171118" stroke="#2AA8A4" stroke-width="1.2"/><text x="283" y="18" text-anchor="middle" fill="#2AA8A4">World AI</text>
+      <polygon points="8,0 106,0 98,28 0,28" fill="#171118" stroke="#E0AF3E" stroke-width="1.2"/><text x="53" y="18" text-anchor="middle" fill="#F2E8D5">JavaScript</text>
+      <polygon points="118,0 232,0 224,28 110,28" fill="#171118" stroke="#E0AF3E" stroke-width="1.2"/><text x="171" y="18" text-anchor="middle" fill="#F2E8D5">HTML5 Canvas</text>
+      <polygon points="244,0 330,0 322,28 236,28" fill="#171118" stroke="#3B6EA5" stroke-width="1.2"/><text x="283" y="18" text-anchor="middle" fill="#3B6EA5">World AI</text>
       <polygon points="342,0 452,0 444,28 334,28" fill="#8B1228" stroke="#FFF4C4" stroke-width="1.2"/><text x="393" y="18" text-anchor="middle" fill="#FFF4C4">GitHub Pages</text>
     </g>
 

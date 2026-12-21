@@ -6,7 +6,7 @@
       <stop offset="100%" stop-color="#0F181B"/>
     </linearGradient>
     <radialGradient id="nkGlowBg" cx="78%" cy="50%" r="40%">
-      <stop offset="0%" stop-color="#C41E3A" stop-opacity="0.45">
+      <stop offset="0%" stop-color="#B3262B" stop-opacity="0.45">
         <animate attributeName="stop-opacity" values="0.28;0.54;0.28" dur="3.4s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" stop-color="#0B090C" stop-opacity="0"/>
@@ -35,24 +35,24 @@
 
     <!-- Kinetic Animated Acoustic Waveform -->
     <g transform="translate(612, 155)" stroke-width="7" stroke-linecap="square" filter="url(#nkGlow)">
-      <line x1="0" y1="-26" x2="0" y2="26" stroke="#2AA8A4"><animate attributeName="y1" values="-26;-72;-26" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y2" values="26;72;26" dur="1.5s" repeatCount="indefinite"/></line>
-      <line x1="28" y1="-64" x2="28" y2="64" stroke="#C41E3A"><animate attributeName="y1" values="-64;-24;-96;-64" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y2" values="64;24;96;64" dur="1.3s" repeatCount="indefinite"/></line>
-      <line x1="56" y1="-92" x2="56" y2="92" stroke="#F2C14E"><animate attributeName="y1" values="-92;-34;-110;-92" dur="1.15s" repeatCount="indefinite"/><animate attributeName="y2" values="92;34;110;92" dur="1.15s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="-26" x2="0" y2="26" stroke="#3B6EA5"><animate attributeName="y1" values="-26;-72;-26" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y2" values="26;72;26" dur="1.5s" repeatCount="indefinite"/></line>
+      <line x1="28" y1="-64" x2="28" y2="64" stroke="#B3262B"><animate attributeName="y1" values="-64;-24;-96;-64" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y2" values="64;24;96;64" dur="1.3s" repeatCount="indefinite"/></line>
+      <line x1="56" y1="-92" x2="56" y2="92" stroke="#E0AF3E"><animate attributeName="y1" values="-92;-34;-110;-92" dur="1.15s" repeatCount="indefinite"/><animate attributeName="y2" values="92;34;110;92" dur="1.15s" repeatCount="indefinite"/></line>
       <line x1="84" y1="-44" x2="84" y2="44" stroke="#F2E8D5"><animate attributeName="y1" values="-44;-90;-28;-44" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y2" values="44;90;28;44" dur="1.6s" repeatCount="indefinite"/></line>
-      <line x1="112" y1="-102" x2="112" y2="102" stroke="#C41E3A"><animate attributeName="y1" values="-102;-30;-114;-102" dur="1.25s" repeatCount="indefinite"/><animate attributeName="y2" values="102;30;114;102" dur="1.25s" repeatCount="indefinite"/></line>
-      <line x1="140" y1="-62" x2="140" y2="62" stroke="#2AA8A4"><animate attributeName="y1" values="-62;-104;-32;-62" dur="1.45s" repeatCount="indefinite"/><animate attributeName="y2" values="62;104;32;62" dur="1.45s" repeatCount="indefinite"/></line>
-      <line x1="168" y1="-84" x2="168" y2="84" stroke="#F2C14E"><animate attributeName="y1" values="-84;-26;-96;-84" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y2" values="84;26;96;84" dur="1.7s" repeatCount="indefinite"/></line>
-      <line x1="196" y1="-46" x2="196" y2="46" stroke="#C41E3A"><animate attributeName="y1" values="-46;-88;-22;-46" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y2" values="46;88;22;46" dur="1.4s" repeatCount="indefinite"/></line>
+      <line x1="112" y1="-102" x2="112" y2="102" stroke="#B3262B"><animate attributeName="y1" values="-102;-30;-114;-102" dur="1.25s" repeatCount="indefinite"/><animate attributeName="y2" values="102;30;114;102" dur="1.25s" repeatCount="indefinite"/></line>
+      <line x1="140" y1="-62" x2="140" y2="62" stroke="#3B6EA5"><animate attributeName="y1" values="-62;-104;-32;-62" dur="1.45s" repeatCount="indefinite"/><animate attributeName="y2" values="62;104;32;62" dur="1.45s" repeatCount="indefinite"/></line>
+      <line x1="168" y1="-84" x2="168" y2="84" stroke="#E0AF3E"><animate attributeName="y1" values="-84;-26;-96;-84" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y2" values="84;26;96;84" dur="1.7s" repeatCount="indefinite"/></line>
+      <line x1="196" y1="-46" x2="196" y2="46" stroke="#B3262B"><animate attributeName="y1" values="-46;-88;-22;-46" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y2" values="46;88;22;46" dur="1.4s" repeatCount="indefinite"/></line>
       <line x1="224" y1="-70" x2="224" y2="70" stroke="#F2E8D5"><animate attributeName="y1" values="-70;-28;-80;-70" dur="1.55s" repeatCount="indefinite"/><animate attributeName="y2" values="70;28;80;70" dur="1.55s" repeatCount="indefinite"/></line>
-      <line x1="252" y1="-36" x2="252" y2="36" stroke="#2AA8A4"><animate attributeName="y1" values="-36;-72;-20;-36" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y2" values="36;72;20;36" dur="1.8s" repeatCount="indefinite"/></line>
-      <line x1="280" y1="-52" x2="280" y2="52" stroke="#F2C14E"><animate attributeName="y1" values="-52;-22;-66;-52" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y2" values="52;22;66;52" dur="1.5s" repeatCount="indefinite"/></line>
-      <line x1="308" y1="-26" x2="308" y2="26" stroke="#C41E3A"><animate attributeName="y1" values="-26;-52;-18;-26" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y2" values="26;52;18;26" dur="1.9s" repeatCount="indefinite"/></line>
+      <line x1="252" y1="-36" x2="252" y2="36" stroke="#3B6EA5"><animate attributeName="y1" values="-36;-72;-20;-36" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y2" values="36;72;20;36" dur="1.8s" repeatCount="indefinite"/></line>
+      <line x1="280" y1="-52" x2="280" y2="52" stroke="#E0AF3E"><animate attributeName="y1" values="-52;-22;-66;-52" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y2" values="52;22;66;52" dur="1.5s" repeatCount="indefinite"/></line>
+      <line x1="308" y1="-26" x2="308" y2="26" stroke="#B3262B"><animate attributeName="y1" values="-26;-52;-18;-26" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y2" values="26;52;18;26" dur="1.9s" repeatCount="indefinite"/></line>
     </g>
 
     <!-- Left Slanted Dark Panel + Crimson Slash Divider -->
     <polygon points="0,0 592,0 508,310 0,310" fill="#0D0A0E" opacity="0.96"/>
-    <polygon points="588,0 604,0 520,310 504,310" fill="#C41E3A"/>
-    <polygon points="610,0 616,0 532,310 526,310" fill="#F2C14E"/>
+    <polygon points="588,0 604,0 520,310 504,310" fill="#B3262B"/>
+    <polygon points="610,0 616,0 532,310 526,310" fill="#E0AF3E"/>
 
     <!-- Top Bounty Ribbon -->
     <g transform="translate(36, 22)">
@@ -62,7 +62,7 @@
 
     <!-- Wax Seal Top-Right -->
     <g transform="translate(932, 52)">
-      <circle r="26" fill="#8B1228" stroke="#F2C14E" stroke-width="2.2"/>
+      <circle r="26" fill="#8B1228" stroke="#E0AF3E" stroke-width="2.2"/>
       <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFF4C4">III</text>
     </g>
 
@@ -70,28 +70,28 @@
     <text x="38" y="96" font-family="Georgia, serif" font-size="36" font-weight="bold" letter-spacing="1.4" fill="url(#nkGold)" filter="url(#nkGlow)">NCKH 2026 · FITHANU</text>
     <text x="38" y="128" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="bold" fill="#F2E8D5">VOX ANIMAE — Speech Emotion Recognition fine-tuned</text>
     <text x="38" y="150" font-family="'Segoe UI', sans-serif" font-size="14.5" fill="#DFCFAF">on Wav2Vec2 across 8 RAVDESS emotions with Streamlit demo.</text>
-    <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#2AA8A4">↗ github.com/Frost1412/NCKH_2026_FITHANU</text>
+    <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#3B6EA5">↗ github.com/Frost1412/NCKH_2026_FITHANU</text>
 
     <!-- 3 Metrics -->
     <g transform="translate(38, 218)">
-      <text x="0" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#F2C14E">8</text>
+      <text x="0" y="0" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#E0AF3E">8</text>
       <text x="0" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">EMOTIONS</text>
       <text x="122" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FFF4C4">Wav2Vec2</text>
       <text x="122" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">FINE-TUNED</text>
-      <text x="292" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FF3B5C">DEMO</text>
+      <text x="292" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#D63B32">DEMO</text>
       <text x="292" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">STREAMLIT</text>
     </g>
 
     <!-- Skewed Runestone Tags -->
     <g transform="translate(38, 254)" font-family="Consolas, monospace" font-size="12.5" font-weight="bold">
-      <polygon points="8,0 92,0 84,28 0,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="46" y="18" text-anchor="middle" fill="#F2E8D5">PyTorch</text>
-      <polygon points="104,0 226,0 218,28 96,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="161" y="18" text-anchor="middle" fill="#F2E8D5">Transformers</text>
-      <polygon points="238,0 322,0 314,28 230,28" fill="#171118" stroke="#2AA8A4" stroke-width="1.2"/><text x="276" y="18" text-anchor="middle" fill="#2AA8A4">Librosa</text>
+      <polygon points="8,0 92,0 84,28 0,28" fill="#171118" stroke="#E0AF3E" stroke-width="1.2"/><text x="46" y="18" text-anchor="middle" fill="#F2E8D5">PyTorch</text>
+      <polygon points="104,0 226,0 218,28 96,28" fill="#171118" stroke="#E0AF3E" stroke-width="1.2"/><text x="161" y="18" text-anchor="middle" fill="#F2E8D5">Transformers</text>
+      <polygon points="238,0 322,0 314,28 230,28" fill="#171118" stroke="#3B6EA5" stroke-width="1.2"/><text x="276" y="18" text-anchor="middle" fill="#3B6EA5">Librosa</text>
       <polygon points="334,0 434,0 426,28 326,28" fill="#8B1228" stroke="#FFF4C4" stroke-width="1.2"/><text x="380" y="18" text-anchor="middle" fill="#FFF4C4">Streamlit</text>
     </g>
 
     <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="url(#nkGold)" stroke-width="1.8" opacity="0.58"/>
-    <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="#FF3B5C" stroke-width="2.6" stroke-dasharray="140 2420">
+    <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="#D63B32" stroke-width="2.6" stroke-dasharray="140 2420">
       <animate attributeName="stroke-dashoffset" from="0" to="-2560" dur="4.4s" repeatCount="indefinite"/>
     </polygon>
   </g>

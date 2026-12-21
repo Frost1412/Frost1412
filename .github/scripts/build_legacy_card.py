@@ -67,14 +67,15 @@ def render_card(b64_jpeg: str) -> str:
 
   <g clip-path="url(#lcClip)">
     <rect width="1000" height="310" fill="#0B090C"/>
-    <!-- Legacy In Lecce Screenshot on the Right -->
-    <image href="data:image/jpeg;base64,{b64_jpeg}" x="470" y="0" width="530" height="310" preserveAspectRatio="xMidYMid slice"/>
+    <!-- Legacy In Lecce Screenshot on the Right (clean UI crop with soft left fade so no mid-word cut) -->
+    <image href="data:image/jpeg;base64,{b64_jpeg}" x="520" y="0" width="480" height="310" preserveAspectRatio="xMaxYMid slice"/>
+    <rect x="520" y="0" width="120" height="310" fill="url(#lcFade)"/>
     <rect width="1000" height="310" fill="url(#lcFade)"/>
 
     <!-- Left Slanted Dark Panel + Teal/Gold Slash Divider -->
     <polygon points="0,0 592,0 508,310 0,310" fill="#0D0A0E" opacity="0.96"/>
-    <polygon points="588,0 604,0 520,310 504,310" fill="#2AA8A4"/>
-    <polygon points="610,0 616,0 532,310 526,310" fill="#F2C14E"/>
+    <polygon points="588,0 604,0 520,310 504,310" fill="#3B6EA5"/>
+    <polygon points="610,0 616,0 532,310 526,310" fill="#E0AF3E"/>
 
     <!-- Diagonal Sheen Sweep -->
     <g transform="skewX(-24)">
@@ -91,7 +92,7 @@ def render_card(b64_jpeg: str) -> str:
 
     <!-- Wax Seal Top-Right -->
     <g transform="translate(932, 52)">
-      <circle r="26" fill="#1D6F72" stroke="#F2C14E" stroke-width="2.2"/>
+      <circle r="26" fill="#264A78" stroke="#E0AF3E" stroke-width="2.2"/>
       <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFF4C4">II</text>
     </g>
 
@@ -99,29 +100,29 @@ def render_card(b64_jpeg: str) -> str:
     <text x="38" y="96" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="1.4" fill="url(#lcGold)" filter="url(#lcGlow)">LEGACY IN LECCE</text>
     <text x="38" y="128" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="bold" fill="#F2E8D5">CODEX REGIA — local-first Royal Studiolo built for</text>
     <text x="38" y="150" font-family="'Segoe UI', sans-serif" font-size="14.5" fill="#DFCFAF">Master's studies at the University of Salento (Lecce).</text>
-    <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#2AA8A4">↗ github.com/Frost1412/Legacy_In_Lecce</text>
+    <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#3B6EA5">↗ github.com/Frost1412/Legacy_In_Lecce</text>
 
     <!-- 3 Metrics -->
     <g transform="translate(38, 218)">
-      <text x="0" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#F2C14E">Flask</text>
+      <text x="0" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#E0AF3E">Flask</text>
       <text x="0" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">LOCAL ENGINE</text>
       <text x="116" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FFF4C4">LaTeX</text>
       <text x="116" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">MATHJAX NOTES</text>
-      <text x="242" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#FF3B5C">Gemini</text>
+      <text x="242" y="0" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#D63B32">Gemini</text>
       <text x="242" y="17" font-family="Consolas, monospace" font-size="10.5" fill="#DFCFAF">STUDY QUIZZES</text>
     </g>
 
     <!-- Skewed Runestone Tags -->
     <g transform="translate(38, 254)" font-family="Consolas, monospace" font-size="12.5" font-weight="bold">
-      <polygon points="8,0 82,0 74,28 0,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="41" y="18" text-anchor="middle" fill="#F2E8D5">Python</text>
-      <polygon points="92,0 158,0 150,28 84,28" fill="#171118" stroke="#F2C14E" stroke-width="1.2"/><text x="121" y="18" text-anchor="middle" fill="#F2E8D5">Flask</text>
-      <polygon points="168,0 264,0 256,28 160,28" fill="#171118" stroke="#2AA8A4" stroke-width="1.2"/><text x="212" y="18" text-anchor="middle" fill="#2AA8A4">JavaScript</text>
-      <polygon points="274,0 354,0 346,28 266,28" fill="#171118" stroke="#2AA8A4" stroke-width="1.2"/><text x="310" y="18" text-anchor="middle" fill="#2AA8A4">MathJax</text>
+      <polygon points="8,0 82,0 74,28 0,28" fill="#171118" stroke="#E0AF3E" stroke-width="1.2"/><text x="41" y="18" text-anchor="middle" fill="#F2E8D5">Python</text>
+      <polygon points="92,0 158,0 150,28 84,28" fill="#171118" stroke="#E0AF3E" stroke-width="1.2"/><text x="121" y="18" text-anchor="middle" fill="#F2E8D5">Flask</text>
+      <polygon points="168,0 264,0 256,28 160,28" fill="#171118" stroke="#3B6EA5" stroke-width="1.2"/><text x="212" y="18" text-anchor="middle" fill="#3B6EA5">JavaScript</text>
+      <polygon points="274,0 354,0 346,28 266,28" fill="#171118" stroke="#3B6EA5" stroke-width="1.2"/><text x="310" y="18" text-anchor="middle" fill="#3B6EA5">MathJax</text>
       <polygon points="364,0 462,0 454,28 356,28" fill="#8B1228" stroke="#FFF4C4" stroke-width="1.2"/><text x="409" y="18" text-anchor="middle" fill="#FFF4C4">Gemini API</text>
     </g>
 
     <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="url(#lcGold)" stroke-width="1.8" opacity="0.58"/>
-    <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="#2AA8A4" stroke-width="2.6" stroke-dasharray="140 2420">
+    <polygon points="22,6 992,6 978,304 8,304" fill="none" stroke="#3B6EA5" stroke-width="2.6" stroke-dasharray="140 2420">
       <animate attributeName="stroke-dashoffset" from="0" to="2560" dur="4.6s" repeatCount="indefinite"/>
     </polygon>
   </g>

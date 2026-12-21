@@ -5,9 +5,9 @@
       <stop offset="100%" stop-color="#0D0A0E"/>
     </linearGradient>
     <linearGradient id="bGhAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2AA8A4"/>
-      <stop offset="50%" stop-color="#F2C14E"/>
-      <stop offset="100%" stop-color="#2AA8A4"/>
+      <stop offset="0%" stop-color="#3B6EA5"/>
+      <stop offset="50%" stop-color="#E0AF3E"/>
+      <stop offset="100%" stop-color="#3B6EA5"/>
     </linearGradient>
     <linearGradient id="bGhSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFF4C4" stop-opacity="0"/>
@@ -16,7 +16,7 @@
     </linearGradient>
     <clipPath id="bGhClip"><polygon points="16,4 256,4 244,62 4,62"/></clipPath>
   </defs>
-  <polygon points="18,8 258,8 246,65 6,65" fill="#2AA8A4"/>
+  <polygon points="18,8 258,8 246,65 6,65" fill="#3B6EA5"/>
   <g clip-path="url(#bGhClip)">
     <polygon points="16,4 256,4 244,62 4,62" fill="url(#bGhBg)"/>
     <polygon points="16,4 62,4 50,62 4,62" fill="#F2E8D5"/>
@@ -28,7 +28,7 @@
         <animate attributeName="x" values="-80;320;-80" dur="5.6s" begin="0.8s" keyTimes="0;0.55;1" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.6" fill="#2AA8A4">CITADEL</text>
+    <text x="150" y="29" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="2.6" fill="#3B6EA5">CITADEL</text>
     <text x="150" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="18.5" font-weight="bold" letter-spacing="2" fill="#F2E8D5">GITHUB</text>
   </g>
   <polygon points="16,4 256,4 244,62 4,62" fill="none" stroke="url(#bGhAccent)" stroke-width="2.2"/>
