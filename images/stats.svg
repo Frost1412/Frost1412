@@ -81,7 +81,7 @@
       <line x1="0" y1="54" x2="342" y2="54" stroke="#86D0CB" stroke-width="0.8" opacity="0.35"/>
 
       <text x="0" y="84" fill="#EFE4CA">Contributions (year)</text>
-      <text x="342" y="84" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#FF6D5A">229</text>
+      <text x="342" y="84" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#FF6D5A">230</text>
       <line x1="0" y1="96" x2="342" y2="96" stroke="#CE392F" stroke-width="0.8" opacity="0.45"/>
 
       <text x="0" y="126" fill="#EFE4CA">Followers</text>
@@ -101,23 +101,23 @@
 
     <g transform="translate(544, 90)" font-family="Consolas, monospace" font-size="14.5" font-weight="bold">
       <text x="0" y="14" fill="#101D2A">JavaScript</text>
-      <text x="392" y="14" text-anchor="end" fill="#8C191D">65.3%</text>
+      <text x="392" y="14" text-anchor="end" fill="#8C191D">64.6%</text>
       <polygon points="4,22 396,22 390,34 -2,34" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>
-      <polygon class="language-bar" points="4,22 259,22 253,34 -2,34" fill="#CE392F">
+      <polygon class="language-bar" points="4,22 257,22 251,34 -2,34" fill="#CE392F">
       </polygon>
-      <path class="language-current" d="M3 28H256" pathLength="100" stroke="#fff1d2" stroke-width="3" opacity=".72" style="animation-delay: 0.00s"/>
+      <path class="language-current" d="M3 28H254" pathLength="100" stroke="#fff1d2" stroke-width="3" opacity=".72" style="animation-delay: 0.00s"/>
       <text x="0" y="52" fill="#101D2A">CSS</text>
-      <text x="392" y="52" text-anchor="end" fill="#8C191D">10.3%</text>
+      <text x="392" y="52" text-anchor="end" fill="#8C191D">10.6%</text>
       <polygon points="4,60 396,60 390,72 -2,72" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>
-      <polygon class="language-bar" points="4,60 44,60 38,72 -2,72" fill="#216770">
+      <polygon class="language-bar" points="4,60 45,60 39,72 -2,72" fill="#216770">
       </polygon>
-      <path class="language-current" d="M3 66H41" pathLength="100" stroke="#fff1d2" stroke-width="3" opacity=".72" style="animation-delay: -0.55s"/>
+      <path class="language-current" d="M3 66H42" pathLength="100" stroke="#fff1d2" stroke-width="3" opacity=".72" style="animation-delay: -0.55s"/>
       <text x="0" y="90" fill="#101D2A">HTML</text>
-      <text x="392" y="90" text-anchor="end" fill="#8C191D">9.5%</text>
+      <text x="392" y="90" text-anchor="end" fill="#8C191D">10.0%</text>
       <polygon points="4,98 396,98 390,110 -2,110" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>
-      <polygon class="language-bar" points="4,98 41,98 35,110 -2,110" fill="#B45B4D">
+      <polygon class="language-bar" points="4,98 43,98 37,110 -2,110" fill="#B45B4D">
       </polygon>
-      <path class="language-current" d="M3 104H38" pathLength="100" stroke="#fff1d2" stroke-width="3" opacity=".72" style="animation-delay: -1.10s"/>
+      <path class="language-current" d="M3 104H40" pathLength="100" stroke="#fff1d2" stroke-width="3" opacity=".72" style="animation-delay: -1.10s"/>
       <text x="0" y="128" fill="#101D2A">Python</text>
       <text x="392" y="128" text-anchor="end" fill="#8C191D">8.3%</text>
       <polygon points="4,136 396,136 390,148 -2,148" fill="#DCCBA8" stroke="#101D2A" stroke-width="0.9"/>
