@@ -73,7 +73,7 @@
     <g class="ledger-intro">
     <g transform="translate(44, 102)" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold">
       <text x="0" y="0" fill="#EFE4CA">Public repositories</text>
-      <text x="342" y="0" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#86D0CB">16</text>
+      <text x="342" y="0" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#86D0CB">17</text>
       <line x1="0" y1="12" x2="342" y2="12" stroke="#86D0CB" stroke-width="0.8" opacity="0.35"/>
 
       <text x="0" y="42" fill="#EFE4CA">Repository stars</text>
@@ -81,7 +81,7 @@
       <line x1="0" y1="54" x2="342" y2="54" stroke="#86D0CB" stroke-width="0.8" opacity="0.35"/>
 
       <text x="0" y="84" fill="#EFE4CA">Contributions (year)</text>
-      <text x="342" y="84" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#FF6D5A">224</text>
+      <text x="342" y="84" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#FF6D5A">229</text>
       <line x1="0" y1="96" x2="342" y2="96" stroke="#CE392F" stroke-width="0.8" opacity="0.45"/>
 
       <text x="0" y="126" fill="#EFE4CA">Followers</text>

@@ -54,8 +54,8 @@
         <path d="M0 0H219L208 174H-8Z" fill="#f3e7d0"/>
         <path d="M0 0H219L216 42H-2Z" fill="#152735"/>
         <path d="M0 0H219L208 174H-8Z" fill="url(#campaign-hatch)"/>
-        <text x="105" y="27" text-anchor="middle" fill="#a9e3df" font-family="Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="2">DEC / TUE</text>
-        <text x="103" y="117" text-anchor="middle" fill="#12212e" font-family="Georgia, serif" font-style="italic" font-size="86" font-weight="bold">22</text>
+        <text x="105" y="27" text-anchor="middle" fill="#a9e3df" font-family="Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="2">DEC / WED</text>
+        <text x="103" y="117" text-anchor="middle" fill="#12212e" font-family="Georgia, serif" font-style="italic" font-size="86" font-weight="bold">23</text>
         <path d="M13 131H196L192 156H11Z" fill="#a12b30"/>
         <text x="103" y="149" text-anchor="middle" fill="#fff1d2" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="bold" letter-spacing="2">CAMPAIGN DATE</text>
       </g>
@@ -64,7 +64,7 @@
     <circle class="campaign-ring-inner" cx="474" cy="130" r="84" fill="none" stroke="#fff1d2" stroke-width="1.7" stroke-dasharray="20 84 2 18" opacity=".72"/>
     <g class="score" text-anchor="middle" fill="#fff1d2">
       <text x="474" y="62" font-family="Consolas, monospace" font-size="19" font-weight="bold" letter-spacing="2">CURRENT STREAK</text>
-      <text x="472" y="165" font-family="Georgia, serif" font-size="112" font-style="italic" font-weight="bold">13</text>
+      <text x="472" y="165" font-family="Georgia, serif" font-size="112" font-style="italic" font-weight="bold">14</text>
       <text x="474" y="190" font-family="Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="3">DAYS</text>
     </g>
     <g class="pips" fill="#ffe1ae">
@@ -74,10 +74,10 @@
     <g font-family="Consolas, monospace" font-weight="bold">
       <path d="M719 44L946 39L938 49L714 54ZM693 145L950 139L940 149L690 155Z" fill="#397f84"/>
       <text x="730" y="74" font-size="17" fill="#a9e3df" letter-spacing="1">LONGEST STREAK</text>
-      <text x="728" y="118" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">13</text>
+      <text x="728" y="118" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">14</text>
       <text x="901" y="116" font-size="17" fill="#a9e3df">DAYS</text>
       <text x="703" y="176" font-size="17" fill="#a9e3df" letter-spacing="1">CONTRIBUTIONS</text>
-      <text x="700" y="223" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">224</text>
+      <text x="700" y="223" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">229</text>
       <text x="703" y="243" font-size="13" fill="#a9e3df" letter-spacing="1">LAST 365 DAYS</text>
     </g>
     <path d="M22 6H992L977 229L953 254H9Z" fill="none" stroke="#77b6b9" stroke-width="2" opacity=".73"/>
