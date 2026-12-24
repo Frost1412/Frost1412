@@ -54,8 +54,8 @@
         <path d="M0 0H219L208 174H-8Z" fill="#f3e7d0"/>
         <path d="M0 0H219L216 42H-2Z" fill="#152735"/>
         <path d="M0 0H219L208 174H-8Z" fill="url(#campaign-hatch)"/>
-        <text x="105" y="27" text-anchor="middle" fill="#a9e3df" font-family="Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="2">DEC / WED</text>
-        <text x="103" y="117" text-anchor="middle" fill="#12212e" font-family="Georgia, serif" font-style="italic" font-size="86" font-weight="bold">23</text>
+        <text x="105" y="27" text-anchor="middle" fill="#a9e3df" font-family="Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="2">DEC / THU</text>
+        <text x="103" y="117" text-anchor="middle" fill="#12212e" font-family="Georgia, serif" font-style="italic" font-size="86" font-weight="bold">24</text>
         <path d="M13 131H196L192 156H11Z" fill="#a12b30"/>
         <text x="103" y="149" text-anchor="middle" fill="#fff1d2" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="bold" letter-spacing="2">CAMPAIGN DATE</text>
       </g>
@@ -77,7 +77,7 @@
       <text x="728" y="118" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">14</text>
       <text x="901" y="116" font-size="17" fill="#a9e3df">DAYS</text>
       <text x="703" y="176" font-size="17" fill="#a9e3df" letter-spacing="1">CONTRIBUTIONS</text>
-      <text x="700" y="223" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">252</text>
+      <text x="700" y="223" font-size="46" font-family="Georgia, serif" fill="#fff1d2" font-style="italic">258</text>
       <text x="703" y="243" font-size="13" fill="#a9e3df" letter-spacing="1">LAST 365 DAYS</text>
     </g>
     <path d="M22 6H992L977 229L953 254H9Z" fill="none" stroke="#77b6b9" stroke-width="2" opacity=".73"/>
