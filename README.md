@@ -45,7 +45,7 @@ I’m **Kaiser Kim**, a master’s student at the **University of Salento**. I b
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frost1412/finance__sync"><img src="images/project-finance.svg" alt="Finance__sync, the project behind Sổ Ký Sự, an offline-first Android spending journal with budgets, shared bills and Google Sheets sync." width="100%" /></a>
+  <a href="https://github.com/Frost1412/finance__sync"><img src="images/project-finance-sync.svg" alt="Finance__sync, the project behind Sổ Ký Sự, an offline-first Android spending journal with budgets, shared bills and Google Sheets sync." width="100%" /></a>
 </p>
 
 <p align="center">
