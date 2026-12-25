@@ -70,7 +70,7 @@
     </g>
 
     <!-- Title & Copy -->
-    <text class="card-title" x="38" y="96" font-family="Georgia, serif" font-size="38" font-weight="bold" font-style="italic" letter-spacing="1.4" fill="url(#fsGold)" filter="url(#fsGlow)">Finance__sync</text>
+    <text class="card-title" x="38" y="96" font-family="Georgia, serif" font-size="38" font-weight="bold" font-style="italic" letter-spacing="1.4" fill="url(#fsGold)" filter="url(#fsGlow)">FINANCE__SYNC</text>
     <text x="38" y="128" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="bold" fill="#F8EFDC">Sổ Ký Sự is an offline-first Android spending journal</text>
     <text x="38" y="150" font-family="'Segoe UI', sans-serif" font-size="14.5" fill="#DFCFAF">with budgets, shared bills, and two-way Google Sheets sync.</text>
     <text x="38" y="177" font-family="Consolas, monospace" font-size="12.5" fill="#7FCBD1">↗ github.com/Frost1412/finance__sync</text>
