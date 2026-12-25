@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 
 USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER", "Frost1412")
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
+REDRAW = os.environ.get("REDRAW") == "true"
 HOME = ZoneInfo("Europe/Rome")
 ROOT = Path(__file__).resolve().parents[2]
 SCENES = ROOT / "preview" / "source" / "mf"
@@ -142,7 +143,7 @@ def draw(script: str, *scenes: str) -> None:
 
 
 def main() -> None:
-    old = json.loads(LIVE.read_text(encoding="utf-8")) if LIVE.exists() else {}
+    old = json.loads(LIVE.read_text(encoding="utf-8")) if LIVE.exists() and not REDRAW else {}
     fetch_banner()
     pictures = {path.stem: hashlib.sha256(path.read_bytes()).hexdigest() for path in (BANNER, LEGACY)}
     new = {**summarise(fetch_github_stats()), "pictures": pictures}
