@@ -45,11 +45,11 @@ I’m **Kaiser Kim**, a master’s student at the **University of Salento**. I b
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/project-nckh.svg" alt="NCKH 2026 FITHANU, speech emotion recognition with Wav2Vec2, RAVDESS and Streamlit." width="100%" /></a>
+  <a href="https://github.com/Frost1412/finance__sync"><img src="images/project-finance.svg" alt="Sổ Ký Sự (Finance Sync), an offline-first Android spending journal with budgets, shared bills and Google Sheets sync." width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frost1412?tab=repositories"><img src="images/project-hanu.svg" alt="FIT HANU foundations in data structures, algorithms, AI and object-oriented programming." width="100%" /></a>
+  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/project-nckh.svg" alt="NCKH 2026 FITHANU, speech emotion recognition with Wav2Vec2, RAVDESS and Streamlit." width="100%" /></a>
 </p>
 
 <details>
