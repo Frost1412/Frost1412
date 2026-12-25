@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview README Metaphor</title>
+<style>
+  :root { color-scheme: dark; --bg: #0d1117; --fg: #e6edf3; --line: #30363d; --bar: #010409; --hot: #f0f6fc; --hotfg: #0d1117; --link: #4493f8; }
+  body.light { color-scheme: light; --bg: #ffffff; --fg: #1f2328; --line: #d1d9e0; --bar: #f6f8fa; --hot: #1f2328; --hotfg: #ffffff; --link: #0969da; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 -apple-system, "Segoe UI", system-ui, sans-serif; }
+  .bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: center; padding: 10px 16px; background: var(--bar); border-bottom: 1px solid var(--line); }
+  .set { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .set button { min-height: 36px; padding: 0 16px; border: 0; background: transparent; color: inherit; font: inherit; font-size: 15px; cursor: pointer; }
+  .set button + button { border-left: 1px solid var(--line); }
+  .set button[aria-pressed="true"] { background: var(--hot); color: var(--hotfg); font-weight: 600; }
+  .set button:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+  main { width: min(846px, 100% - 32px); margin: 24px auto 80px; }
+  body.phone main { width: 308px; }
+  a { color: var(--link); }
+  p { margin: 0 0 16px; }
+  img { max-width: 100%; }
+  details { margin-bottom: 16px; }
+  summary { cursor: pointer; }
+  table { border-collapse: collapse; display: block; overflow: auto; } th, td { border: 1px solid var(--line); padding: 6px 13px; }
+  body:not(.was) .old, body.was .new { display: none; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="set" role="group" aria-label="Phiên bản"><button type="button" data-k="was" data-v="0" aria-pressed="true">Bản mới</button><button type="button" data-k="was" data-v="1" aria-pressed="false">Bản cũ</button></div>
+  <div class="set" role="group" aria-label="Độ rộng"><button type="button" data-k="phone" data-v="0" aria-pressed="true">Desktop</button><button type="button" data-k="phone" data-v="1" aria-pressed="false">Điện thoại</button></div>
+  <div class="set" role="group" aria-label="Nền GitHub"><button type="button" data-k="light" data-v="0" aria-pressed="true">Nền tối</button><button type="button" data-k="light" data-v="1" aria-pressed="false">Nền sáng</button></div>
+</div>
+<main>
+<div class="new">
+
+
+<p align="center"
+><a name="profile-menu"></a
+><img src="../images/metaphor/header.svg" width="100%" align="top" alt="Kaiser Kim (@Frost1412), Seeker. Lecce, Italia. Per aspera ad astra."
+><a href="#journal"><img src="../images/metaphor/nav-journal.svg" width="25%" align="top" alt="Journal"></a
+><a href="#quests"><img src="../images/metaphor/nav-quests.svg" width="25%" align="top" alt="Quests"></a
+><a href="#archetypes"><img src="../images/metaphor/nav-arch.svg" width="25%" align="top" alt="Archetypes"></a
+><a href="#calendar"><img src="../images/metaphor/nav-cal.svg" width="25%" align="top" alt="Calendar"></a
+><a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="../images/metaphor/soc-email.svg" width="25%" align="top" alt="Email"></a
+><a href="https://github.com/Frost1412?tab=repositories"><img src="../images/metaphor/soc-github.svg" width="25%" align="top" alt="GitHub"></a
+><a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="../images/metaphor/soc-instagram.svg" width="25%" align="top" alt="Instagram"></a
+><a href="https://www.facebook.com/CallmeKimDinh"><img src="../images/metaphor/soc-facebook.svg" width="25%" align="top" alt="Facebook"></a
+></p>
+
+<p align="center"
+><a name="journal"></a
+><img src="../images/metaphor/journal.svg" width="100%" align="top" alt="Journal. Lecce, Italy. Per aspera ad astra: from FIT HANU to the baroque stone of Lecce. I’m Kaiser Kim, a master’s student at the University of Salento. I build study tools, experiment with speech emotion recognition, and design things from models, games, to even a whole project."
+></p>
+
+<p align="center"
+><a name="quests"></a
+><img src="../images/metaphor/title-quests.svg" width="100%" align="top" alt="Quest Log. Projects, Bounty I to IV."
+><a href="https://github.com/Frost1412/Re.Rinascita"><img src="../images/metaphor/quest-rinascita.svg" width="100%" align="top" alt="Bounty I, New Flagship: Re.Rinascita. Pixel-art god sandbox on the web: sculpt fbm2D worlds, guide civilizations and diplomacy, or unleash Meteor and Lightning. JavaScript, HTML5 Canvas, World AI, GitHub Pages."></a
+><a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="../images/metaphor/quest-lecce.svg" width="100%" align="top" alt="Bounty II, Main Quest: Legacy In Lecce. Codex Regia, a local-first Royal Studiolo built for Master’s studies at the University of Salento (Lecce), with MathJax notes and Gemini quizzes. Python, Flask, JavaScript, MathJax, Gemini API."></a
+><a href="https://github.com/Frost1412/finance__sync"><img src="../images/metaphor/quest-finance.svg" width="100%" align="top" alt="Bounty III, Main Quest: Finance__sync. Sổ Ký Sự is an offline-first Android spending journal with budgets, shared bills, and two-way Google Sheets sync. Kotlin, Compose, Material 3, Room, Apps Script."></a
+><a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="../images/metaphor/quest-nckh.svg" width="100%" align="top" alt="Bounty IV, Research Trial: NCKH 2026 FITHANU. Vox Animae, speech emotion recognition fine-tuned on Wav2Vec2 across 8 RAVDESS emotions, with a Streamlit demo. PyTorch, Transformers, Librosa, Streamlit."></a
+></p>
+
+<details>
+<summary><img src="../images/metaphor/side-0.svg" width="94%" align="top" alt="Side Quests and Web Artifacts"></summary>
+<p align="center"
+><a href="https://github.com/Frost1412/EBU2024"><img src="../images/metaphor/side-1.svg" width="100%" align="top" alt="EBU2024 (HTML): E-Business final campaign project"></a
+><a href="https://github.com/Frost1412/Starbucks-clone-project"><img src="../images/metaphor/side-2.svg" width="100%" align="top" alt="Starbucks-clone-project (HTML, CSS): Frontend craft and layout trial"></a
+><a href="https://github.com/Frost1412/thiep_2026"><img src="../images/metaphor/side-3.svg" width="100%" align="top" alt="thiep_2026 (CSS): Bespoke invitation and styling study"></a
+><a href="https://github.com/Frost1412/forbidden_project"><img src="../images/metaphor/side-4.svg" width="100%" align="top" alt="forbidden_project (HTML): Cấm thuật, experimental web craft"></a
+><a href="https://github.com/Frost1412/Fr0sTByte12.github.io"><img src="../images/metaphor/side-5.svg" width="100%" align="top" alt="Fr0sTByte12.github.io (HTML): Early personal citadel on GitHub Pages"></a
+></p>
+</details>
+
+<p align="center"
+><a name="archetypes"></a
+><img src="../images/metaphor/archetypes.svg" width="100%" align="top" alt="Archetypes. The Scholar: Python, Java, JavaScript, HTML5, CSS3. The Mage: PyTorch, HuggingFace, Librosa, Scikit-learn, Pandas, NumPy. The Artificer: Flask, Streamlit, MathJax, Gemini API, Git, GitHub. Royal Virtues, out of 5: Wisdom (AI/ML) 5, Imagination (Game) 5, Courage (Web) 4, Eloquence (UI) 5, Tolerance (DSA) 4."
+></p>
+
+<p align="center"
+><a name="calendar"></a
+><img src="../images/metaphor/calendar.svg" width="100%" align="top" alt="Calendar, GitHub activity: contributions for every day of the month, activity over the last twelve months, active days, peak month and best day."
+><img src="../images/metaphor/stats.svg" width="100%" align="top" alt="Election Ranking: public repositories, repository stars, followers, contributions this year, current and longest streak. Dominant Tongues: the languages used most in my repositories."
+></p>
+
+<p align="center"><a href="#profile-menu"><img src="../images/metaphor/footer.svg" width="100%" align="top" alt="Finis coronat opus. Return to the profile menu."></a></p>
+
+</div>
+<div class="old">
+
+
+<p align="center">
+  <img src="../images/header.svg" alt="Kaiser Kim (@Frost1412), Seeker in Lecce" width="100%" />
+</p>
+
+<p align="center">
+  <a ><img src="../images/menu-journal.svg" alt="Journal" width="24%" /></a>
+  <a ><img src="../images/menu-quests.svg" alt="Quests" width="24%" /></a>
+  <a ><img src="../images/menu-archetypes.svg" alt="Archetypes" width="24%" /></a>
+  <a ><img src="../images/menu-calendar.svg" alt="Calendar" width="24%" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="../images/btn-email.svg" alt="Email" width="24%" /></a>
+  <a href="https://github.com/Frost1412"><img src="../images/btn-github.svg" alt="GitHub" width="24%" /></a>
+  <a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="../images/btn-instagram.svg" alt="Instagram" width="24%" /></a>
+  <a href="https://www.facebook.com/CallmeKimDinh"><img src="../images/btn-facebook.svg" alt="Facebook" width="24%" /></a>
+</p>
+
+
+
+<p align="center">
+  <img src="../images/sec-prologvs.svg" alt="Journal" width="100%" />
+</p>
+
+<p align="center">
+  <img src="../images/journal-route.svg" alt="Per aspera ad astra. From FIT HANU to the baroque stone of Lecce." width="100%" />
+</p>
+
+<p>I’m <b>Kaiser Kim</b>, a master’s student at the <b>University of Salento</b>. I build study tools, experiment with speech emotion recognition, and design things from models, games, to even a whole project.</p>
+
+
+
+<p align="center">
+  <img src="../images/sec-projects.svg" alt="Quest Log" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Frost1412/Re.Rinascita"><img src="../images/project-rinascita.svg" alt="Re.Rinascita, a pixel-art god sandbox with procedural worlds, civilizations and diplomacy." width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="../images/project-lecce.svg" alt="Legacy In Lecce, a local-first Flask study tool with MathJax notes and Gemini quizzes." width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Frost1412/finance__sync"><img src="../images/project-finance-sync-v2.svg" alt="Finance__sync, the project behind Sổ Ký Sự, an offline-first Android spending journal with budgets, shared bills and Google Sheets sync." width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="../images/project-nckh.svg" alt="NCKH 2026 FITHANU, speech emotion recognition with Wav2Vec2, RAVDESS and Streamlit." width="100%" /></a>
+</p>
+
+<details>
+<summary><img src="../images/quest-marker.svg" alt="" width="16" height="16" /> <b>Side Quests &amp; Web Artifacts</b></summary>
+<br/>
+
+<table><tr><th>Contract</th><th>Discipline</th><th>Briefing</th></tr><tr><td><img src="../images/quest-marker.svg" alt="" width="16" height="16" /> <b><a href="https://github.com/Frost1412/EBU2024">EBU2024</a></b></td><td><code>HTML</code></td><td>E-Business final campaign project</td></tr><tr><td><img src="../images/quest-marker.svg" alt="" width="16" height="16" /> <b><a href="https://github.com/Frost1412/Starbucks-clone-project">Starbucks-clone-project</a></b></td><td><code>HTML</code> · <code>CSS</code></td><td>Frontend craft &amp; layout trial</td></tr><tr><td><img src="../images/quest-marker.svg" alt="" width="16" height="16" /> <b><a href="https://github.com/Frost1412/thiep_2026">thiep_2026</a></b></td><td><code>CSS</code></td><td>Bespoke invitation &amp; styling study</td></tr><tr><td><img src="../images/quest-marker.svg" alt="" width="16" height="16" /> <b><a href="https://github.com/Frost1412/forbidden_project">forbidden_project</a></b></td><td><code>HTML</code></td><td><i>Cấm thuật</i> — experimental web craft</td></tr><tr><td><img src="../images/quest-marker.svg" alt="" width="16" height="16" /> <b><a href="https://github.com/Frost1412/Fr0sTByte12.github.io">Fr0sTByte12.github.io</a></b></td><td><code>HTML</code></td><td>Early personal citadel on GitHub Pages</td></tr></table>
+</details>
+
+
+
+<p align="center">
+  <img src="../images/sec-stack.svg" alt="Archetypes" width="100%" />
+</p>
+
+<p align="center">
+  <img src="../images/stack.svg" alt="Royal Virtues and three toolsets: Scholar for programming, Mage for machine learning, and Artificer for apps and tools." width="100%" />
+</p>
+
+
+
+<p align="center">
+  <img src="../images/sec-stats.svg" alt="Calendar and GitHub Activity" width="100%" />
+</p>
+
+<p align="center">
+  <img src="../images/stats.svg" alt="GitHub repositories, stars, annual contributions, followers and repository languages." width="100%" />
+</p>
+
+<p align="center">
+  <img src="../images/streak.svg" alt="Contribution count, current streak and longest streak." width="100%" />
+</p>
+
+<p align="center">
+  <img src="../images/heatmap.svg" alt="Contribution calendar and monthly activity over the last year." width="100%" />
+</p>
+
+<p align="center">
+  <a ><img src="../images/footer.svg" alt="Finis coronat opus. Return to the profile menu." width="100%" /></a>
+</p>
+
+</div>
+</main>
+<script>
+  for (const b of document.querySelectorAll('.set button')) b.onclick = () => {
+    document.body.classList.toggle(b.dataset.k, b.dataset.v === '1');
+    for (const s of b.parentElement.children) s.setAttribute('aria-pressed', s === b);
+  };
+</script>
+</body>
+</html>
