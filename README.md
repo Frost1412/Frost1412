@@ -1,99 +1,52 @@
-<a name="profile-menu"></a>
+<!-- The pictures of one section touch each other: keep them in one paragraph, with no space or line break between two tags. -->
 
-<p align="center">
-  <img src="images/header.svg" alt="Kaiser Kim (@Frost1412), Seeker in Lecce" width="100%" />
-</p>
+<p align="center"
+><a name="profile-menu"></a
+><img src="images/metaphor/header.svg" width="100%" align="top" alt="Kaiser Kim (@Frost1412), Seeker. Lecce, Italia. Per aspera ad astra."
+><a href="#user-content-journal"><img src="images/metaphor/nav-journal.svg" width="25%" align="top" alt="Journal"></a
+><a href="#user-content-quests"><img src="images/metaphor/nav-quests.svg" width="25%" align="top" alt="Quests"></a
+><a href="#user-content-archetypes"><img src="images/metaphor/nav-arch.svg" width="25%" align="top" alt="Archetypes"></a
+><a href="#user-content-calendar"><img src="images/metaphor/nav-cal.svg" width="25%" align="top" alt="Calendar"></a
+><a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="images/metaphor/soc-email.svg" width="25%" align="top" alt="Email"></a
+><a href="https://github.com/Frost1412?tab=repositories"><img src="images/metaphor/soc-github.svg" width="25%" align="top" alt="GitHub"></a
+><a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="images/metaphor/soc-instagram.svg" width="25%" align="top" alt="Instagram"></a
+><a href="https://www.facebook.com/CallmeKimDinh"><img src="images/metaphor/soc-facebook.svg" width="25%" align="top" alt="Facebook"></a
+></p>
 
-<p align="center">
-  <a href="#journal"><img src="images/menu-journal.svg" alt="Journal" width="24%" /></a>
-  <a href="#quests"><img src="images/menu-quests.svg" alt="Quests" width="24%" /></a>
-  <a href="#archetypes"><img src="images/menu-archetypes.svg" alt="Archetypes" width="24%" /></a>
-  <a href="#calendar"><img src="images/menu-calendar.svg" alt="Calendar" width="24%" /></a>
-</p>
+<p align="center"
+><a name="journal"></a
+><img src="images/metaphor/journal.svg" width="100%" align="top" alt="Journal. Lecce, Italy. Per aspera ad astra: from FIT HANU to the baroque stone of Lecce. I’m Kaiser Kim, a master’s student at the University of Salento. I build study tools, experiment with speech emotion recognition, and design things from models, games, to even a whole project."
+></p>
 
-<p align="center">
-  <a href="mailto:Nguyenkimdinh1412@gmail.com"><img src="images/btn-email.svg" alt="Email" width="24%" /></a>
-  <a href="https://github.com/Frost1412"><img src="images/btn-github.svg" alt="GitHub" width="24%" /></a>
-  <a href="https://www.instagram.com/_kdinh.qrqw_/"><img src="images/btn-instagram.svg" alt="Instagram" width="24%" /></a>
-  <a href="https://www.facebook.com/CallmeKimDinh"><img src="images/btn-facebook.svg" alt="Facebook" width="24%" /></a>
-</p>
-
-<a name="journal"></a>
-
-<p align="center">
-  <img src="images/sec-prologvs.svg" alt="Journal" width="100%" />
-</p>
-
-<p align="center">
-  <img src="images/journal-route.svg" alt="Per aspera ad astra. From FIT HANU to the baroque stone of Lecce." width="100%" />
-</p>
-
-I’m **Kaiser Kim**, a master’s student at the **University of Salento**. I build study tools, experiment with speech emotion recognition, and design things from models, games, to even a whole project.
-
-<a name="quests"></a>
-
-<p align="center">
-  <img src="images/sec-projects.svg" alt="Quest Log" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Frost1412/Re.Rinascita"><img src="images/project-rinascita.svg" alt="Re.Rinascita, a pixel-art god sandbox with procedural worlds, civilizations and diplomacy." width="100%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="images/project-lecce.svg" alt="Legacy In Lecce, a local-first Flask study tool with MathJax notes and Gemini quizzes." width="100%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Frost1412/finance__sync"><img src="images/project-finance-sync-v2.svg" alt="Finance__sync, the project behind Sổ Ký Sự, an offline-first Android spending journal with budgets, shared bills and Google Sheets sync." width="100%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/project-nckh.svg" alt="NCKH 2026 FITHANU, speech emotion recognition with Wav2Vec2, RAVDESS and Streamlit." width="100%" /></a>
-</p>
+<p align="center"
+><a name="quests"></a
+><img src="images/metaphor/title-quests.svg" width="100%" align="top" alt="Quest Log. Projects, Bounty I to IV."
+><a href="https://github.com/Frost1412/Re.Rinascita"><img src="images/metaphor/quest-rinascita.svg" width="100%" align="top" alt="Bounty I, New Flagship: Re.Rinascita. Pixel-art god sandbox on the web: sculpt fbm2D worlds, guide civilizations and diplomacy, or unleash Meteor and Lightning. JavaScript, HTML5 Canvas, World AI, GitHub Pages."></a
+><a href="https://github.com/Frost1412/Legacy_In_Lecce"><img src="images/metaphor/quest-lecce.svg" width="100%" align="top" alt="Bounty II, Main Quest: Legacy In Lecce. Codex Regia, a local-first Royal Studiolo built for Master’s studies at the University of Salento (Lecce), with MathJax notes and Gemini quizzes. Python, Flask, JavaScript, MathJax, Gemini API."></a
+><a href="https://github.com/Frost1412/finance__sync"><img src="images/metaphor/quest-finance.svg" width="100%" align="top" alt="Bounty III, Main Quest: Finance__sync. Sổ Ký Sự is an offline-first Android spending journal with budgets, shared bills, and two-way Google Sheets sync. Kotlin, Compose, Material 3, Room, Apps Script."></a
+><a href="https://github.com/Frost1412/NCKH_2026_FITHANU"><img src="images/metaphor/quest-nckh.svg" width="100%" align="top" alt="Bounty IV, Research Trial: NCKH 2026 FITHANU. Vox Animae, speech emotion recognition fine-tuned on Wav2Vec2 across 8 RAVDESS emotions, with a Streamlit demo. PyTorch, Transformers, Librosa, Streamlit."></a
+></p>
 
 <details>
-<summary><img src="images/quest-marker.svg" alt="" width="16" height="16" /> <b>Side Quests &amp; Web Artifacts</b></summary>
-<br/>
-
-| Contract | Discipline | Briefing |
-| :--- | :--- | :--- |
-| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[EBU2024](https://github.com/Frost1412/EBU2024)** | `HTML` | E-Business final campaign project |
-| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[Starbucks-clone-project](https://github.com/Frost1412/Starbucks-clone-project)** | `HTML` · `CSS` | Frontend craft &amp; layout trial |
-| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[thiep_2026](https://github.com/Frost1412/thiep_2026)** | `CSS` | Bespoke invitation &amp; styling study |
-| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[forbidden_project](https://github.com/Frost1412/forbidden_project)** | `HTML` | *Cấm thuật* — experimental web craft |
-| <img src="images/quest-marker.svg" alt="" width="16" height="16" /> **[Fr0sTByte12.github.io](https://github.com/Frost1412/Fr0sTByte12.github.io)** | `HTML` | Early personal citadel on GitHub Pages |
-
+<summary><img src="images/metaphor/side-0.svg" width="94%" align="top" alt="Side Quests and Web Artifacts"></summary>
+<p align="center"
+><a href="https://github.com/Frost1412/EBU2024"><img src="images/metaphor/side-1.svg" width="100%" align="top" alt="EBU2024 (HTML): E-Business final campaign project"></a
+><a href="https://github.com/Frost1412/Starbucks-clone-project"><img src="images/metaphor/side-2.svg" width="100%" align="top" alt="Starbucks-clone-project (HTML, CSS): Frontend craft and layout trial"></a
+><a href="https://github.com/Frost1412/thiep_2026"><img src="images/metaphor/side-3.svg" width="100%" align="top" alt="thiep_2026 (CSS): Bespoke invitation and styling study"></a
+><a href="https://github.com/Frost1412/forbidden_project"><img src="images/metaphor/side-4.svg" width="100%" align="top" alt="forbidden_project (HTML): Cấm thuật, experimental web craft"></a
+><a href="https://github.com/Frost1412/Fr0sTByte12.github.io"><img src="images/metaphor/side-5.svg" width="100%" align="top" alt="Fr0sTByte12.github.io (HTML): Early personal citadel on GitHub Pages"></a
+></p>
 </details>
 
-<a name="archetypes"></a>
+<p align="center"
+><a name="archetypes"></a
+><img src="images/metaphor/archetypes.svg" width="100%" align="top" alt="Archetypes. The Scholar: Python, Java, JavaScript, HTML5, CSS3. The Mage: PyTorch, HuggingFace, Librosa, Scikit-learn, Pandas, NumPy. The Artificer: Flask, Streamlit, MathJax, Gemini API, Git, GitHub. Royal Virtues, out of 5: Wisdom (AI/ML) 5, Imagination (Game) 5, Courage (Web) 4, Eloquence (UI) 5, Tolerance (DSA) 4."
+></p>
 
-<p align="center">
-  <img src="images/sec-stack.svg" alt="Archetypes" width="100%" />
-</p>
+<p align="center"
+><a name="calendar"></a
+><img src="images/metaphor/calendar.svg" width="100%" align="top" alt="Calendar, GitHub activity: contributions for every day of the month, activity over the last twelve months, active days, peak month and best day."
+><img src="images/metaphor/stats.svg" width="100%" align="top" alt="Election Ranking: public repositories, repository stars, followers, contributions this year, current and longest streak. Dominant Tongues: the languages used most in my repositories."
+></p>
 
-<p align="center">
-  <img src="images/stack.svg" alt="Royal Virtues and three toolsets: Scholar for programming, Mage for machine learning, and Artificer for apps and tools." width="100%" />
-</p>
-
-<a name="calendar"></a>
-
-<p align="center">
-  <img src="images/sec-stats.svg" alt="Calendar and GitHub Activity" width="100%" />
-</p>
-
-<p align="center">
-  <img src="images/stats.svg" alt="GitHub repositories, stars, annual contributions, followers and repository languages." width="100%" />
-</p>
-
-<p align="center">
-  <img src="images/streak.svg" alt="Contribution count, current streak and longest streak." width="100%" />
-</p>
-
-<p align="center">
-  <img src="images/heatmap.svg" alt="Contribution calendar and monthly activity over the last year." width="100%" />
-</p>
-
-<p align="center">
-  <a href="#profile-menu"><img src="images/footer.svg" alt="Finis coronat opus. Return to the profile menu." width="100%" /></a>
-</p>
+<p align="center"><a href="#user-content-profile-menu"><img src="images/metaphor/footer.svg" width="100%" align="top" alt="Finis coronat opus. Return to the profile menu."></a></p>
