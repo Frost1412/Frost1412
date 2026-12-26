@@ -1,27 +1,27 @@
 {
- "today": "2026-12-25",
+ "today": "2026-12-26",
  "repositories": 18,
  "stars": 28,
  "followers": 6,
- "contributions": 348,
- "streak": 16,
- "longest_streak": 16,
+ "contributions": 365,
+ "streak": 17,
+ "longest_streak": 17,
  "languages": [
   [
    "JavaScript",
-   47.3
+   45.9
   ],
   [
    "Kotlin",
-   25.7
+   26.5
   ],
   [
    "CSS",
-   7.8
+   8.3
   ],
   [
    "Python",
-   7.4
+   7.9
   ]
  ],
  "days": {
@@ -47,7 +47,8 @@
   "2026-12-22": 7,
   "2026-12-23": 37,
   "2026-12-24": 12,
-  "2026-12-25": 26
+  "2026-12-25": 41,
+  "2026-12-26": 2
  },
  "pictures": {
   "rinascita": "40308ff270966cf4a22893b6da0219a5c8ecf87f41ca500a38dab5344a145461",
