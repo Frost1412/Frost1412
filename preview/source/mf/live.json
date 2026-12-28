@@ -3,17 +3,17 @@
  "repositories": 18,
  "stars": 28,
  "followers": 7,
- "contributions": 420,
+ "contributions": 428,
  "streak": 19,
  "longest_streak": 19,
  "languages": [
   [
    "JavaScript",
-   49.9
+   49.7
   ],
   [
    "Kotlin",
-   25.9
+   26.2
   ],
   [
    "CSS",
@@ -21,7 +21,7 @@
   ],
   [
    "Python",
-   7.0
+   6.9
   ]
  ],
  "days": {
@@ -50,7 +50,7 @@
   "2026-12-25": 41,
   "2026-12-26": 39,
   "2026-12-27": 11,
-  "2026-12-28": 7
+  "2026-12-28": 15
  },
  "pictures": {
   "rinascita": "40308ff270966cf4a22893b6da0219a5c8ecf87f41ca500a38dab5344a145461",
