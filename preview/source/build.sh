@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Dựng lại 25 ảnh SVG vào images/metaphor và trang preview/index.html (dưới 10 giây).
+# Dựng lại 26 ảnh SVG vào images/metaphor và trang preview/index.html (dưới 10 giây).
 # Cần: pip install -r requirements.txt
 # Số liệu của lịch nằm trong mf/live.json, do GitHub Action (.github/scripts/update_stats.py) cập nhật.
 # Đổi nền: python grounds.py <tên>   (các tên nằm trong JOBS của grounds.py)

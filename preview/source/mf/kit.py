@@ -171,8 +171,10 @@ def slab(clk,times,x,w=5,slant=0,h=600,dur=.20,frm=-.42,big=.40,fill='#fbfbfa',k
     st=[(0,f'transform:translateX({fmt(x)}px) scaleX({fmt(w/1000,4)});opacity:1')]
     for t in times: st+=[(t-.001,f'transform:translateX({fmt(x)}px) scaleX({fmt(w/1000,4)});opacity:1','step-end'),(t,f'transform:translateX({fmt(frm*1000)}px) scaleX({big});opacity:1','cubic-bezier(.3,.1,.5,1)'),(t+dur*.55,f'transform:translateX({fmt(x*.62)}px) scaleX({fmt(big*.42,3)});opacity:1','cubic-bezier(.2,.7,.2,1)'),(t+dur,f'transform:translateX({fmt(x)}px) scaleX({fmt(w/1000,4)});opacity:1')]
     return f'<g transform="skewX({slant})"><path class="{clk.a(st)}" d="M0 -20H1000V{h+20}H0Z" fill="{fill}" transform="translate({fmt(x)} 0) scale({fmt(w/1000,4)} 1)"/></g>'
-def doc(name,h,body,clk,defs='',label='',css='',w=1000):
+def doc(name,h,body,clk,defs='',label='',css='',w=1000,snug=False):
+    # snug: fill the box to the edge, or Safari leaves a gap between neighbours; Chrome then needs width and height to know the shape
+    own=f' width="{w}" height="{h}" preserveAspectRatio="none"' if snug else ''
     label=label.replace('&','&amp;').replace('<','&lt;').replace('"','&quot;')
     used=set(re.findall(r'href="#g(\w+)"',body+defs)); defs+=''.join(f'<path id="g{k}" d="{GL[k]}"/>' for k in GL if k in used); GL.clear()
-    st=BOIL+css+''.join(clk.css); s=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{label}"><title>{label}</title><style>{"".join(clk.stat)}@media (prefers-reduced-motion:no-preference){{{st}}}</style><defs><clipPath id="fr"><path d="M0 0H{w}V{h}H0Z"/></clipPath>{defs}</defs><g clip-path="url(#fr)">{body}</g></svg>'
+    st=BOIL+css+''.join(clk.css); s=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}"{own} role="img" aria-label="{label}"><title>{label}</title><style>{"".join(clk.stat)}@media (prefers-reduced-motion:no-preference){{{st}}}</style><defs><clipPath id="fr"><path d="M0 0H{w}V{h}H0Z"/></clipPath>{defs}</defs><g clip-path="url(#fr)">{body}</g></svg>'
     (OUT/f'{name}.svg').write_text(s,encoding='utf-8'); print(f'{name:22} {len(s)//1024:4} KB  T={clk.T}s'); return s
