@@ -1,7 +1,7 @@
 from common import *
 
 VIR = [("Wisdom", "AI/ML", 5, -90), ("Imagination", "Game", 5, -18), ("Courage", "Web", 4, 54), ("Eloquence", "UI", 5, 126), ("Tolerance", "DSA", 4, 198)]
-DECK = [("I", "Archetype", "The Scholar", ["Python · Java · JavaScript", "HTML5 · CSS3"], "book"),
+DECK = [("I", "Archetype", "The Scholar", ["Python · Java · JavaScript", "HTML5 · CSS3 · Luau (Roblox)"], "book"),
         ("II", "Mastered", "The Mage", ["PyTorch · HuggingFace · Librosa", "Scikit-learn · Pandas · NumPy"], "star"),
         ("III", "Archetype", "The Artificer", ["Flask · Streamlit · MathJax", "Gemini API · Git · GitHub"], "gear")]
 

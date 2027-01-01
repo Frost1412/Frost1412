@@ -54,7 +54,7 @@ def calm(name, w, h, seed, split=.7, corners=((0, 1, .34),), teal=TEAL, red=RED,
 JOBS = dict(
     head=dict(w=1000, h=690, seed=5, split=.80, corners=((0, .0, .16), (.02, .93, .30), (1, 1, .22)), teal=["#3b686b", "#467779", "#548989", "#669a98"], red=["#35100e", "#4a1814", "#61211b", "#7b2d24"], soft=.09, slope=-.25),
     journal=dict(w=1000, h=520, seed=11, split=.66, corners=((0, .62, .10), (1, 0, .14)), soft=.05),
-    quests=dict(w=1000, h=900, seed=23, split=.668, corners=((0, 1, .15), (1, .12, .10), (1, 1, .20)), soft=.02),
+    quests=dict(w=1000, h=1090, seed=23, split=.668, corners=((0, 1, .15), (1, .12, .10), (1, 1, .20)), soft=.02),
     side=dict(w=1000, h=530, seed=27, split=1.2, corners=((0, 1, .10), (1, 0, .12), (1, 1, .18)), soft=.03),
     arch=dict(w=1000, h=570, seed=31, split=.50, corners=((0, 1, .14), (1, 1, .20), (1, .1, .12)), soft=.03),
     cal=dict(w=1000, h=812, seed=43, split=1.2, corners=((0, .74, .12), (0, 1, .2), (1, 1, .2)), soft=.03),

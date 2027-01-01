@@ -1,14 +1,15 @@
 """Quest Log as the game shows it: a list with one cursor. Every project stays complete and visible; only the chosen one moves."""
 from common import *
 
-ROM = ["I", "II", "III", "IV"]
+ROM = ["I", "II", "III", "IV", "V"]
 SAG = "M-9 9L9 -9M0 -9H9V0M-7 0L0 7"
 Q = [("rinascita", "New Flagship", "RE.RINASCITA", "Pixel-art god sandbox on the web — sculpt fbm2D worlds, guide civilizations & diplomacy, or unleash Meteor & Lightning.", "github.com/Frost1412/Re.Rinascita", [("4", "civilizations"), ("fbm2D", "world engine"), ("LIVE", "GitHub Pages")], ["JavaScript", "HTML5 Canvas", "World AI", "GitHub Pages"]),
      ("lecce", "Main Quest", "LEGACY IN LECCE", "CODEX REGIA — local-first Royal Studiolo built for Master's studies at the University of Salento (Lecce).", "github.com/Frost1412/Legacy_In_Lecce", [("Flask", "local engine"), ("LaTeX", "MathJax notes"), ("Gemini", "study quizzes")], ["Python", "Flask", "JavaScript", "MathJax", "Gemini API"]),
      ("finance", "Main Quest", "FINANCE__SYNC", "Sổ Ký Sự is an offline-first Android spending journal with budgets, shared bills, and two-way Google Sheets sync.", "github.com/Frost1412/finance__sync", [("Offline", "local ledger"), ("EUR / VND", "multi-currency"), ("Sheets", "two-way sync")], ["Kotlin", "Compose", "Material 3", "Room", "Apps Script"]),
-     ("nckh", "Research Trial", "NCKH 2026 · FITHANU", "VOX ANIMAE — Speech Emotion Recognition fine-tuned on Wav2Vec2 across 8 RAVDESS emotions with Streamlit demo.", "github.com/Frost1412/NCKH_2026_FITHANU", [("8", "emotions"), ("Wav2Vec2", "fine-tuned"), ("DEMO", "Streamlit")], ["PyTorch", "Transformers", "Librosa", "Streamlit"])]
-TT, HT, H = 27.0, 134, 190
-SLOT = [(1.5, 7.6), (7.6, 13.7), (13.7, 19.8), (19.8, 26.2)]
+     ("nckh", "Research Trial", "NCKH 2026 · FITHANU", "VOX ANIMAE — Speech Emotion Recognition fine-tuned on Wav2Vec2 across 8 RAVDESS emotions with Streamlit demo.", "github.com/Frost1412/NCKH_2026_FITHANU", [("8", "emotions"), ("Wav2Vec2", "fine-tuned"), ("DEMO", "Streamlit")], ["PyTorch", "Transformers", "Librosa", "Streamlit"]),
+     ("masterpets", "Game Dev & Design", "MASTERPETS", "HATCH & RESTORE — a co-op Roblox game: repair broken art with your pets, free giant bosses and wake up a living museum.", "roblox.com/games/131104003978193", [("140", "pets"), ("15", "artworks"), ("5", "halls"), ("5", "giant bosses")], ["Luau", "Roblox Studio", "Game Design", "EN / VI"])]
+TT, HT, H = 33.1, 134, 190
+SLOT = [(1.5, 7.6), (7.6, 13.7), (13.7, 19.8), (19.8, 25.9), (25.9, 32.3)]
 PX, PW = 706, 270                                              # picture column
 
 
@@ -16,22 +17,24 @@ def pic(f, w, q=66, ratio=None):
     m = Image.open(f if isinstance(f, pathlib.Path) else HERE / f"src/{f}").convert("RGB")
     if ratio:                                                  # keep the middle of a wider picture
         cut = max(0, round((m.width - m.height * ratio) / 2))
-        m = m.crop((cut, 0, m.width - cut, m.height))
+        m = m.crop((cut, 0, m.width - cut, min(m.height, round(m.width / ratio)) if not cut else m.height))
     return webp(m.resize((w, round(w / ratio if ratio else m.height * w / m.width)), Image.LANCZOS), q)
 
 
-def frame(S, href, x, y, w, h, A, B):
-    """a picture with a hairline; it stays in the shade until its row is chosen"""
+def frame(S, href, x, y, w, h, A, B, more=()):
+    """a picture with a hairline; it stays in the shade until its row is chosen; `more` = pictures that follow it"""
     c = S.clk
     lit = c.a([(0, "opacity:.46"), (A, "opacity:.46", "ease-out"), (A + .3, "opacity:0"), (B - .1, "opacity:0", "ease-in"), (B + .2, "opacity:.46"), (TT, "opacity:.46")] if B + .2 < TT else [(0, "opacity:.46"), (A, "opacity:.46", "ease-out"), (A + .3, "opacity:0"), (TT, "opacity:0")])
     box = f'x="{fmt(x)}" y="{fmt(y)}" width="{fmt(w)}" height="{fmt(h)}"'
-    return f'<image {box} href="{href}"/><rect class="{lit}" {box} fill="#0b1417" opacity="0"/><rect {box} fill="none" stroke="#fbfbfa" stroke-width="2"/>'
+    rest = "".join(f'<image class="{c.a([(0, "opacity:0"), (t, "opacity:0", "ease-in-out"), (t + .35, "opacity:1"), (B + .25, "opacity:1"), (B + .4, "opacity:0"), (TT, "opacity:0")])}" opacity="0" {box} href="{m}"/>'
+                   for m, t in zip(more, (A + 2.1, A + 4.2)))
+    return f'<image {box} href="{href}"/>{rest}<rect class="{lit}" {box} fill="#0b1417" opacity="0"/><rect {box} fill="none" stroke="#fbfbfa" stroke-width="2"/>'
 
 
 def title():
     S = Scene("title-quests", HT, "quests", 0, T=TT)
-    heading(S, "QUEST LOG", 5, "Projects · Bounty I – IV", 330)
-    S.save("Quest Log, projects: bounty I to IV")
+    heading(S, "QUEST LOG", 5, "Projects · Bounty I – V", 330)
+    S.save("Quest Log, projects: bounty I to V")
 
 
 def art_rinascita(S, A, B):
@@ -78,7 +81,13 @@ def art_nckh(S, A, B):
     return f'<g class="{voice}">{bars}</g>' + paintin(S, "ar", art, 800, 0, 210, H + 4, .50, 46)
 
 
-ART = dict(rinascita=art_rinascita, lecce=art_lecce, finance=art_finance, nckh=art_nckh)
+def art_masterpets(S, A, B):
+    r, y = 1.85, 11                                            # the three store pictures of the game, one after the other while chosen
+    a, *more = (pic(f"masterpets_{j}.jpg", 540, 66, r) for j in range(3))
+    return paintin(S, "ar", frame(S, a, PX, y, PW, PW / r, A, B, more), PX - 14, y - 12, PW + 28, PW / r + 26, .50, 46)
+
+
+ART = dict(rinascita=art_rinascita, lecce=art_lecce, finance=art_finance, nckh=art_nckh, masterpets=art_masterpets)
 
 
 def row(i):
@@ -113,12 +122,12 @@ def row(i):
     uw = width(url, 16.6, sx=1.0)
     S.add(f'<g class="{enter(c, .74 + i * .05, 40, 0, .18)}">' + ("" if key != "nckh" else f'<path d="{rough(976 - uw - 30, 159, uw + 60, 24, 5, 0, 5)}" fill="{C["ink"]}" opacity=".86"/>')
           + f'{T(url, 976, 176, 16.6, SOFT, "noto", 1.0, anchor="end")}<path d="{arrow}" transform="translate({fmt(976 - uw - 16)} 175)" fill="none" stroke="{YELLOW}" stroke-width="2.4"/></g>')
-    if i < 3:
+    if i < len(Q) - 1:
         S.add(ragline(24, H - 1.5, 976, H - 1.5, 2.0, i + 40))
     S.save(f'Bounty {ROM[i]}, {kind}: {name}. {text} {", ".join(f"{v} {l}" for v, l in M)}. {" · ".join(tags)}. {url}')
 
 
 if __name__ == "__main__":
-    a = sys.argv[1:] or ["title", "0", "1", "2", "3"]
+    a = sys.argv[1:] or ["title", "0", "1", "2", "3", "4"]
     for k in a:
         title() if k == "title" else row(int(k))
